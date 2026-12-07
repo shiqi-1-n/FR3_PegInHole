@@ -1,0 +1,23 @@
+{
+  "image_requested_now": "nvcr.io/nvidia/isaac-lab:2.3.1",
+  "image_identity_scope": "current local image only; historical identity and container runtime versions not established",
+  "image_inspect": {
+    "returncode": 0,
+    "stdout": "\"sha256:10289cc959d34495d48c951711dcd7022a8b1eea91725ff5f83c1f44ecceffeb\" [] \"arm64\" \"linux\"",
+    "stderr": ""
+  },
+  "docker_version": {
+    "returncode": 0,
+    "stdout": "28.5.1",
+    "stderr": ""
+  },
+  "gpu_driver": {
+    "returncode": 0,
+    "stdout": "NVIDIA GB10, 580.95.05",
+    "stderr": ""
+  },
+  "host_platform": "Linux-6.14.0-1015-nvidia-aarch64-with-glibc2.39",
+  "host_python": "3.12.3",
+  "simulation_started": false,
+  "training_updates": 0
+}

@@ -1,0 +1,127 @@
+{
+  "status": "ABC_DIAGNOSTIC_PASS_REVIEW",
+  "diagnostic_revision": "r2_live_fabric_ros_conversion",
+  "diagnostic_only": true,
+  "physical_success_certified": false,
+  "training_updates": 0,
+  "policy_rollout_steps": 0,
+  "seed": 2026120701,
+  "completed": [
+    "base",
+    "A_hole",
+    "B_mount"
+  ],
+  "thresholds": {
+    "q_rad": 0.002,
+    "link8_mm_deg": [
+      0.8,
+      0.2
+    ],
+    "fixed_camera_mm_deg": [
+      0.05,
+      0.05
+    ],
+    "wrist_world_mm_deg": [
+      1.0,
+      0.25
+    ],
+    "wrist_relative_mm_deg": [
+      0.1,
+      0.1
+    ]
+  },
+  "error": null,
+  "A": {
+    "home_target_max_delta_rad": 0.0,
+    "q_max_delta_rad": 0.0,
+    "link8": {
+      "translation_mm": 0.0,
+      "rotation_deg": 0.0
+    },
+    "cameras": {
+      "top": {
+        "fabric": {
+          "translation_mm": 0.0,
+          "rotation_deg": 0.0
+        },
+        "ros": {
+          "translation_mm": 0.0,
+          "rotation_deg": 0.0
+        }
+      },
+      "oblique": {
+        "fabric": {
+          "translation_mm": 0.0,
+          "rotation_deg": 1.2074182697257333e-06
+        },
+        "ros": {
+          "translation_mm": 0.0,
+          "rotation_deg": 1.2074182697257333e-06
+        }
+      },
+      "wrist": {
+        "fabric": {
+          "translation_mm": 0.0,
+          "rotation_deg": 0.0
+        },
+        "ros": {
+          "translation_mm": 0.0,
+          "rotation_deg": 0.0
+        }
+      }
+    },
+    "wrist_relative": {
+      "translation_mm": 0.0,
+      "rotation_deg": 0.0
+    },
+    "fixed_mount_metadata_same": true,
+    "pass": true
+  },
+  "B": {
+    "home_target_max_delta_rad": 0.0,
+    "q_max_delta_rad": 9.5367431640625e-07,
+    "link8": {
+      "translation_mm": 0.000928201352219054,
+      "rotation_deg": 0.00011039131470260632
+    },
+    "cameras": {
+      "top": {
+        "fabric": {
+          "translation_mm": 0.0,
+          "rotation_deg": 0.0
+        },
+        "ros": {
+          "translation_mm": 0.0,
+          "rotation_deg": 0.0
+        }
+      },
+      "oblique": {
+        "fabric": {
+          "translation_mm": 0.0,
+          "rotation_deg": 1.2074182697257333e-06
+        },
+        "ros": {
+          "translation_mm": 0.0,
+          "rotation_deg": 1.2074182697257333e-06
+        }
+      },
+      "wrist": {
+        "fabric": {
+          "translation_mm": 0.0011052884814907059,
+          "rotation_deg": 0.00011212099315284324
+        },
+        "ros": {
+          "translation_mm": 0.0011052884814907059,
+          "rotation_deg": 0.00011212099315284324
+        }
+      }
+    },
+    "wrist_relative": {
+      "translation_mm": 1.996915963468481e-05,
+      "rotation_deg": 8.706816964856289e-06
+    },
+    "fixed_mount_metadata_same": true,
+    "pass": true
+  },
+  "C_all_three": true
+}

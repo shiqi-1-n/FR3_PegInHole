@@ -1,0 +1,15 @@
+{
+  "files": [
+    {
+      "path": "weights/E_100734.pt",
+      "sha256": "951328f9ec7076d2ac7fa2044063ced8734c43133d363a96dc3817d78dca1b19",
+      "bytes": 527310
+    },
+    {
+      "path": "src/formal/src/baseline/offline_rgbd_geometry.py",
+      "sha256": "908f5f007893db075fe7087ca88598c28c57ca1260fe565a26961d5db2776dae",
+      "bytes": 23657
+    }
+  ],
+  "source_unchanged": true
+}

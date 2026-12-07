@@ -1,0 +1,88 @@
+{
+  "status": "REFACTORED_CANDIDATE_NOT_PHYSX_VALIDATED",
+  "mapping": {
+    "task_geometry": [
+      "src/robotics/src/fr3_sim/geometry.py"
+    ],
+    "rgbd_primitives": [
+      "src/simulation/src/baseline/offline_rgbd_geometry.py"
+    ],
+    "wrist_mount": [
+      "src/simulation/src/reference/wrist_mount.py"
+    ],
+    "perception": [
+      "src/runtime/hole_center_estimator.py",
+      "src/runtime/legal_global_fusion.py",
+      "src/runtime/sidewall.py",
+      "src/runtime/depth_hole_candidate.py",
+      "src/runtime/depth_peg_candidate.py",
+      "src/runtime/depth_relative_candidate.py",
+      "src/runtime/partial_wrist_bridge.py",
+      "src/runtime/rgbd_geometry.py"
+    ],
+    "memory": [
+      "src/runtime/geometry_memory.py",
+      "src/runtime/robust_geometry.py",
+      "src/simulation/src/wrist_memory_observation.py",
+      "src/simulation/src/joint_memory.py",
+      "src/simulation/src/nominal_wrist_axis_prior.py"
+    ],
+    "observation": [
+      "src/runtime/active_visual_features.py",
+      "src/runtime/fresh_observation.py",
+      "src/runtime/geometry_obs.py",
+      "src/runtime/formal_core.py",
+      "src/runtime/unified_observation.py"
+    ],
+    "control": [
+      "src/runtime/action_contract.py",
+      "src/runtime/contact_entry_contract.py"
+    ],
+    "kinematics": [
+      "src/runtime/nominal_fr3_kinematics.py",
+      "src/runtime/nominal_ik_bridge.py",
+      "src/runtime/phase1a_nominal_gravity.py"
+    ],
+    "metrics": [
+      "src/runtime/private_geometry_feedback.py",
+      "src/runtime/evaluation_sidecar.py",
+      "src/runtime/initial_acquisition.py",
+      "src/runtime/joint_progress.py",
+      "src/runtime/legal_training_reward.py",
+      "src/runtime/shallow_training_scalar.py",
+      "src/runtime/fresh_reward.py",
+      "src/runtime/reward_sensor_proof.py"
+    ],
+    "scene_validation": [
+      "src/simulation/src/physx_mass_ownership.py",
+      "src/runtime/flange_phase1a_contract.py",
+      "src/simulation/src/flange_only_scene.py"
+    ],
+    "sensor_io": [
+      "src/robotics/src/fr3_sim/perception/rgbd_health.py",
+      "src/runtime/capture_depth.py"
+    ],
+    "policy": [
+      "src/runtime/ppo_core.py"
+    ],
+    "runtime": [
+      "src/runtime/phase1a_runtime.py"
+    ],
+    "inference": [
+      "src/runtime/phase1a_entrypoint.py"
+    ],
+    "env": [
+      "src/simulation/generated/flange_phase1a.py"
+    ]
+  },
+  "removed_from_runtime": [
+    "PPOTrainer and update entrypoints",
+    "oracle diagnostic scene modes",
+    "privileged curriculum reset",
+    "historical diagnostic capture entrypoint",
+    "offline RGB-D file I/O CLI",
+    "unused fixed-camera fallback",
+    "raw preflight reports and 100-case test plan (original archive retained)"
+  ],
+  "historical_source_archive": "archive/frozen_runtime.zip"
+}

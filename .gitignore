@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+**/outputs/
+**/.isaacsim_cache/
+**/.formal.lock
+evidence_raw/
+*.tar.gz
+
+experiments/single_hole/.frozen_runtime*/

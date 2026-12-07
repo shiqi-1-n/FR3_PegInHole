@@ -1,0 +1,16 @@
+{
+  "preflight_positive": {
+    "status": "PREFLIGHT_COMPLETE",
+    "mode": "preflight_positive",
+    "task": "FR3_V2_FRESH_STAGE1_20261201",
+    "observation_schema": "FR3_FRESH_NEARHOLE30_V1",
+    "original_report_sha256": "3f246dc8a20448feb86f1bbb4b8f3bcbd781868407508f2482b77321af8cc0e4"
+  },
+  "preflight_negative": {
+    "status": "PREFLIGHT_COMPLETE",
+    "mode": "preflight_negative",
+    "task": "FR3_V2_FRESH_STAGE1_20261201",
+    "observation_schema": "FR3_FRESH_NEARHOLE30_V1",
+    "original_report_sha256": "d75b8defab377252287c58b875c35a1ccc9962271de1517e64c42dc6d44feb2f"
+  }
+}

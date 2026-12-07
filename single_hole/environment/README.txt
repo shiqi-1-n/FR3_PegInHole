@@ -1,0 +1,1 @@
+Isaac Lab 2.3.1 and its Python packages are provided by the exact image in host_image_metadata.json. The repository does not provide a pip lock or distribute NVIDIA assets. Use scripts/setup.sh for read-only verification.

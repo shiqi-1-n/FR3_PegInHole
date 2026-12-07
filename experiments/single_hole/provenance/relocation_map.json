@@ -1,0 +1,2382 @@
+[
+  {
+    "original": ".gitignore",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!.gitignore",
+    "sha256": "856fa79ca226ad819fa4c56d3724a70914bfbdddf7d07524a0c6c9b7c8ff0a7c"
+  },
+  {
+    "original": "README.md",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!README.md",
+    "sha256": "366374a990a3c7c40d9846a295eb6a5651a7c67a704e0c59c9538752fabb70c5"
+  },
+  {
+    "original": "collection_manifest.json",
+    "location": "experiments/single_hole/provenance/collection_manifest.json",
+    "sha256": "4da56e28dc8523772b43b59380a07f1d196b533e2a46a8f47dcae37d8394c50e"
+  },
+  {
+    "original": "configs/frozen_plan.json",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!configs/frozen_plan.json",
+    "sha256": "809ca76bc34fea7871668ef82b77579939a610c9dfc10acf0bab73ff7064dd81"
+  },
+  {
+    "original": "configs/missing_required.json",
+    "location": "experiments/single_hole/provenance/missing_required.json",
+    "sha256": "803d33ec34dd7cf34423e4464007c389f26d14773c0fe2ecc06a08dbbe9d20f4"
+  },
+  {
+    "original": "configs/preflight_negative/report.json",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!configs/preflight_negative/report.json",
+    "sha256": "d75b8defab377252287c58b875c35a1ccc9962271de1517e64c42dc6d44feb2f"
+  },
+  {
+    "original": "configs/preflight_positive/report.json",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!configs/preflight_positive/report.json",
+    "sha256": "3f246dc8a20448feb86f1bbb4b8f3bcbd781868407508f2482b77321af8cc0e4"
+  },
+  {
+    "original": "demo/README.md",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!demo/README.md",
+    "sha256": "f5b773468cd5ecccd267e0f629c3cb6da11b3c718e75bdb5c6a0dc1e4e6af77b"
+  },
+  {
+    "original": "demo/capture.diff",
+    "location": "experiments/single_hole/demo/capture.diff",
+    "sha256": "dcfada0241d51b2eca7f82f7296914a15513b07538272f0ce083e73bd24387b2"
+  },
+  {
+    "original": "demo/capture_entrypoint.py",
+    "location": "experiments/single_hole/demo/capture_entrypoint.py",
+    "sha256": "e25ea25ec3c5e008f216e971354c817f7617dfdd983c19277b20a3d6e62791d8"
+  },
+  {
+    "original": "demo/capture_manifest.json",
+    "location": "experiments/single_hole/demo/capture_manifest.json",
+    "sha256": "316072232b8034823d5c58083c83a9523c2b9f906dcaab42f8132cc684387e57"
+  },
+  {
+    "original": "docs/DELIVERY_RC3_CN.md",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!docs/DELIVERY_RC3_CN.md",
+    "sha256": "afb81a045ce9d64328cdf3a2c8d4421cef82ce8b3e7b2d574ff6f913bf4a4843"
+  },
+  {
+    "original": "docs/FR3_SINGLE_DEPENDENCY_AUDIT_20261207.md",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!docs/FR3_SINGLE_DEPENDENCY_AUDIT_20261207.md",
+    "sha256": "6f7189a4c88b68eb992321c0119369f87c200c613b478aadedcaf135d7215256"
+  },
+  {
+    "original": "docs/FR3_SINGLE_E_FREEZE_MANIFEST_20261207.json",
+    "location": "experiments/single_hole/provenance/docs/FR3_SINGLE_E_FREEZE_MANIFEST_20261207.json",
+    "sha256": "d2a4ef8799a2470fa32005362ea5bca106e841095641538f38100a73576a467a"
+  },
+  {
+    "original": "docs/FR3_SINGLE_FINAL_HANDOFF_20261207.md",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!docs/FR3_SINGLE_FINAL_HANDOFF_20261207.md",
+    "sha256": "db80fc7f4c624a53249b66764c7875d5f9db50940a4b14ca4236504dda735653"
+  },
+  {
+    "original": "docs/FR3_SINGLE_PERMISSION_AUDIT_20261207.md",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!docs/FR3_SINGLE_PERMISSION_AUDIT_20261207.md",
+    "sha256": "287fa426dd0f6ebaa5a7445b092e029b0b00d72bc9d65ea0979b1713bfb23957"
+  },
+  {
+    "original": "docs/FR3_SINGLE_STATUS_20261207.md",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!docs/FR3_SINGLE_STATUS_20261207.md",
+    "sha256": "1faa290c25c28952215af92153bb5cfb0118d8da80e7537f5486473f57de5162"
+  },
+  {
+    "original": "docs/PROJECT_MASTER_v0.9(1)(3).md",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!docs/PROJECT_MASTER_v0.9(1)(3).md",
+    "sha256": "2bcc6bb0d35556f342e202dde0eedf9099a38a637724d82dda427c87e33ff63b"
+  },
+  {
+    "original": "docs/import_closure.json",
+    "location": "experiments/single_hole/provenance/docs/import_closure.json",
+    "sha256": "3eb74e02130ff4cd43f0d2a6713c3f006ccc8498c904fe5abcd4078c533df90c"
+  },
+  {
+    "original": "docs/source_mapping.json",
+    "location": "experiments/single_hole/provenance/docs/source_mapping.json",
+    "sha256": "1347df837872f9f7785c8832dba3fda63654f736df470b6e26c73efa515bd0c8"
+  },
+  {
+    "original": "environment/README.md",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!environment/README.md",
+    "sha256": "a606dd796cee44f220511e4ccd30863a09469b027e3a2daf08badbb9ae538ddd"
+  },
+  {
+    "original": "environment/host_image_metadata.json",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!environment/host_image_metadata.json",
+    "sha256": "b6c87bc2f43f47bc50cb28ba1c7da04b582e8107ba9399042340557dbfa63799"
+  },
+  {
+    "original": "eval_checks.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!eval_checks.py",
+    "sha256": "d2946f1583cc4a957976c10f4ed38ac5b33fd8cd7401ea50ea409dd12fea9ba6"
+  },
+  {
+    "original": "experiments/README.md",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/README.md",
+    "sha256": "3f343e55dc4089abc2ae67003796c85e7107f0d73eda868c3e28ee09f1dfae62"
+  },
+  {
+    "original": "experiments/audits/freeze_manifest.json",
+    "location": "experiments/single_hole/audits/freeze_manifest.json",
+    "sha256": "d2a4ef8799a2470fa32005362ea5bca106e841095641538f38100a73576a467a"
+  },
+  {
+    "original": "experiments/audits/permission/diagnostic_source/README_CN.md",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/audits/permission/diagnostic_source/README_CN.md",
+    "sha256": "50385176c936131b11035800ddb16c81e049a443e3fd9bfab91bbdf502ea97ae"
+  },
+  {
+    "original": "experiments/audits/permission/diagnostic_source/SHA256.txt",
+    "location": "experiments/single_hole/audits/permission/diagnostic_source/SHA256.txt",
+    "sha256": "5e430c29a29ba665fb503fa6e20ae89ab062c19f2c6e96654973053981dfb078"
+  },
+  {
+    "original": "experiments/audits/permission/diagnostic_source/phase1a_entrypoint.py",
+    "location": "experiments/single_hole/audits/permission/diagnostic_source/phase1a_entrypoint.py",
+    "sha256": "7671ef5a766809ec44b84efb946b7e391ce2115387e29a9273177b7c90d3134a"
+  },
+  {
+    "original": "experiments/audits/permission/diagnostic_source/pins.json",
+    "location": "experiments/single_hole/audits/permission/diagnostic_source/pins.json",
+    "sha256": "01c27031f639da71ca9e027b91513605f6a9955e3a3006b9b3dd35a49529e753"
+  },
+  {
+    "original": "experiments/audits/permission/diagnostic_source/run_audit.py",
+    "location": "experiments/single_hole/audits/permission/diagnostic_source/run_audit.py",
+    "sha256": "332a7a61691667e2886522d1a1f0e69c485cdb1b53ee670cb5c80839cd3e8289"
+  },
+  {
+    "original": "experiments/audits/permission/diagnostic_source/run_audit.sh",
+    "location": "experiments/single_hole/audits/permission/diagnostic_source/run_audit.sh",
+    "sha256": "965086712680e3b5adaa76dc9e21e2c18ded31a2a4250aa3efa0f684dc70b2ea"
+  },
+  {
+    "original": "experiments/audits/permission/diagnostic_source/single_permission_probe.py",
+    "location": "experiments/single_hole/audits/permission/diagnostic_source/single_permission_probe.py",
+    "sha256": "18c17686fdb9808e1516cda87a2cfc9dd2e21da59e6004d5ab01674193967eab"
+  },
+  {
+    "original": "experiments/audits/permission/results/A_hole/console.log",
+    "location": "experiments/single_hole/audits/permission/results/A_hole/console.log",
+    "sha256": "cf43dd86139a5df39731c44050c6aa3b471547e6dc9130a46af7431a59cbcce0"
+  },
+  {
+    "original": "experiments/audits/permission/results/A_hole/loaded_modules.json",
+    "location": "experiments/single_hole/audits/permission/results/A_hole/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/audits/permission/results/A_hole/nominal_geometry.json",
+    "location": "experiments/single_hole/audits/permission/results/A_hole/nominal_geometry.json",
+    "sha256": "20843ca01895eae98cd4b5d592f22fa5268a10097d948fcd9fc77a49458057a6"
+  },
+  {
+    "original": "experiments/audits/permission/results/A_hole/report.json",
+    "location": "experiments/single_hole/audits/permission/results/A_hole/report.json",
+    "sha256": "fcecfa464ab4f0e842af073a0f465f80f31973a7a27c3756001a1da5804610b2"
+  },
+  {
+    "original": "experiments/audits/permission/results/B_mount/console.log",
+    "location": "experiments/single_hole/audits/permission/results/B_mount/console.log",
+    "sha256": "d1aa18826146e5dc8301dcdd9f3200e016c47a9343e3ef2bb5e37ad6896740d4"
+  },
+  {
+    "original": "experiments/audits/permission/results/B_mount/loaded_modules.json",
+    "location": "experiments/single_hole/audits/permission/results/B_mount/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/audits/permission/results/B_mount/nominal_geometry.json",
+    "location": "experiments/single_hole/audits/permission/results/B_mount/nominal_geometry.json",
+    "sha256": "20843ca01895eae98cd4b5d592f22fa5268a10097d948fcd9fc77a49458057a6"
+  },
+  {
+    "original": "experiments/audits/permission/results/B_mount/report.json",
+    "location": "experiments/single_hole/audits/permission/results/B_mount/report.json",
+    "sha256": "a3b0eeec6f974e66113be3769d69b01d88732cf4bf66ea50d2358f8a245196fc"
+  },
+  {
+    "original": "experiments/audits/permission/results/base/console.log",
+    "location": "experiments/single_hole/audits/permission/results/base/console.log",
+    "sha256": "69885773909af8312934f2012f19bb661a8d723dd8c7c7de8feaaf35cb05c566"
+  },
+  {
+    "original": "experiments/audits/permission/results/base/loaded_modules.json",
+    "location": "experiments/single_hole/audits/permission/results/base/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/audits/permission/results/base/nominal_geometry.json",
+    "location": "experiments/single_hole/audits/permission/results/base/nominal_geometry.json",
+    "sha256": "20843ca01895eae98cd4b5d592f22fa5268a10097d948fcd9fc77a49458057a6"
+  },
+  {
+    "original": "experiments/audits/permission/results/base/report.json",
+    "location": "experiments/single_hole/audits/permission/results/base/report.json",
+    "sha256": "65d73ed2cf33f2063940d0597ca1b6eb79ac10d98bf058074b7add1cdc14a64f"
+  },
+  {
+    "original": "experiments/audits/permission/results/summary.json",
+    "location": "experiments/single_hole/audits/permission/results/summary.json",
+    "sha256": "d0621f7042eea1f23ae194a51011ed83c48d1eb6187034635cfec21b80b09696"
+  },
+  {
+    "original": "experiments/audits/physics/diagnostic_source/LOCAL_TEST_REPORT.txt",
+    "location": "experiments/single_hole/audits/physics/diagnostic_source/LOCAL_TEST_REPORT.txt",
+    "sha256": "6f5dfac0038950468d000dbc3f4611fb46555dd7b3df2f7de714b64c8fb2b3d5"
+  },
+  {
+    "original": "experiments/audits/physics/diagnostic_source/README_CN.md",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/audits/physics/diagnostic_source/README_CN.md",
+    "sha256": "527ab7898afb39c1f60219852f6d7d17b4b04e4ba78646cebee0e6e2f0741e47"
+  },
+  {
+    "original": "experiments/audits/physics/diagnostic_source/SHA256.txt",
+    "location": "experiments/single_hole/audits/physics/diagnostic_source/SHA256.txt",
+    "sha256": "1c82ca165e2dde2e80c627b405fba4fda5f24dcdcda4c514766e60ddeba872f4"
+  },
+  {
+    "original": "experiments/audits/physics/diagnostic_source/phase1a_entrypoint.py",
+    "location": "experiments/single_hole/audits/physics/diagnostic_source/phase1a_entrypoint.py",
+    "sha256": "78fa2b98a81991b3b448124b6230a5a72b02e03fbc65a40ab90592d0799e7d63"
+  },
+  {
+    "original": "experiments/audits/physics/diagnostic_source/pins.json",
+    "location": "experiments/single_hole/audits/physics/diagnostic_source/pins.json",
+    "sha256": "01c27031f639da71ca9e027b91513605f6a9955e3a3006b9b3dd35a49529e753"
+  },
+  {
+    "original": "experiments/audits/physics/diagnostic_source/run_physics.py",
+    "location": "experiments/single_hole/audits/physics/diagnostic_source/run_physics.py",
+    "sha256": "391d9781cf44d9041e973c9a931a0f35967c8cb9f9d2b75ac9cc4aaf5e73875a"
+  },
+  {
+    "original": "experiments/audits/physics/diagnostic_source/run_physics.sh",
+    "location": "experiments/single_hole/audits/physics/diagnostic_source/run_physics.sh",
+    "sha256": "bab601ef6f6cafe703602e46384cd7df3fc73c67ec3d936aba005f717134c378"
+  },
+  {
+    "original": "experiments/audits/physics/diagnostic_source/single_physics_probe.py",
+    "location": "experiments/single_hole/audits/physics/diagnostic_source/single_physics_probe.py",
+    "sha256": "9509de895692a032a13bf0935aa23308be1c2ea1a0a321ba6eb27c9022095ac7"
+  },
+  {
+    "original": "experiments/audits/physics/diagnostic_source/test_local.py",
+    "location": "experiments/single_hole/audits/physics/diagnostic_source/test_local.py",
+    "sha256": "7bceec42cf2bbfdf656d0219be1bfdd601ee774b8339974f133247c05a7db857"
+  },
+  {
+    "original": "experiments/audits/physics/results/bottom/console.log",
+    "location": "experiments/single_hole/audits/physics/results/bottom/console.log",
+    "sha256": "80bce0478a870567a95c7b83129788b67a0b24dba33ef15823eb86c1902b1bd0"
+  },
+  {
+    "original": "experiments/audits/physics/results/bottom/loaded_modules.json",
+    "location": "experiments/single_hole/audits/physics/results/bottom/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/audits/physics/results/bottom/nominal_geometry.json",
+    "location": "experiments/single_hole/audits/physics/results/bottom/nominal_geometry.json",
+    "sha256": "20843ca01895eae98cd4b5d592f22fa5268a10097d948fcd9fc77a49458057a6"
+  },
+  {
+    "original": "experiments/audits/physics/results/bottom/report.json",
+    "location": "experiments/single_hole/audits/physics/results/bottom/report.json",
+    "sha256": "ad5c0c32c270f24e192a9e9b2b8f86a8563bd8362d1cbd049edfb47a22e66834"
+  },
+  {
+    "original": "experiments/audits/physics/results/rim/console.log",
+    "location": "experiments/single_hole/audits/physics/results/rim/console.log",
+    "sha256": "55c47830c6554e431f360db5a618e70bd19a9b66fadb052d9e3c42c5f648c33d"
+  },
+  {
+    "original": "experiments/audits/physics/results/rim/loaded_modules.json",
+    "location": "experiments/single_hole/audits/physics/results/rim/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/audits/physics/results/rim/nominal_geometry.json",
+    "location": "experiments/single_hole/audits/physics/results/rim/nominal_geometry.json",
+    "sha256": "20843ca01895eae98cd4b5d592f22fa5268a10097d948fcd9fc77a49458057a6"
+  },
+  {
+    "original": "experiments/audits/physics/results/rim/report.json",
+    "location": "experiments/single_hole/audits/physics/results/rim/report.json",
+    "sha256": "93aa618fa43e87e82c0af5624a3911765b04ebbb79e782801a5f07790bd13489"
+  },
+  {
+    "original": "experiments/audits/physics/results/summary.json",
+    "location": "experiments/single_hole/audits/physics/results/summary.json",
+    "sha256": "b26710ed4a5820c8d105357303a611c5d0d8398a8a6bf9f125cb0726a57ea29f"
+  },
+  {
+    "original": "experiments/audits/readonly_report.json",
+    "location": "experiments/single_hole/audits/readonly_report.json",
+    "sha256": "da90a593ffa14a22738c22c6c8b046922d3d94e1416356730d4a4dd2eba18412"
+  },
+  {
+    "original": "experiments/audits/source/scene_preview.py",
+    "location": "experiments/single_hole/audits/source/scene_preview.py",
+    "sha256": "f960f948c2dfea1b49984fc8b1b063d359fed6c7d37831e0895245d6933c737d"
+  },
+  {
+    "original": "experiments/audits/train_manifest.json",
+    "location": "experiments/single_hole/audits/train_manifest.json",
+    "sha256": "d93ac4d24294a0853c3f3df36f41dfcdb5b629e3bb960c234ed6f4fd0c33b049"
+  },
+  {
+    "original": "experiments/evaluation/historical_D_demo/FR3_V2_VisualDemo_20261206.zip",
+    "location": "experiments/single_hole/evaluation/historical_D_demo/FR3_V2_VisualDemo_20261206.zip",
+    "sha256": "c3d699a81d03267a1f2236e8fa014726cc2b7ed49ad55d3828f74f03e8ebdb46"
+  },
+  {
+    "original": "experiments/evaluation/historical_seed_audit.json",
+    "location": "experiments/single_hole/evaluation/historical_seed_audit.json",
+    "sha256": "4d7e4e6bdc168b3601fb59caee71432618eb086ed57b8acd1b49e97b7263f9d4"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_000/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_000/done.json",
+    "sha256": "4eac0b9ada7491c29f1305bfc6b4dd25bd840166c9dd797e456f6a28fd9c3618"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_000/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_000/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_000/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_000/report.json",
+    "sha256": "337153e3fa0f5d400a8870d156a888cf9fd845ada434349c16b067ad8d6de155"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_001/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_001/done.json",
+    "sha256": "c48c506b28c275ee496b054ba24457ad1d6177eb6b934c5954b5328b27a0eec2"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_001/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_001/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_001/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_001/report.json",
+    "sha256": "dd53d43b4bce1f638a96fff5633a90352ece84a178b44faa333a26ac81669ef0"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_002/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_002/done.json",
+    "sha256": "510ad4a319d8afca5cef9ace8d34b1b22c8d0cb43a7bcd2f906b8751be755a6b"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_002/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_002/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_002/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_002/report.json",
+    "sha256": "7409bf2b8d7473b5403c371ce348d58fd32c8c6eecd348cc5250f88ef83dc78a"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_003/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_003/done.json",
+    "sha256": "6fc96ae469bf56cd71db1908e6b68619ef9a230d43f2a29a626def322af695df"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_003/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_003/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_003/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_003/report.json",
+    "sha256": "dd93b44f8e9a833c4885a5f131282eeec3b5acabb1d5e9b5646c6570be799854"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_004/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_004/done.json",
+    "sha256": "daf354898b72279a5f1e861cfc109ea5a2c540691845d8ca727a712f390380ce"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_004/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_004/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_004/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_004/report.json",
+    "sha256": "e10466b4cebe3388e6ea99bf9006b44d692c0e0043f5c0b90c8062cd1337cc66"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_005/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_005/done.json",
+    "sha256": "12ba9f423fbc407e5d9d415e02388c970f2b6ecdc34ec5088755a4c364d71b1a"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_005/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_005/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_005/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_005/report.json",
+    "sha256": "bb2b1c858a026dbb96d98b93c43c52e9a975aba6c1a232b1cedafd4e60e1875c"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_006/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_006/done.json",
+    "sha256": "7a02bc83e37e68bcccd78e1ded45f428c1fc782b98560f9f2f22c554ad36b083"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_006/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_006/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_006/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_006/report.json",
+    "sha256": "9552bead3e354fb05bd1a0f90f2cc35cec71ae22ac73f0ed9b1f2cd9bc6b194f"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_007/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_007/done.json",
+    "sha256": "f96534e523c8b1bd9b282dbff40a835470f792a53960c806bc1c8fc982f913cd"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_007/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_007/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_007/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_007/report.json",
+    "sha256": "986ed8e268dc9ccc6b262732adb487f0e79cbb1930867510828e37f04fa093a7"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_008/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_008/done.json",
+    "sha256": "195e39e632b4dec7bc31236df5076cf3ae4624c03ab332f62df8d6b28a8eb623"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_008/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_008/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_008/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_008/report.json",
+    "sha256": "d6a64fa78930010eac61a4946e082b7a40b1d64f69d7e36fbf5dc14dac799b83"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_009/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_009/done.json",
+    "sha256": "c71d78a9d840f2a0de63e57ffb9a24b8658054e3e8863a05c967321b56bf1bf8"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_009/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_009/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_009/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_009/report.json",
+    "sha256": "9c89c08c969abcddad41cdb8225a364a0e1101ece191b9fe06449f233229410f"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_010/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_010/done.json",
+    "sha256": "1a18d88d157413efa8c464654db71bbb66b6e374bceedcedcfba32c5b42a9457"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_010/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_010/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_010/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_010/report.json",
+    "sha256": "853e4cf24544b7e6ea88f31028e6e3c08bb91ac432f1cebbff841e02400f18d6"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_011/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_011/done.json",
+    "sha256": "bafd483e28688149f4932f9d3b6ff21ca8ee0cd102d0b039e90fb5c2e0b9eba7"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_011/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_011/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_011/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_011/report.json",
+    "sha256": "b6af0f402d0413e0a6e0627effcd2cf95f649a1a07c7e5decf1d9dbedc49ebf3"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_012/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_012/done.json",
+    "sha256": "6b778bd1ccc97ed180299beecaccd0bd7c89384ac64eb563f8eafcffe38bd271"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_012/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_012/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_012/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_012/report.json",
+    "sha256": "1f888e7c17a81330832a21daa935452843a794510ddfff47d25df53b74a77ecc"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_013/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_013/done.json",
+    "sha256": "f20251c1eb8b74aab9582f6e5c04c8c53f9b21f1b80b31a164164ffbac5c23e5"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_013/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_013/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_013/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_013/report.json",
+    "sha256": "30710e44e98128f50d6b03d42b62bc90e7b9f0ed8f0311767af78b500e244ee1"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_014/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_014/done.json",
+    "sha256": "9c31f02a15a16263a464759d4c53fe4344446219a5703c1a861087f30595a6a5"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_014/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_014/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_014/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_014/report.json",
+    "sha256": "3a71dcfdf3c9c8d404af03536dbf5b8466143fc9d94f8333d9b61ba63d26f794"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_015/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_015/done.json",
+    "sha256": "e9dd9b56676f3e888bfc40570144138f43b385b11686b22cc32a56b664a0b58c"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_015/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_015/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_015/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_015/report.json",
+    "sha256": "00db4a082ab8aa3ba25c838fb95666fe02da8ee238dc90555a7d863f1bfb9cd3"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_016/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_016/done.json",
+    "sha256": "4245f9af9873cefe1f9b0992bb8d983546dcbdf464c1f62b8240ff3cb0067261"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_016/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_016/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_016/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_016/report.json",
+    "sha256": "f634f8f5899394e59a0d58a45dedb2142ec76718f48d7db2aac7284f377cebc8"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_017/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_017/done.json",
+    "sha256": "ec4fa13e91589dc5afcfda977a7ab8cc7795c7fbe916dfb8dceed37235f0efd8"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_017/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_017/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_017/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_017/report.json",
+    "sha256": "2f12dc5f48fdb2ff8478b3163b956cf4d600b8bdde086b45f62467162105211d"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_018/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_018/done.json",
+    "sha256": "00d680edba1dfb058a96dc7260309bd9511d45acc91677527bdcf24f6e506bc8"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_018/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_018/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_018/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_018/report.json",
+    "sha256": "156ead503689f21fff2b6cf28b97830f2fdb568c59223b4535da560eb2fd9452"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_019/done.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_019/done.json",
+    "sha256": "1245711acc42ec6ac5d20f9cbb6dbf3ec1ebe4f3a6411cd13b9d11b427b0117b"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_019/loaded_modules.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_019/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_019/report.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_019/report.json",
+    "sha256": "4480b951c2c5e11478da7d3d076ea4c293f2dec8ab55eccd7fd6a05fc2172b82"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_020/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_020/done.json",
+    "sha256": "3bdab34f5a97d4b65485ac50600fab80bd4c55642bcdc9cb54bbb95bc099cf6e"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_020/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_020/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_020/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_020/report.json",
+    "sha256": "e9a88e9ce6ec37efc1f69052715ce3e430814459286c82b7a538cc8b9c660d1a"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_021/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_021/done.json",
+    "sha256": "6fc090a32017070eafd95859163da80d1c358a0caece014a246ae8bf3cc86442"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_021/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_021/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_021/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_021/report.json",
+    "sha256": "a2b128c39fda739fc8e99a50b9a4012a79f1e8e4b13dae4bf6079c54c82cf33f"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_022/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_022/done.json",
+    "sha256": "f85fd9eb0d860412e1a7d0d95e504f92eaab7bcd7e4a21f2a2eacf3b8271fc64"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_022/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_022/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_022/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_022/report.json",
+    "sha256": "0bcb44bb5d1c2e8e8fe2f47300a0463fd375df985832569dfa375753a87a6010"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_023/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_023/done.json",
+    "sha256": "a32039a17a8408607a7020c8204e69f62d25b9ac0e2edd6fa05e9b0321f8f24a"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_023/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_023/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_023/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_023/report.json",
+    "sha256": "8fbd5c4008052542aed50e2001a98cb202ed0a72c489c9036db800b1eb1f3ccc"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_024/done.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_024/done.json",
+    "sha256": "8f62ff8a3ef1dde2e53feeeec47ccf9de2ddbab102b4e3d311caeae1d5bded85"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_024/loaded_modules.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_024/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_024/report.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_024/report.json",
+    "sha256": "161f06278e9063b02b6d376aebd92ccf9e7a91fae68fefdb1682bdf0a327aad5"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_025/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_025/done.json",
+    "sha256": "67498849d66aca8f371ef942e201b0e175d7d24d779bdd37a5ecbb050d45f10e"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_025/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_025/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_025/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_025/report.json",
+    "sha256": "d4535819e818e2c62c2f7e33a2e148e1173d62f7f31e942dc466e73d59deca89"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_026/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_026/done.json",
+    "sha256": "7cfc1db602e0eae560729f87d1b43854681401896f19291681cc925788c716f8"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_026/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_026/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_026/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_026/report.json",
+    "sha256": "774ab79ad33f1f97c3bc20be83f85815c60114390037313f19452c3d7ecc26a4"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_027/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_027/done.json",
+    "sha256": "c468e4682900b2400b5e8259bb71b8ac8e18880eadaa285fa9214e6ca81c597e"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_027/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_027/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_027/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_027/report.json",
+    "sha256": "89373b80dc795065444eb5a75a0220901ba66a55b34e164510068fb08c2c7a41"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_028/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_028/done.json",
+    "sha256": "69aca4f56b35225b330739f3a24719cba9cd61a4221aab5bc46dfa60085846b8"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_028/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_028/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_028/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_028/report.json",
+    "sha256": "7a1d0d058557bcdd773e22bb5634d5d4504d02c8319b32256a6c0320e34a385b"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_029/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_029/done.json",
+    "sha256": "7eb02f7c65c38b9a5e99c806f428789f4e77db1ce77a6b020751d74d8233d014"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_029/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_029/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_029/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_029/report.json",
+    "sha256": "d83fc00f402fd4e24ad0f7dfa929261d89c5262fac1cf8dd900a9df7ea805fd8"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_030/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_030/done.json",
+    "sha256": "e01def583bad3e57c0ba45f35d0f0ecb207137c038b464c266c7ad34311f4efc"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_030/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_030/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_030/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_030/report.json",
+    "sha256": "4584bc26bfc0b1f424cf7a99eba947d0dccdda1d564fb7ebd3e9885971cc546c"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_031/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_031/done.json",
+    "sha256": "e88b72a2b9e2cad8c904c1d11227be8460fccdf3c3063cb4ef748acab3c46591"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_031/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_031/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_031/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_031/report.json",
+    "sha256": "f8e30e162e9f834aaca805af28ca1492e5eb85cc9887280d120ff8d78d1b5e98"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_032/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_032/done.json",
+    "sha256": "795a9fb996ed81cd1691eca25da8235f2ecefec5e6f4eec9d1ac9d1b383806ea"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_032/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_032/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_032/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_032/report.json",
+    "sha256": "6028ed4084c701c23373b85df09e9ddaa6751579c4842a0158a1be842d58fdbe"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_033/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_033/done.json",
+    "sha256": "b0b30d335be7e3d5894fcefeca2bd26136c53ac3c60638410189d930f475cc67"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_033/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_033/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_033/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_033/report.json",
+    "sha256": "4f63f44349c701fb789fa419c9069891dcbf5fc1e51ba93feb63231b90cdf689"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_034/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_034/done.json",
+    "sha256": "2304640fd7174280ce01c2f96f85e1e19c6a319385f70f8f118ac7000595726f"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_034/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_034/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_034/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_034/report.json",
+    "sha256": "dbc20cfad1a32741f8037a8d8fd3c2d84272c55a79988f3b01ac00bf5d99303f"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_035/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_035/done.json",
+    "sha256": "b6cdc70ff235a048d615de49709ede3a6640e0b1ae9443d931cb846d6ffaf68e"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_035/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_035/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_035/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_035/report.json",
+    "sha256": "766113e7df4a7a6cb380a8788eaa486272d149464d1543a78bbb54cbe8a5c455"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_036/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_036/done.json",
+    "sha256": "166a0551f69782785a866720c2baf420a56789a9ba1042f78b57d95f219ae318"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_036/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_036/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_036/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_036/report.json",
+    "sha256": "0bcdb2da74b4e04ccac4976d8facce6a9b5094c13e32e2bbf44f2e233514c6e6"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_037/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_037/done.json",
+    "sha256": "5c3c582a0ec9d9c365ed340052b771bb85e4a1cca5437938155607e9a8faed45"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_037/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_037/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_037/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_037/report.json",
+    "sha256": "010f831c92aff327d39b26045cc9a67cb33b4d285da6460740bc4089fba12c16"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_038/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_038/done.json",
+    "sha256": "b8fc35eae211556a321602e3c6c5baa551b171af17457df9f8f47b3cd5276012"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_038/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_038/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_038/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_038/report.json",
+    "sha256": "c58fd25bc82838e221c286bad33526f395912af8602d48565789d94b7c23da8f"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_039/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_039/done.json",
+    "sha256": "ee3fe6b5d72b38f5ae65287479a3261ab74f9121e4c333f835dd3e84f567cdd8"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_039/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_039/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_039/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_039/report.json",
+    "sha256": "88e765c9e7198c5399e0098bc19e41c13db372f8501112196b9089a628a7422c"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_040/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_040/done.json",
+    "sha256": "4ac90771e7cd7cc4bfbf51e972452f2ed261bd092980c72e52912146d3a73ffc"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_040/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_040/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_040/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_040/report.json",
+    "sha256": "64ca706386e0adbb53e450818334e901d1f1e39d8101e6eba7d475adc4e60447"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_041/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_041/done.json",
+    "sha256": "39a0fbcfe37a18856ac115e33378f61ad015e443f97dee9d0715df7f366c8412"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_041/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_041/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_041/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_041/report.json",
+    "sha256": "6cb632fa04375069d977d27e9deba4d3b4dbabbc35fd80df3788b1ea80258d92"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_042/done.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_042/done.json",
+    "sha256": "400c16ebe38a49397cef6dcc1fd75a25c21dbb41c34ad62914431bbe91bfa0e6"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_042/loaded_modules.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_042/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_042/report.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_042/report.json",
+    "sha256": "fa7aea40a2996003896f65a27bb9c31f702c4f9b82fc47959f3eb5f0ebb2e1c1"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_043/done.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_043/done.json",
+    "sha256": "908fdbb14176283ab6077a265908fd787282a1c3a65d1042c25745b908f62242"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_043/loaded_modules.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_043/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_043/report.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_043/report.json",
+    "sha256": "978d1844bac7de7699cc9d37aa1d39d3fca695b20fceafbdf7e2e27ff04b86cb"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_044/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_044/done.json",
+    "sha256": "f69f06840954f5e36e8bcd6000a6d7c4cda48346d69535c1ebe993db2771213b"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_044/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_044/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_044/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_044/report.json",
+    "sha256": "8c47a38b59f618bf457bbb9c83b09c1c5697ff7d7271519da8a5eef6f4cfc0f4"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_045/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_045/done.json",
+    "sha256": "e2e5e97f0363cdf15c74921b91cdbf465d3eeabad78a5ccc547bb77013a99305"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_045/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_045/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_045/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_045/report.json",
+    "sha256": "3327e1df1549518a7fd68b120a49d3ef5ba6ba82b2d958ee871b215d6dde8b98"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_046/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_046/done.json",
+    "sha256": "41c5e290c7500b1709fb2f8029618e0fd288d6e7503b3a18b7f062e0d9fafc6a"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_046/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_046/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_046/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_046/report.json",
+    "sha256": "e79d29eba5c7f3ab31aa29dcfb08ff4cfec181a2d416ccddcc04969682d4f22b"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_047/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_047/done.json",
+    "sha256": "ca8a3657f9561a68ab200426dd4660ca46691e33963292dd8f927ead3e7d1e65"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_047/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_047/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_047/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_047/report.json",
+    "sha256": "a34badfc920f49a10c32f0a3eb319531a654505403a13971f199714c2936a75c"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_048/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_048/done.json",
+    "sha256": "ca90c31206dbf5bf26ce1cfd7fab73fe414f358772bff7c3f774c4b83211ae49"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_048/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_048/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_048/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_048/report.json",
+    "sha256": "95483a046220412b3389ae96c804ac084aae1f8f8f190127c2b5a56f68826480"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_049/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_049/done.json",
+    "sha256": "547b806312643d16d0f8f3256c99c49e8dfa5b8fe2a74676ac9380d3ef9be6c8"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_049/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_049/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_049/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_049/report.json",
+    "sha256": "68d063143f717148b7f40e9d324c95d7a30f0a1cb67148e97673d1366532c47c"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_050/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_050/done.json",
+    "sha256": "9f1f470ff0f49565e86c310399d58c2d3d4adff8eaeaae186f6fe5dfab4c0435"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_050/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_050/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_050/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_050/report.json",
+    "sha256": "30594f7efeb4e8decda84074914a1dc560893b3e4cf6647900d60b0cbfc29686"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_051/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_051/done.json",
+    "sha256": "dd2b9ff166713df43c0f455bd033e4975160a0ae31f016a902c8a29fdae47a19"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_051/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_051/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_051/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_051/report.json",
+    "sha256": "a62892b07bce43f42c063989497b14475238e85957218706d80a6e899b526d87"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_052/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_052/done.json",
+    "sha256": "b7c57333dd4501058297c61cf081a0c3be4272058351689c60793dcf88a63d14"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_052/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_052/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_052/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_052/report.json",
+    "sha256": "ce2cd543ef926e122a9730aadcf84af9847384e7f8d4a56854e833310ee8fb75"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_053/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_053/done.json",
+    "sha256": "97f95928e59f56063cd83f87445ecf97d7f19d300bd6d4ced06ea7399573d3c6"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_053/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_053/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_053/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_053/report.json",
+    "sha256": "5cd9754c6b6c670ce3f810cdb13f805d457533c51d8e7a336a260104da7359d9"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_054/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_054/done.json",
+    "sha256": "b107071deb61cf25c5b6da0f59ea1c22ec9a0da6a4881814e576587911df375e"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_054/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_054/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_054/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_054/report.json",
+    "sha256": "d12427269f84e36e95ddf35d7209eef4dbb2580f94bd17482190a5db6a1cb7cd"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_055/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_055/done.json",
+    "sha256": "bd12e61388b9adc9a2e57cd012930648cf8294a1a1735e9bf206e04bae8c5361"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_055/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_055/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_055/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_055/report.json",
+    "sha256": "87f4b7bbb6153671369a66ed2d02640d6f8ad8f92a76b93404e050853231cf52"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_056/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_056/done.json",
+    "sha256": "9d8789e8efdfd3ae75493691c482a5c8e27f11ff40cae9e4e940216be2a07b94"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_056/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_056/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_056/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_056/report.json",
+    "sha256": "b0e18beb28183461055e20a643570c8630da53723a405573f81a5ca3659c7f0e"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_057/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_057/done.json",
+    "sha256": "9a1f6cfebd094fd3ae8fcb0359a1c6cc252fbc3a6efd71803312c8d86546eb40"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_057/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_057/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_057/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_057/report.json",
+    "sha256": "31f211dde5f2fc75298e447dea0eb719745043c6f29a9480a397f8ef87e4ff6c"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_058/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_058/done.json",
+    "sha256": "0d35b761e739a20ef9d1cb57afce7eb3158ea30279850f51c82a729a496f29be"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_058/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_058/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_058/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_058/report.json",
+    "sha256": "47053345cf07989b8a74b82fb112d69788d0c02ab22b29b240718f3465e3f595"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_059/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_059/done.json",
+    "sha256": "bff1fc57bf2a4975bf5b73406eb535282c0edff8cdfaaadf36f5db72ffcc9517"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_059/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_059/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_059/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_059/report.json",
+    "sha256": "c38a323ba19f42a39996d5ab68761e7af6ab7d8e205c291541144227e8349b36"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_060/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_060/done.json",
+    "sha256": "ecdbfb1e31e5bd24a53b2aecafd9d4ab3e26f89dbddbe3fc7ca4cc44e45dba1e"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_060/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_060/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_060/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_060/report.json",
+    "sha256": "fcea0050b99b54b66ca17ba31b106c89df9c33e70fad513d6264c1ac7a728ace"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_061/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_061/done.json",
+    "sha256": "797a24a2169292296e1df17bd417a0d899443478ce43bb45ec23ff2223129171"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_061/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_061/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_061/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_061/report.json",
+    "sha256": "94c547e9daa19da4f4d819a93d7fe15ade6d10150a8c8c3425995231123a05f8"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_062/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_062/done.json",
+    "sha256": "b8f0700afca278941fc26f1795a464a92b9e4808872e3357d8e93c1672b04500"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_062/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_062/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_062/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_062/report.json",
+    "sha256": "6881eeb7330f278a6b4a93154c8f956f58ca0f11be61bc7e30cf7892568f6e3c"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_063/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_063/done.json",
+    "sha256": "8e90a2b49f778531b542a5dfb5212e254804d6c07041effc3753c61b85aad0d9"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_063/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_063/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_063/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_063/report.json",
+    "sha256": "8c9a6de8ad0c47ece8b0c51e35db4a4b088c80a9fa0e04fef158589c1e53be43"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_064/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_064/done.json",
+    "sha256": "dfa0e0a2f9a005f43a306005b9762b37cb3a9df278a169ca89e6cde19406687c"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_064/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_064/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_064/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_064/report.json",
+    "sha256": "b62c3d634c3628e07a39ebbc6b0fcaf875920763a8188aaa922bc6a051d74c85"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_065/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_065/done.json",
+    "sha256": "34583065a8ab1dba05d5eeec6a0f5d79d693d051d352c13a4d7d0f1005b24c9d"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_065/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_065/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_065/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_065/report.json",
+    "sha256": "6c66a7e0485af886118bdda39d44430b357ed938773bb3087efc3d1a2c0803cf"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_066/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_066/done.json",
+    "sha256": "4021fb321ac7b6fccd10d56ae52929b47f5a33788fd0f7a3178c5dba4c08343a"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_066/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_066/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_066/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_066/report.json",
+    "sha256": "ccfc97ccdb6eefb2a110b0b640bddbc880873c111e89d32078b02ec249db8cbe"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_067/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_067/done.json",
+    "sha256": "ac71f8c5b4ba483935cb962d0b7ef52088d0530b842bf9feee0fe2beddd5010e"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_067/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_067/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_067/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_067/report.json",
+    "sha256": "a228a391eb7c7f270c0fe4d3bb51369a124061d13f0e84939e160d3c5374399c"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_068/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_068/done.json",
+    "sha256": "dc730eb3cc6f5b144439089f301bb5e31197f356e94a153749bd2f0a36dd772a"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_068/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_068/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_068/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_068/report.json",
+    "sha256": "55e26dff04a955357ea847915f35c7e870b264aa5e8457a3e5495d0d371211f2"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_069/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_069/done.json",
+    "sha256": "e9c7615871ed71b5bd1370bf47c6088870afd8b0a42caf08e660c6fb3f603f0e"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_069/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_069/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_069/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_069/report.json",
+    "sha256": "ca2e7bc6ce7e48e7e6817c7f04d0e22a99114f49c7684944cd30a9f6b4a7d929"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_070/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_070/done.json",
+    "sha256": "8f279bdcfdfaadee7369a28120198f8c9be2f3ba9eeabb471b70de17c766ee0b"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_070/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_070/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_070/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_070/report.json",
+    "sha256": "f087166fa3b4e887b97e4164c486d121962c02379efcd16c674e937fddc2c941"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_071/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_071/done.json",
+    "sha256": "8e6b34cdc80f758ad53f900268b89742b45010afa1b90fa7cea9c6cd22688293"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_071/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_071/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_071/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_071/report.json",
+    "sha256": "9b6906b7b7f7c3ef1e1c1143370931fb7660c2ac87003629ad5afa489055e223"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_072/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_072/done.json",
+    "sha256": "c7fba9d0d6a4903df5dc4d683d40b51b951fbc6833333a79c1156f244413a984"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_072/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_072/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_072/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_072/report.json",
+    "sha256": "77b68016bba31833818241de94949c65a3b1887eadcfe32aada7af82f2f2c675"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_073/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_073/done.json",
+    "sha256": "62b85f189f99eea0c6773d6db5c30d2c7c16ce57818e71d66d36fce2551f836d"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_073/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_073/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_073/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_073/report.json",
+    "sha256": "06afc1bdef2333201b0a18ba28c27d1af5c02626a6d9411565287c434035d7c6"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_074/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_074/done.json",
+    "sha256": "6213431a1c9d5472673a7582c9cfedc09ca9190d1ae8ca3e843007b0f6ebf38a"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_074/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_074/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_074/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_074/report.json",
+    "sha256": "e10969326bb18ea839b2ea0fc6217f600d856e174b78e2dcd56028d7887dc497"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_075/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_075/done.json",
+    "sha256": "3b4560c0451db36721dfb1b758cc1042acdad7089c09081f845406e2d45e9512"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_075/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_075/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_075/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_075/report.json",
+    "sha256": "f60319d7c1359b3dafdf53f25ff5b9e3ef4106b6c7eaac8770bab4dfab737c4d"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_076/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_076/done.json",
+    "sha256": "161bd1ee4801ba56a95dfda02f33536324e7f7c43897a81cfe0aaddca45deee6"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_076/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_076/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_076/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_076/report.json",
+    "sha256": "229054fa53dad359853a1afd3fc8cbca1e1d77c8b3cdddf9a40aa3879dc06e6b"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_077/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_077/done.json",
+    "sha256": "ed16483d63ea57c6a9b473fcb6cec0e191ff6d0c025cf8a8908647266e7fb6fe"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_077/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_077/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_077/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_077/report.json",
+    "sha256": "f9092c040097fdd49c41f7b90ad3f1e2fafdb08609f230cbde11bf0f69290f67"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_078/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_078/done.json",
+    "sha256": "4eb5d2175300039bb63957ba23c386ae10e8db2dc61a719495d7b5bc50be5255"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_078/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_078/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_078/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_078/report.json",
+    "sha256": "6587535c9b530addf864b16d80c94c9e736c4a3b1d721486555510dfaeed7599"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_079/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_079/done.json",
+    "sha256": "336006f1465c6cd81c8606f9ddd89c0e1ed874a70795e9454cd72df9462053ec"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_079/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_079/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_079/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_079/report.json",
+    "sha256": "eb0806d8ad43f88506cfd207925b36d908ea6267a7f138de27bc0e265ded2756"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_080/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_080/done.json",
+    "sha256": "576c9b4ec4d3ee2219d53ccfd010d05f45bbaac2fc2d7e16640865b8c15ef381"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_080/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_080/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_080/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_080/report.json",
+    "sha256": "959f1518eeda78c8e7b50aa9151edac2d52013ea0490dc7092037e90ec0b156d"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_081/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_081/done.json",
+    "sha256": "dcdf5a5e8f3cfe8aba32294a7a2c88d8e485f5d6dc607e4cf2c97c1724021701"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_081/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_081/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_081/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_081/report.json",
+    "sha256": "739cd200f2ec7d39aa6cb2a448010a672ccf9c2dff6913467b205386fc419ee1"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_082/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_082/done.json",
+    "sha256": "84c5cc51273e3d515521b9409d29513b12d1e0a78021082ae11552196e41d348"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_082/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_082/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_082/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_082/report.json",
+    "sha256": "0183d447db797e043e6a4d8a7abcee1d7b0356133ce34050b35f052c0316d829"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_083/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_083/done.json",
+    "sha256": "0c31e5330f96225326c340bd5fe5ed61b777bd218845fa9d6b149b2b4f629d5c"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_083/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_083/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_083/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_083/report.json",
+    "sha256": "25e31ac0ed876831e7ba23ed6c2731479375b683465feb7b16c128c5dad61aa1"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_084/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_084/done.json",
+    "sha256": "870ac402fe92a0f3e628f11abc31738755aa5972c0ccbacce871c45f8bf2f328"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_084/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_084/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_084/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_084/report.json",
+    "sha256": "92dda12f903e5e52749f11c20961000b6670fc225cc82d5c4d3478dc596c4a49"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_085/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_085/done.json",
+    "sha256": "df42171d6a980ef1835adce747d5dba411e5d9096989d38c4d40cb2d4b3bd4e4"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_085/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_085/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_085/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_085/report.json",
+    "sha256": "bf9f64c97129519ce4967283493a759191ce834eaef857cdb8ead07660a12bf6"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_086/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_086/done.json",
+    "sha256": "df4fb7f1103bb66eda998a9cb2e034cd3116a03d3368af2a924e9df5a7ac8b4f"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_086/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_086/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_086/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_086/report.json",
+    "sha256": "18d008784c30c79146598b28d773cb14ee52bffccd7939647bf5df7e2b676096"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_087/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_087/done.json",
+    "sha256": "a6cc22ca1521019d414c82a5c9708afa5e13ceed671daca892b1ce482784620f"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_087/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_087/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_087/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_087/report.json",
+    "sha256": "409d3f18be4228fc76bce5595edd61027cecd2762ca0bbb20c26338f08814687"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_088/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_088/done.json",
+    "sha256": "cb26e08f39fdc326aea8a917226d7bcc540f77a96aca5182dbd6dac8d0e1bcd1"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_088/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_088/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_088/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_088/report.json",
+    "sha256": "5695e5b2f8795b1913a3fbabd9060a2f78cde408fdc82452d437e501d5265ef0"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_089/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_089/done.json",
+    "sha256": "44ce7552fa1fc64009350401f8b587383a6ad4a3a3895f7276f802e03e8b8714"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_089/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_089/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_089/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_089/report.json",
+    "sha256": "bae4ee063f6eb8800956db1ea0eec3478e0818952fb28dcae44cb11d95238857"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_090/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_090/done.json",
+    "sha256": "6741d469f5c6e200a98ddc3112bb0c8f0aa5e03564f0c56d4370c5f2513a2160"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_090/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_090/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_090/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_090/report.json",
+    "sha256": "d6e79acb718f530aa29b4b12935fee2f2edf38f52df514f160fbe7030914a730"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_091/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_091/done.json",
+    "sha256": "b9bb42c4b09bcc32f97a252c168b02125a39094fea15793ff05b3f342db86392"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_091/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_091/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_091/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_091/report.json",
+    "sha256": "314d022cf56217f1d09ae4ae73fd3aec5db6782a4a13d42e38dbfa2663d49f95"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_092/done.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_092/done.json",
+    "sha256": "8d394e1ee6e6312ba875949f7aedf70ab4106bac72c47c8ee5b9c91da3af9762"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_092/loaded_modules.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_092/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_092/report.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_092/report.json",
+    "sha256": "efc5b92e1769eb300f11450db6880eb9eb21856ecaf8942b965659297e88c124"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_093/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_093/done.json",
+    "sha256": "d5253988521a189481cf7cd45d74addfc2e7944e3c6b6b343ca35b1b0cf08d6e"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_093/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_093/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_093/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_093/report.json",
+    "sha256": "921286b54b701bbf80ed3f0490cae507e6227a3c798467c5298d3be2f4e1333e"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_094/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_094/done.json",
+    "sha256": "9e38b6e13da0096ee2738e9ce88d7266d67953522ac9556ed78bfd4e72dc396b"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_094/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_094/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_094/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_094/report.json",
+    "sha256": "27ef94b4912959a1b9bed545789b91d4591586085cf3f226bc8ccaacabe84d7e"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_095/done.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_095/done.json",
+    "sha256": "7a827aa606ec4937f310b65025ada7b53d6f62819c6dc6a791106f4a8f97454d"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_095/loaded_modules.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_095/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_095/report.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_095/report.json",
+    "sha256": "6c9d3d3ed841febf49d561f55b5c26fb660e36984b300e4b09b3af55ebfbf760"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_096/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_096/done.json",
+    "sha256": "5869d1cdc16eb6fe0079f58d1ab5bacc1f8de8a2f68a617863c6d6d05395b43e"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_096/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_096/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_096/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_096/report.json",
+    "sha256": "197834fa02c6b13595956b340b8bfbfac197aaf5377bb601db751fbb87abb1cc"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_097/done.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_097/done.json",
+    "sha256": "9b8bbd7d05802dd380639f51368f3cb338a10a5f9b1072ecab07d15d96e0eede"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_097/loaded_modules.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_097/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_097/report.json",
+    "location": "experiments/single_hole/evaluation/independent100/cases/e_independent_097/report.json",
+    "sha256": "0167cf75013575ee98ebb6d85b2d341e46285345af3799d2fea2dfb80cf36632"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_098/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_098/done.json",
+    "sha256": "ba003d7ea4c46ea902640027636938804a20bcb22a363a52c75cd6497f977baf"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_098/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_098/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_098/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_098/report.json",
+    "sha256": "99a009a2954ba0358ebf4c90c84c58cb43c858fb57c6f072b41b8372f6d8e06c"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_099/done.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_099/done.json",
+    "sha256": "7af660856e7cde32fed11234276f7dbc634c3f9b84cc81b61bf64d8fad52e248"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_099/loaded_modules.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_099/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases/e_independent_099/report.json",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/independent100/cases/e_independent_099/report.json",
+    "sha256": "14713edad877122ea513c67348b95a417fb56ceb49b63aeea69cb41b12f3a9dc"
+  },
+  {
+    "original": "experiments/evaluation/independent100/cases.csv",
+    "location": "experiments/single_hole/evaluation/independent100/cases.csv",
+    "sha256": "942c7b691438fe17170ccf8d36d6c47a41ec6f487ea819ce6a91aa5987fdb62f"
+  },
+  {
+    "original": "experiments/evaluation/independent100/failures.json",
+    "location": "experiments/single_hole/evaluation/independent100/failures.json",
+    "sha256": "d432c1268c8a5d85f0ec4842286d3083d5c0990aa973862f7e11e10f0351df43"
+  },
+  {
+    "original": "experiments/evaluation/independent100/historical_seed_audit.json",
+    "location": "experiments/single_hole/evaluation/independent100/historical_seed_audit.json",
+    "sha256": "4d7e4e6bdc168b3601fb59caee71432618eb086ed57b8acd1b49e97b7263f9d4"
+  },
+  {
+    "original": "experiments/evaluation/independent100/plan.json",
+    "location": "experiments/single_hole/evaluation/independent100/plan.json",
+    "sha256": "2974d8ba6159ef745c54832eb4544c790142deabe0ed5f5159ffba297bb95279"
+  },
+  {
+    "original": "experiments/evaluation/independent100/summary.json",
+    "location": "experiments/single_hole/evaluation/independent100/summary.json",
+    "sha256": "0a000413d22a20364ab233b692ee4f04a12a52023edf857d7a427018402b5d91"
+  },
+  {
+    "original": "experiments/evaluation/original/LOCAL_TEST_REPORT.txt",
+    "location": "experiments/single_hole/evaluation/original/LOCAL_TEST_REPORT.txt",
+    "sha256": "d27b34fe6058a0d9d4cdfb665aa0a68733692b7dba72bd29bf78407868fa6837"
+  },
+  {
+    "original": "experiments/evaluation/original/README_CN.md",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!experiments/evaluation/original/README_CN.md",
+    "sha256": "863dd6fe2e5fece43fefdc31437c7b4d7f32ba1fa0e72a3fa92185fba094a473"
+  },
+  {
+    "original": "experiments/evaluation/original/SHA256.txt",
+    "location": "experiments/single_hole/evaluation/original/SHA256.txt",
+    "sha256": "50a1a4642f47d97dbe01dbe1481aba5ad2db215d8b16d3a34a53f3f062c909d1"
+  },
+  {
+    "original": "experiments/evaluation/original/run_eval.py",
+    "location": "experiments/single_hole/evaluation/original/run_eval.py",
+    "sha256": "0a0bc62378b18c3b09e62974338a6fdd9a67cc289a67cfa1cb9e2e93ef97634f"
+  },
+  {
+    "original": "experiments/evaluation/original/run_independent.sh",
+    "location": "experiments/single_hole/evaluation/original/run_independent.sh",
+    "sha256": "293e7e83111d93446961cb7b2a2d404e8c7755fe34f58275de82733289937a66"
+  },
+  {
+    "original": "experiments/evaluation/original/test_local.py",
+    "location": "experiments/single_hole/evaluation/original/test_local.py",
+    "sha256": "68ebf96feb08e78b53e2aa19e95a54ff929430eeae8a521247b9c44d799a3102"
+  },
+  {
+    "original": "experiments/evaluation/plan.json",
+    "location": "experiments/single_hole/evaluation/plan.json",
+    "sha256": "2974d8ba6159ef745c54832eb4544c790142deabe0ed5f5159ffba297bb95279"
+  },
+  {
+    "original": "experiments/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/outputs/20261207T134445256021Z/e_independent_000/command.json",
+    "location": "experiments/single_hole/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/outputs/20261207T134445256021Z/e_independent_000/command.json",
+    "sha256": "36381032e298f5cda8c19410ab8edf2e4d49179e03108fd0474bfd6b48715647"
+  },
+  {
+    "original": "experiments/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/outputs/20261207T134445256021Z/e_independent_000/console.log",
+    "location": "experiments/single_hole/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/outputs/20261207T134445256021Z/e_independent_000/console.log",
+    "sha256": "d452aa66dc1060bb9f879a143ec30534bd8c34115806cfa89c3ebbc62e91164d"
+  },
+  {
+    "original": "experiments/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/outputs/20261207T134445256021Z/e_independent_000/loaded_modules.json",
+    "location": "experiments/single_hole/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/outputs/20261207T134445256021Z/e_independent_000/loaded_modules.json",
+    "sha256": "b9f7e7f496d7a013c4cde49e7b624d59e6c13a515d506d469c3b732afbf67136"
+  },
+  {
+    "original": "experiments/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/outputs/20261207T134445256021Z/e_independent_000/nominal_geometry.json",
+    "location": "experiments/single_hole/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/outputs/20261207T134445256021Z/e_independent_000/nominal_geometry.json",
+    "sha256": "20843ca01895eae98cd4b5d592f22fa5268a10097d948fcd9fc77a49458057a6"
+  },
+  {
+    "original": "experiments/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/outputs/20261207T134445256021Z/e_independent_000/report.json",
+    "location": "experiments/single_hole/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/outputs/20261207T134445256021Z/e_independent_000/report.json",
+    "sha256": "1734a3d908eab3117e8cb2fade95bd43c7061b9712649c77666db76f2fb4f3f9"
+  },
+  {
+    "original": "experiments/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/outputs/20261207T134445256021Z/run_plan.json",
+    "location": "experiments/single_hole/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/outputs/20261207T134445256021Z/run_plan.json",
+    "sha256": "03debde651bfbf0b0da566725b44fe2c8407b7cf161acb18012f0f8196049748"
+  },
+  {
+    "original": "experiments/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/outputs/20261207T134445256021Z/summary.json",
+    "location": "experiments/single_hole/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/outputs/20261207T134445256021Z/summary.json",
+    "sha256": "444e6a4550c99ba3eb03aa9deb7b35e5c7c8ca7d1f1dd4e28ea44062307d4fa5"
+  },
+  {
+    "original": "experiments/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/rc1_smoke.log",
+    "location": "experiments/single_hole/evaluation/smoke/RC1/FR3_SingleHole_Final_E_V1.0/rc1_smoke.log",
+    "sha256": "d8af31155f4e9f661d86053eec11be751f7744864e4db06ab548b1d4813266e7"
+  },
+  {
+    "original": "experiments/evaluation/smoke/RC2/FR3_SingleHole_Final_E_V1.0/rc2_review.log",
+    "location": "experiments/single_hole/evaluation/smoke/RC2/FR3_SingleHole_Final_E_V1.0/rc2_review.log",
+    "sha256": "2165db4cae0226459b6baa8499cedf3b8496295c36f54006c64f89ccfef03a2e"
+  },
+  {
+    "original": "experiments/evaluation/smoke/verified_review.json",
+    "location": "experiments/single_hole/evaluation/smoke/verified_review.json",
+    "sha256": "a340d10c03dc4c981995b8c7fb549f19fa2851945d7f49f4b1383ef8d3fefa80"
+  },
+  {
+    "original": "experiments/evaluation/summary.json",
+    "location": "experiments/single_hole/evaluation/summary.json",
+    "sha256": "0a000413d22a20364ab233b692ee4f04a12a52023edf857d7a427018402b5d91"
+  },
+  {
+    "original": "experiments/evidence_index.json",
+    "location": "experiments/single_hole/evidence_index.json",
+    "sha256": "1db0ab0e6adec2f6511f2610a57c3a47de7ed257cf552e186c16ac962c678ac1"
+  },
+  {
+    "original": "experiments/training/historical_source/formal/formal_entrypoint.py",
+    "location": "experiments/single_hole/training/historical_source/formal/formal_entrypoint.py",
+    "sha256": "09db137954ed85f0f64fcadf0c45972850c9ead298501d2bd415b6cbf054bd88"
+  },
+  {
+    "original": "experiments/training/historical_source/formal/formal_runtime.py",
+    "location": "experiments/single_hole/training/historical_source/formal/formal_runtime.py",
+    "sha256": "07034571e6546745eefb27e9113478a493a1745661d294a4b14a772ec832ca19"
+  },
+  {
+    "original": "experiments/training/historical_source/formal/legal_training_reward.py",
+    "location": "experiments/single_hole/training/historical_source/formal/legal_training_reward.py",
+    "sha256": "20cc3c886d732bf81a1ef477146e4b5756b8d509fd4604ed85b56741d59688a9"
+  },
+  {
+    "original": "experiments/training/historical_source/formal/phase1a_entrypoint.py",
+    "location": "experiments/single_hole/training/historical_source/formal/phase1a_entrypoint.py",
+    "sha256": "ed1b88518b1ff90cd39258064ea1018ad08f04d571e896aabab07408901aa1c8"
+  },
+  {
+    "original": "experiments/training/historical_source/formal/phase1a_runtime.py",
+    "location": "experiments/single_hole/training/historical_source/formal/phase1a_runtime.py",
+    "sha256": "e35828bd5be6936c6e70b0776984fb084eecf4404a1335a540d2374c3e5f083c"
+  },
+  {
+    "original": "experiments/training/historical_source/formal/physical_episode_reset.py",
+    "location": "experiments/single_hole/training/historical_source/formal/physical_episode_reset.py",
+    "sha256": "066c2dbe570ac351936fc7abdf64e761d1aa35fc3054b2dcfd712208524954cd"
+  },
+  {
+    "original": "experiments/training/historical_source/formal/physx_proof.py",
+    "location": "experiments/single_hole/training/historical_source/formal/physx_proof.py",
+    "sha256": "fd10cc2dc217c5bb0bc853fa00b26c96053564e5f312c5115d06a858df7c75ca"
+  },
+  {
+    "original": "experiments/training/historical_source/formal/ppo_core.py",
+    "location": "experiments/single_hole/training/historical_source/formal/ppo_core.py",
+    "sha256": "99baea275124aeee4cacb7866bbbb676537389eda9d5433738acaffc055a1d5a"
+  },
+  {
+    "original": "experiments/training/historical_source/formal/reward_contract.py",
+    "location": "experiments/single_hole/training/historical_source/formal/reward_contract.py",
+    "sha256": "a5d10bc1950274cdae2b8bacdf94eb7bc3d902b5b226e8d69f956ed6d1ba1760"
+  },
+  {
+    "original": "experiments/training/historical_source/formal/static_precontact_gate.py",
+    "location": "experiments/single_hole/training/historical_source/formal/static_precontact_gate.py",
+    "sha256": "ce790865b6ab785e85e16183cab3d6fed9645879bbb263966dcc0e248c1db8a2"
+  },
+  {
+    "original": "experiments/training/historical_source/formal/success_evidence_gate.py",
+    "location": "experiments/single_hole/training/historical_source/formal/success_evidence_gate.py",
+    "sha256": "21989709cf0058c18be12a14d2689d9699495b6af56e87db45b2a832321c7833"
+  },
+  {
+    "original": "experiments/training/historical_source/formal/unified_observation.py",
+    "location": "experiments/single_hole/training/historical_source/formal/unified_observation.py",
+    "sha256": "ff5f644276f0180d9d44417f1d9527f617b063190a9dd611121be1dbf5374cb7"
+  },
+  {
+    "original": "experiments/training/historical_source/longtrain/legal_training_reward.py",
+    "location": "experiments/single_hole/training/historical_source/longtrain/legal_training_reward.py",
+    "sha256": "27ed0ddadc55d5cc1f1185a03d40f76a210ea611cb90e83bae94076b0b01cab0"
+  },
+  {
+    "original": "experiments/training/historical_source/longtrain/longrun_update.py",
+    "location": "experiments/single_hole/training/historical_source/longtrain/longrun_update.py",
+    "sha256": "7510288f6e3ed45d4ab9db9febc6a4d08a446c679798b9b21c8f0e216d6e8350"
+  },
+  {
+    "original": "experiments/training/historical_source/longtrain/memory_policy_obs.py",
+    "location": "experiments/single_hole/training/historical_source/longtrain/memory_policy_obs.py",
+    "sha256": "471e8b7fb6c3896eee0aa2d2ac094e6eff0332011747080e39f0c70d2aae6ca5"
+  },
+  {
+    "original": "experiments/training/historical_source/longtrain/phase1a_entrypoint.py",
+    "location": "experiments/single_hole/training/historical_source/longtrain/phase1a_entrypoint.py",
+    "sha256": "4a01737154272907899955c50c52c427e1059fd2bd7541d5676c8acc43456cc7"
+  },
+  {
+    "original": "experiments/training/historical_source/longtrain/phase1a_runtime.py",
+    "location": "experiments/single_hole/training/historical_source/longtrain/phase1a_runtime.py",
+    "sha256": "a737d5e0608c6cf41e4e1ac69a437618c678e32487ec249d832bf4d2a41253c9"
+  },
+  {
+    "original": "experiments/training/original/PACKAGE_SHA256.txt",
+    "location": "experiments/single_hole/training/original/PACKAGE_SHA256.txt",
+    "sha256": "2c9d5a4a6594d55d6a5b1b88041e94161921a04ef5177b0cfd4a3ab5ca210356"
+  },
+  {
+    "original": "experiments/training/original/STOP_AFTER_ROUND",
+    "location": "experiments/single_hole/training/original/STOP_AFTER_ROUND",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "original": "experiments/training/original/scheduler.py",
+    "location": "experiments/single_hole/training/original/scheduler.py",
+    "sha256": "473ede5bb729cb57c7101f2536b276ac4c3c0a75da2a504fa5e145836818db03"
+  },
+  {
+    "original": "main.py",
+    "location": "experiments/single_hole/provenance/main.py",
+    "sha256": "d1728d89a56b7eca84f31c44715c949029204e9d1ef98ab239b02ef9b7943751"
+  },
+  {
+    "original": "src/formal/generated/flange_phase1a.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/simulation/generated/flange_phase1a.py",
+    "sha256": "f22729d12fce409c95784f447c4855567ed09cbedf522935f90e19b7d1fe6e8e"
+  },
+  {
+    "original": "src/formal/src/baseline/offline_rgbd_geometry.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/simulation/src/baseline/offline_rgbd_geometry.py",
+    "sha256": "908f5f007893db075fe7087ca88598c28c57ca1260fe565a26961d5db2776dae"
+  },
+  {
+    "original": "src/formal/src/flange_only_scene.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/simulation/src/flange_only_scene.py",
+    "sha256": "e465216d04241e9a32c0f14ba0864256ce6122edb61315e9b254f7de2093fd4d"
+  },
+  {
+    "original": "src/formal/src/joint_memory.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/simulation/src/joint_memory.py",
+    "sha256": "d25289cf8761050ed2733acd5a02bcc28f37e75da8afb60f0bad7aec0f6921be"
+  },
+  {
+    "original": "src/formal/src/nominal_wrist_axis_prior.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/simulation/src/nominal_wrist_axis_prior.py",
+    "sha256": "678cc4dffd360197519273b2df414d84555fdce1d3e1065049ef3241249ea06f"
+  },
+  {
+    "original": "src/formal/src/physx_mass_ownership.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/simulation/src/physx_mass_ownership.py",
+    "sha256": "54de1aee9ff7ba036d9c8c3d3b49dab8e8764f238e388391bcd4d6055b2bbfd6"
+  },
+  {
+    "original": "src/formal/src/reference/wrist_mount.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/simulation/src/reference/wrist_mount.py",
+    "sha256": "026180d52122950e143ae3ac9c5c0496afcdc38f601f87aa27f4414f24546a5e"
+  },
+  {
+    "original": "src/formal/src/verified_nominal_chain.json",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/simulation/src/verified_nominal_chain.json",
+    "sha256": "c72ca816d558caa2645c8fdd62aea06ff01d590be298ec91b6c3637676884593"
+  },
+  {
+    "original": "src/formal/src/wrist_memory_observation.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/simulation/src/wrist_memory_observation.py",
+    "sha256": "9a9820b6821aef3fd0f9c4743e7d617b2a32c3fba9413e86241860e322b6fceb"
+  },
+  {
+    "original": "src/project/src/fr3_sim/__init__.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/robotics/src/fr3_sim/__init__.py",
+    "sha256": "c9ade4819fc25322be43684d1b2101a9999dcdb92bab1025322036a456f0cbef"
+  },
+  {
+    "original": "src/project/src/fr3_sim/control/__init__.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/robotics/src/fr3_sim/control/__init__.py",
+    "sha256": "48cd73f681732224036149ac3620da1d14c15aa09397d6dc838be567b2a7ace0"
+  },
+  {
+    "original": "src/project/src/fr3_sim/control/contact_guard.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/robotics/src/fr3_sim/control/contact_guard.py",
+    "sha256": "6ec6ca79b5b9cceaabcae8fbbeba07d98e2348bc676677bb5d8a20a243403cff"
+  },
+  {
+    "original": "src/project/src/fr3_sim/control/contact_wall_positive.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/robotics/src/fr3_sim/control/contact_wall_positive.py",
+    "sha256": "b97d7b9adb146fada78adf72e0c740031ad4fa112ee97b291cb40de65a146f84"
+  },
+  {
+    "original": "src/project/src/fr3_sim/control/gravity_ff.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/robotics/src/fr3_sim/control/gravity_ff.py",
+    "sha256": "a527ea984f62a808c87682d53ae6ca4619621eba5fab2cbce2ba945d047c0157"
+  },
+  {
+    "original": "src/project/src/fr3_sim/control/high_xy_profile.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/robotics/src/fr3_sim/control/high_xy_profile.py",
+    "sha256": "2ddd3ecd79398c9ce5f8dd0c99ca3c3b317a8e6580a13541ad73be0f797b11d0"
+  },
+  {
+    "original": "src/project/src/fr3_sim/control/ik.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/robotics/src/fr3_sim/control/ik.py",
+    "sha256": "34b20ca2df7509ce5542a5efdc6593a29e3569a52f9c6937fb90f3988f9ba8a4"
+  },
+  {
+    "original": "src/project/src/fr3_sim/control/preinsert_profile.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/robotics/src/fr3_sim/control/preinsert_profile.py",
+    "sha256": "e945c1142e046ed574edf5ee546fbb9dd8e7eee9883f2287bf1fb2cf2c860fe2"
+  },
+  {
+    "original": "src/project/src/fr3_sim/control/preinsert_schedule.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/robotics/src/fr3_sim/control/preinsert_schedule.py",
+    "sha256": "0bd7a36255f93f10acfa27e483cc42b30f7c8089addd853b52c92febe65720ac"
+  },
+  {
+    "original": "src/project/src/fr3_sim/geometry.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/robotics/src/fr3_sim/geometry.py",
+    "sha256": "6997a5d29fdcd5bb744295af265a3dff4d60394b362b4478232832e61dbe198d"
+  },
+  {
+    "original": "src/project/src/fr3_sim/ik_math.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/robotics/src/fr3_sim/ik_math.py",
+    "sha256": "d3e7befb2bcbc7459be0f0ebce6e6bdf84dd612d65d7d006f0c4e6307b8e8caf"
+  },
+  {
+    "original": "src/project/src/fr3_sim/perception/__init__.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/robotics/src/fr3_sim/perception/__init__.py",
+    "sha256": "443403871a8436bb32386f15bba31e3f61ffb9f39dc2f2bc35a0118420b568f0"
+  },
+  {
+    "original": "src/project/src/fr3_sim/perception/rgbd_health.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/robotics/src/fr3_sim/perception/rgbd_health.py",
+    "sha256": "1fdfb7fdd80c53f64d85183adff41200c541072c35645d69628a5c6d0b32f94d"
+  },
+  {
+    "original": "src/project/src/fr3_sim/perception/wrist_mount.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/robotics/src/fr3_sim/perception/wrist_mount.py",
+    "sha256": "026180d52122950e143ae3ac9c5c0496afcdc38f601f87aa27f4414f24546a5e"
+  },
+  {
+    "original": "src/train/action_contract.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/action_contract.py",
+    "sha256": "0456011429c915b7e71c4cab8037be7cf8d4667b572cae58d37f2a37683d0425"
+  },
+  {
+    "original": "src/train/active_visual_features.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/active_visual_features.py",
+    "sha256": "212aabd254639f8bc067c0f0ad2c1de8a8f282e01a779b82e60afe4b679e6e0b"
+  },
+  {
+    "original": "src/train/capture_depth.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/capture_depth.py",
+    "sha256": "890b4d378a261cde41a22beb405155cab263348a22b3ca3ad0f38b0957480d65"
+  },
+  {
+    "original": "src/train/contact_entry_contract.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/contact_entry_contract.py",
+    "sha256": "6af196dd558af94f2dd53f19346c85805de9be52ba0ffbab631570d4f9bbcbc5"
+  },
+  {
+    "original": "src/train/depth_hole_candidate.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/depth_hole_candidate.py",
+    "sha256": "fc839a68e9a3f8d9ba453fe2aebb52c2be00914f1cbad68e6f5b84a3529a7f7c"
+  },
+  {
+    "original": "src/train/depth_peg_candidate.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/depth_peg_candidate.py",
+    "sha256": "7b4faa17c6fb4ef66b2ec504cb2d6fb1978bfabfc10f9a953660e10552735bc3"
+  },
+  {
+    "original": "src/train/depth_relative_candidate.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/depth_relative_candidate.py",
+    "sha256": "fc674ecde46ace87a63b4c1e4190ad61d3114a43b42b236f78b4b6372eb70a6b"
+  },
+  {
+    "original": "src/train/evaluation_sidecar.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/evaluation_sidecar.py",
+    "sha256": "95e1ef7903d5fe22515012bb048c99c551cc965b0601d010d4cc8fd33a10028d"
+  },
+  {
+    "original": "src/train/flange_phase1a_contract.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/flange_phase1a_contract.py",
+    "sha256": "bf11a2fb02ae028b51892573ebf802767793373995d53561006a7b0e0f16514b"
+  },
+  {
+    "original": "src/train/formal_core.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/formal_core.py",
+    "sha256": "7377b4a3cc5209a826310d5db6ecd468f0981c0476d79a8b32dc51eb29b87756"
+  },
+  {
+    "original": "src/train/fresh_observation.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/fresh_observation.py",
+    "sha256": "e551bc1450d021183e7f375c9eb73d0fbc686469697e0a415167d830e2bd6d03"
+  },
+  {
+    "original": "src/train/fresh_reward.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/fresh_reward.py",
+    "sha256": "8ea532ad20e034efd59b8b236ae8888507a21e46b4d58fdc4d7dfbfc3c11ddf9"
+  },
+  {
+    "original": "src/train/geometry_memory.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/geometry_memory.py",
+    "sha256": "bfc758ca4377f7dd3dc47d0d8020ffcf105d02adb37684efa2e05ff59369bfb7"
+  },
+  {
+    "original": "src/train/geometry_obs.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/geometry_obs.py",
+    "sha256": "9cbb2f6baf45825fac80af293e4986b999cd83f5a22e969452530889acfaac07"
+  },
+  {
+    "original": "src/train/hole_center_estimator.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/hole_center_estimator.py",
+    "sha256": "a44e710744cd5415a6ba61d2a451710b3cf77d3ee9abad422ea6e1f632b51ed1"
+  },
+  {
+    "original": "src/train/initial_acquisition.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/initial_acquisition.py",
+    "sha256": "5f7116f55cfcf23e305e6517a58282244e376184a32b37de7c1bcf8e2b95d47c"
+  },
+  {
+    "original": "src/train/joint_progress.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/joint_progress.py",
+    "sha256": "c3e5a3de85cebb876ae3b087172fab32e78e8ea5fda4653d1ef6b27dceb55863"
+  },
+  {
+    "original": "src/train/legal_global_fusion.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/legal_global_fusion.py",
+    "sha256": "f0104e4c9bb8e0fd3f87a5edecfa794a7c2cd67fb591cbeaaa4fa55d350a2479"
+  },
+  {
+    "original": "src/train/legal_training_reward.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/legal_training_reward.py",
+    "sha256": "37b8e9d1d8bf40e652d37605e9fe68ec6fc0950a21b4d4956a587e202919b93c"
+  },
+  {
+    "original": "src/train/nearhole_curriculum.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/nearhole_curriculum.py",
+    "sha256": "930961a37b38ea33bbe3c795c2e76121eb6cf3694e2e70213fc5a1fbc4b805b3"
+  },
+  {
+    "original": "src/train/nominal_fr3_kinematics.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/nominal_fr3_kinematics.py",
+    "sha256": "882b2ce2fd1a7f54348b7b6776955839e708a84e877dbb92b9c07bd988ebcb0a"
+  },
+  {
+    "original": "src/train/nominal_ik_bridge.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/nominal_ik_bridge.py",
+    "sha256": "0a3d9f1ceaa33781eb4c79ae4c56847a80051decabad3e0fd659d05a61acabdf"
+  },
+  {
+    "original": "src/train/partial_wrist_bridge.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/partial_wrist_bridge.py",
+    "sha256": "f8a2eaf1e11016eb2bce287f7810ebb0ea9824d296b4f6aee3cb85863e6bbae8"
+  },
+  {
+    "original": "src/train/phase1a_entrypoint.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/phase1a_entrypoint.py",
+    "sha256": "776a626e473568641855da179a7896a7ab1d1d0175f0d44e78c2c83c6efdd27d"
+  },
+  {
+    "original": "src/train/phase1a_gae.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/phase1a_gae.py",
+    "sha256": "33db3c42181bb0fa6634c3ead739c5840c0a5fa8241367d2ed61787c757cf1c1"
+  },
+  {
+    "original": "src/train/phase1a_nominal_gravity.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/phase1a_nominal_gravity.py",
+    "sha256": "f0cda12ddaaea624d1f99b2c8ae57199bea091500873d0ebaaf1c5fa80542c71"
+  },
+  {
+    "original": "src/train/phase1a_runtime.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/phase1a_runtime.py",
+    "sha256": "68e0d763a6fed6578fb227b3f4b5630b74ccf23560a2feb2276787a1e2402be6"
+  },
+  {
+    "original": "src/train/ppo_core.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/ppo_core.py",
+    "sha256": "17ce769eebb509a8519fcc041190fd8248338061ce9c13c8a7ccbbb21ccd182c"
+  },
+  {
+    "original": "src/train/private_geometry_feedback.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/private_geometry_feedback.py",
+    "sha256": "8d4cf838db85abb06115d31e49d318e0b78e7e4b677ef7caaf3c9630186cdf09"
+  },
+  {
+    "original": "src/train/relative_obs.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/relative_obs.py",
+    "sha256": "da22f715bcb84cc27e361511d2be657a2de494b6224b7884958034ade3a64e43"
+  },
+  {
+    "original": "src/train/reward_sensor_proof.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/reward_sensor_proof.py",
+    "sha256": "3f446dad02b96e753038f0d2a48320e037561699c035d8f5582beead6393287e"
+  },
+  {
+    "original": "src/train/rgbd_geometry.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/rgbd_geometry.py",
+    "sha256": "4ddb0da2509489cd265c00dd4a76f3fb120a05095beb169f233fe6fdc3985956"
+  },
+  {
+    "original": "src/train/robust_geometry.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/robust_geometry.py",
+    "sha256": "740084de92016badeb0b1eb15a8cfb7c83968027df9b5933b6f9dda6cac66a16"
+  },
+  {
+    "original": "src/train/shallow_training_scalar.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/shallow_training_scalar.py",
+    "sha256": "b86886cc52844e2bc4dcfe8cf77001bb5b7e1f49c191d2e0195cafa82c960f08"
+  },
+  {
+    "original": "src/train/sidewall.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/sidewall.py",
+    "sha256": "18b0ee289cf7c93df2a8d36646610c1742f5bba621df7daeabe07c27c69cb2cb"
+  },
+  {
+    "original": "src/train/unified_observation.py",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!src/runtime/unified_observation.py",
+    "sha256": "80404137ec0126517e74aea18da3576b22b4f86b4c3e0331fe5d12ce964f0ef7"
+  },
+  {
+    "original": "verify_package.py",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!verify_package.py",
+    "sha256": "5ce474d7cd8a222ea8fd6f7187711a7fda9fa42f36a359a55ff457b76fc22973"
+  },
+  {
+    "original": "weights/E_100734.pt",
+    "location": "experiments/single_hole/archive/frozen_runtime.zip!weights/E_100734.pt",
+    "sha256": "951328f9ec7076d2ac7fa2044063ced8734c43133d363a96dc3817d78dca1b19"
+  },
+  {
+    "original": "weights/README.md",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!weights/README.md",
+    "sha256": "3ab9e81907bb7261d88abdfe0e2ed9211f7224fbbf64e594fe12069b2bb13756"
+  },
+  {
+    "original": "SHA256SUMS",
+    "location": "experiments/single_hole/archive/RC3_historical_records.zip!SHA256SUMS",
+    "sha256": "8f305c674485a5a572192f65a5f2120cbb463216e78b15141e7998973b6e2c26"
+  }
+]

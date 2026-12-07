@@ -1,0 +1,36 @@
+{
+  "status": "OFFLINE_EQUIVALENCE_PASS",
+  "counts": {
+    "action_mapping_rows": 106759,
+    "fk_jacobian_pairs": 100,
+    "ik_pairs": 100,
+    "actor_rows": 106759,
+    "trace_cases": 100,
+    "depth_frame_pairs": 12,
+    "wrist_relative_pairs": 12,
+    "joint_memory_rejection_pairs": 7,
+    "joint_memory_pairs": 5,
+    "encoder_pairs": 1000,
+    "scorer_pairs": 1000
+  },
+  "actor_new_old_exact_equal": true,
+  "actor_historical_max_abs_difference_cpu_batch": 1.7881393432617188e-07,
+  "mapping_recorded_max_abs_difference": 0.0,
+  "actual_physx_run": false,
+  "ik_inputs": "first recorded q/action per case, identical test soft limits; not a replay of original joint commands",
+  "physical_success_certified": false,
+  "static_core_method_ast_checks": [
+    "pre_physics",
+    "observe",
+    "legal_encoder_safety",
+    "audit_reset",
+    "private_reward_after_step (fixed HOME method rename only)"
+  ],
+  "original_rc3_relocation_hashes_verified": 476,
+  "standalone_candidate_dry_run": true,
+  "original_frozen_eval_and_demo_dry_run": true,
+  "formal_files": 33,
+  "formal_python_modules": 17,
+  "formal_source_lines": 5170,
+  "checkpoint_sha256": "951328f9ec7076d2ac7fa2044063ced8734c43133d363a96dc3817d78dca1b19"
+}

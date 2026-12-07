@@ -1,0 +1,42 @@
+{
+  "nominal_wrist_axis_prior": {
+    "path": "/eno/formal/src/nominal_wrist_axis_prior.py",
+    "sha256": "678cc4dffd360197519273b2df414d84555fdce1d3e1065049ef3241249ea06f"
+  },
+  "phase1a_runtime": {
+    "path": "/eno/train/src/phase1a_runtime.py",
+    "sha256": "68e0d763a6fed6578fb227b3f4b5630b74ccf23560a2feb2276787a1e2402be6"
+  },
+  "formal_core": {
+    "path": "/eno/train/src/formal_core.py",
+    "sha256": "7377b4a3cc5209a826310d5db6ecd468f0981c0476d79a8b32dc51eb29b87756"
+  },
+  "phase1a_gae": {
+    "path": "/eno/train/src/phase1a_gae.py",
+    "sha256": "33db3c42181bb0fa6634c3ead739c5840c0a5fa8241367d2ed61787c757cf1c1"
+  },
+  "nominal_ik_bridge": {
+    "path": "/eno/train/src/nominal_ik_bridge.py",
+    "sha256": "0a3d9f1ceaa33781eb4c79ae4c56847a80051decabad3e0fd659d05a61acabdf"
+  },
+  "action_contract": {
+    "path": "/eno/train/src/action_contract.py",
+    "sha256": "0456011429c915b7e71c4cab8037be7cf8d4667b572cae58d37f2a37683d0425"
+  },
+  "fresh_observation": {
+    "path": "/eno/train/src/fresh_observation.py",
+    "sha256": "e551bc1450d021183e7f375c9eb73d0fbc686469697e0a415167d830e2bd6d03"
+  },
+  "fresh_reward": {
+    "path": "/eno/train/src/fresh_reward.py",
+    "sha256": "8ea532ad20e034efd59b8b236ae8888507a21e46b4d58fdc4d7dfbfc3c11ddf9"
+  },
+  "ppo_core": {
+    "path": "/eno/train/src/ppo_core.py",
+    "sha256": "17ce769eebb509a8519fcc041190fd8248338061ce9c13c8a7ccbbb21ccd182c"
+  },
+  "nominal_fr3_kinematics": {
+    "path": "/eno/train/src/nominal_fr3_kinematics.py",
+    "sha256": "882b2ce2fd1a7f54348b7b6776955839e708a84e877dbb92b9c07bd988ebcb0a"
+  }
+}

@@ -1,0 +1,5 @@
+PASS: 26 E historical cases, 78 evidence hashes, 22526 policy steps audited; exact four E overlay hashes unchanged.
+PASS: historical reset generator matches all 130 D planned random cases.
+PASS: 100 unique frozen new seeds disjoint from 142 locally accessible historical seeds; expected parameters within original ranges. Server collision check remains mandatory.
+PASS: 101 complete-score boundaries plus partial/error checks, 144 E/D mapping cases.
+PASS: Python compile, shell syntax. Actual DGX/Isaac Lab closed-loop and scheduler integration not tested locally; physical certification and information isolation certification pending.

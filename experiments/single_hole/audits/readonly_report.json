@@ -1,0 +1,720 @@
+{
+  "status": "READONLY_MATCH_REVIEW",
+  "root": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain",
+  "expected_file_checks_before": [
+    {
+      "path": "output/stage2_balanced_20261202/rounds/round_000007/update/child.pt",
+      "expected": "951328f9ec7076d2ac7fa2044063ced8734c43133d363a96dc3817d78dca1b19",
+      "actual": "951328f9ec7076d2ac7fa2044063ced8734c43133d363a96dc3817d78dca1b19",
+      "match": true
+    },
+    {
+      "path": "output/evidence/stage2_E_independent_100_20261206.tar.gz",
+      "expected": "2bfef3f9b1516926722b4a3afb712f8a70825f26f7c8af1162267cf9d7f4a728",
+      "actual": "2bfef3f9b1516926722b4a3afb712f8a70825f26f7c8af1162267cf9d7f4a728",
+      "match": true
+    },
+    {
+      "path": "stage2_E_independent_100_20261206/frozen_plan.json",
+      "expected": "809ca76bc34fea7871668ef82b77579939a610c9dfc10acf0bab73ff7064dd81",
+      "actual": "809ca76bc34fea7871668ef82b77579939a610c9dfc10acf0bab73ff7064dd81",
+      "match": true
+    },
+    {
+      "path": "stage2_E_independent_100_20261206/overlay/legal_training_reward.py",
+      "expected": "37b8e9d1d8bf40e652d37605e9fe68ec6fc0950a21b4d4956a587e202919b93c",
+      "actual": "37b8e9d1d8bf40e652d37605e9fe68ec6fc0950a21b4d4956a587e202919b93c",
+      "match": true
+    },
+    {
+      "path": "stage2_E_independent_100_20261206/overlay/robust_geometry.py",
+      "expected": "740084de92016badeb0b1eb15a8cfb7c83968027df9b5933b6f9dda6cac66a16",
+      "actual": "740084de92016badeb0b1eb15a8cfb7c83968027df9b5933b6f9dda6cac66a16",
+      "match": true
+    },
+    {
+      "path": "stage2_E_independent_100_20261206/overlay/phase1a_entrypoint.py",
+      "expected": "776a626e473568641855da179a7896a7ab1d1d0175f0d44e78c2c83c6efdd27d",
+      "actual": "776a626e473568641855da179a7896a7ab1d1d0175f0d44e78c2c83c6efdd27d",
+      "match": true
+    },
+    {
+      "path": "stage2_E_independent_100_20261206/overlay/phase1a_runtime.py",
+      "expected": "68e0d763a6fed6578fb227b3f4b5630b74ccf23560a2feb2276787a1e2402be6",
+      "actual": "68e0d763a6fed6578fb227b3f4b5630b74ccf23560a2feb2276787a1e2402be6",
+      "match": true
+    },
+    {
+      "path": "src/formal_core.py",
+      "expected": "7377b4a3cc5209a826310d5db6ecd468f0981c0476d79a8b32dc51eb29b87756",
+      "actual": "7377b4a3cc5209a826310d5db6ecd468f0981c0476d79a8b32dc51eb29b87756",
+      "match": true
+    },
+    {
+      "path": "src/phase1a_gae.py",
+      "expected": "33db3c42181bb0fa6634c3ead739c5840c0a5fa8241367d2ed61787c757cf1c1",
+      "actual": "33db3c42181bb0fa6634c3ead739c5840c0a5fa8241367d2ed61787c757cf1c1",
+      "match": true
+    },
+    {
+      "path": "src/nominal_ik_bridge.py",
+      "expected": "0a3d9f1ceaa33781eb4c79ae4c56847a80051decabad3e0fd659d05a61acabdf",
+      "actual": "0a3d9f1ceaa33781eb4c79ae4c56847a80051decabad3e0fd659d05a61acabdf",
+      "match": true
+    },
+    {
+      "path": "src/action_contract.py",
+      "expected": "0456011429c915b7e71c4cab8037be7cf8d4667b572cae58d37f2a37683d0425",
+      "actual": "0456011429c915b7e71c4cab8037be7cf8d4667b572cae58d37f2a37683d0425",
+      "match": true
+    },
+    {
+      "path": "src/fresh_observation.py",
+      "expected": "e551bc1450d021183e7f375c9eb73d0fbc686469697e0a415167d830e2bd6d03",
+      "actual": "e551bc1450d021183e7f375c9eb73d0fbc686469697e0a415167d830e2bd6d03",
+      "match": true
+    },
+    {
+      "path": "src/fresh_reward.py",
+      "expected": "8ea532ad20e034efd59b8b236ae8888507a21e46b4d58fdc4d7dfbfc3c11ddf9",
+      "actual": "8ea532ad20e034efd59b8b236ae8888507a21e46b4d58fdc4d7dfbfc3c11ddf9",
+      "match": true
+    },
+    {
+      "path": "src/ppo_core.py",
+      "expected": "17ce769eebb509a8519fcc041190fd8248338061ce9c13c8a7ccbbb21ccd182c",
+      "actual": "17ce769eebb509a8519fcc041190fd8248338061ce9c13c8a7ccbbb21ccd182c",
+      "match": true
+    },
+    {
+      "path": "src/nominal_fr3_kinematics.py",
+      "expected": "882b2ce2fd1a7f54348b7b6776955839e708a84e877dbb92b9c07bd988ebcb0a",
+      "actual": "882b2ce2fd1a7f54348b7b6776955839e708a84e877dbb92b9c07bd988ebcb0a",
+      "match": true
+    },
+    {
+      "path": "output/state.json",
+      "expected": "bd7cc36c778e9cf1f115d95617e48f76bb7d2681e333c2326336891a5856c404",
+      "actual": "bd7cc36c778e9cf1f115d95617e48f76bb7d2681e333c2326336891a5856c404",
+      "match": true
+    },
+    {
+      "path": "output/stage2_balanced_20261202/state.json",
+      "expected": "c5e0723761306fd997d98b936329c794d60b299b9031536faa8d795104320ef5",
+      "actual": "c5e0723761306fd997d98b936329c794d60b299b9031536faa8d795104320ef5",
+      "match": true
+    },
+    {
+      "path": "output/stage2_approach_20261203/state.json",
+      "expected": "7170e52a55016a1732f21f50ee7ef8b22772b87ac4f23640885d66f7d40524f5",
+      "actual": "7170e52a55016a1732f21f50ee7ef8b22772b87ac4f23640885d66f7d40524f5",
+      "match": true
+    }
+  ],
+  "expected_file_checks_after": [
+    {
+      "path": "output/stage2_balanced_20261202/rounds/round_000007/update/child.pt",
+      "expected": "951328f9ec7076d2ac7fa2044063ced8734c43133d363a96dc3817d78dca1b19",
+      "actual": "951328f9ec7076d2ac7fa2044063ced8734c43133d363a96dc3817d78dca1b19",
+      "match": true
+    },
+    {
+      "path": "output/evidence/stage2_E_independent_100_20261206.tar.gz",
+      "expected": "2bfef3f9b1516926722b4a3afb712f8a70825f26f7c8af1162267cf9d7f4a728",
+      "actual": "2bfef3f9b1516926722b4a3afb712f8a70825f26f7c8af1162267cf9d7f4a728",
+      "match": true
+    },
+    {
+      "path": "stage2_E_independent_100_20261206/frozen_plan.json",
+      "expected": "809ca76bc34fea7871668ef82b77579939a610c9dfc10acf0bab73ff7064dd81",
+      "actual": "809ca76bc34fea7871668ef82b77579939a610c9dfc10acf0bab73ff7064dd81",
+      "match": true
+    },
+    {
+      "path": "stage2_E_independent_100_20261206/overlay/legal_training_reward.py",
+      "expected": "37b8e9d1d8bf40e652d37605e9fe68ec6fc0950a21b4d4956a587e202919b93c",
+      "actual": "37b8e9d1d8bf40e652d37605e9fe68ec6fc0950a21b4d4956a587e202919b93c",
+      "match": true
+    },
+    {
+      "path": "stage2_E_independent_100_20261206/overlay/robust_geometry.py",
+      "expected": "740084de92016badeb0b1eb15a8cfb7c83968027df9b5933b6f9dda6cac66a16",
+      "actual": "740084de92016badeb0b1eb15a8cfb7c83968027df9b5933b6f9dda6cac66a16",
+      "match": true
+    },
+    {
+      "path": "stage2_E_independent_100_20261206/overlay/phase1a_entrypoint.py",
+      "expected": "776a626e473568641855da179a7896a7ab1d1d0175f0d44e78c2c83c6efdd27d",
+      "actual": "776a626e473568641855da179a7896a7ab1d1d0175f0d44e78c2c83c6efdd27d",
+      "match": true
+    },
+    {
+      "path": "stage2_E_independent_100_20261206/overlay/phase1a_runtime.py",
+      "expected": "68e0d763a6fed6578fb227b3f4b5630b74ccf23560a2feb2276787a1e2402be6",
+      "actual": "68e0d763a6fed6578fb227b3f4b5630b74ccf23560a2feb2276787a1e2402be6",
+      "match": true
+    },
+    {
+      "path": "src/formal_core.py",
+      "expected": "7377b4a3cc5209a826310d5db6ecd468f0981c0476d79a8b32dc51eb29b87756",
+      "actual": "7377b4a3cc5209a826310d5db6ecd468f0981c0476d79a8b32dc51eb29b87756",
+      "match": true
+    },
+    {
+      "path": "src/phase1a_gae.py",
+      "expected": "33db3c42181bb0fa6634c3ead739c5840c0a5fa8241367d2ed61787c757cf1c1",
+      "actual": "33db3c42181bb0fa6634c3ead739c5840c0a5fa8241367d2ed61787c757cf1c1",
+      "match": true
+    },
+    {
+      "path": "src/nominal_ik_bridge.py",
+      "expected": "0a3d9f1ceaa33781eb4c79ae4c56847a80051decabad3e0fd659d05a61acabdf",
+      "actual": "0a3d9f1ceaa33781eb4c79ae4c56847a80051decabad3e0fd659d05a61acabdf",
+      "match": true
+    },
+    {
+      "path": "src/action_contract.py",
+      "expected": "0456011429c915b7e71c4cab8037be7cf8d4667b572cae58d37f2a37683d0425",
+      "actual": "0456011429c915b7e71c4cab8037be7cf8d4667b572cae58d37f2a37683d0425",
+      "match": true
+    },
+    {
+      "path": "src/fresh_observation.py",
+      "expected": "e551bc1450d021183e7f375c9eb73d0fbc686469697e0a415167d830e2bd6d03",
+      "actual": "e551bc1450d021183e7f375c9eb73d0fbc686469697e0a415167d830e2bd6d03",
+      "match": true
+    },
+    {
+      "path": "src/fresh_reward.py",
+      "expected": "8ea532ad20e034efd59b8b236ae8888507a21e46b4d58fdc4d7dfbfc3c11ddf9",
+      "actual": "8ea532ad20e034efd59b8b236ae8888507a21e46b4d58fdc4d7dfbfc3c11ddf9",
+      "match": true
+    },
+    {
+      "path": "src/ppo_core.py",
+      "expected": "17ce769eebb509a8519fcc041190fd8248338061ce9c13c8a7ccbbb21ccd182c",
+      "actual": "17ce769eebb509a8519fcc041190fd8248338061ce9c13c8a7ccbbb21ccd182c",
+      "match": true
+    },
+    {
+      "path": "src/nominal_fr3_kinematics.py",
+      "expected": "882b2ce2fd1a7f54348b7b6776955839e708a84e877dbb92b9c07bd988ebcb0a",
+      "actual": "882b2ce2fd1a7f54348b7b6776955839e708a84e877dbb92b9c07bd988ebcb0a",
+      "match": true
+    },
+    {
+      "path": "output/state.json",
+      "expected": "bd7cc36c778e9cf1f115d95617e48f76bb7d2681e333c2326336891a5856c404",
+      "actual": "bd7cc36c778e9cf1f115d95617e48f76bb7d2681e333c2326336891a5856c404",
+      "match": true
+    },
+    {
+      "path": "output/stage2_balanced_20261202/state.json",
+      "expected": "c5e0723761306fd997d98b936329c794d60b299b9031536faa8d795104320ef5",
+      "actual": "c5e0723761306fd997d98b936329c794d60b299b9031536faa8d795104320ef5",
+      "match": true
+    },
+    {
+      "path": "output/stage2_approach_20261203/state.json",
+      "expected": "7170e52a55016a1732f21f50ee7ef8b22772b87ac4f23640885d66f7d40524f5",
+      "actual": "7170e52a55016a1732f21f50ee7ef8b22772b87ac4f23640885d66f7d40524f5",
+      "match": true
+    }
+  ],
+  "stop_after_round_present": true,
+  "formal_candidates": [
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/generated/flange_phase1a.py",
+      "sha256": "f22729d12fce409c95784f447c4855567ed09cbedf522935f90e19b7d1fe6e8e"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/nominal_wrist_axis_prior.py",
+      "sha256": "678cc4dffd360197519273b2df414d84555fdce1d3e1065049ef3241249ea06f"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/verified_nominal_chain.json",
+      "sha256": "c72ca816d558caa2645c8fdd62aea06ff01d590be298ec91b6c3637676884593"
+    }
+  ],
+  "matching_wrist_prior_candidates": [
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/nominal_wrist_axis_prior.py",
+      "sha256": "678cc4dffd360197519273b2df414d84555fdce1d3e1065049ef3241249ea06f"
+    }
+  ],
+  "git": {
+    "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122": {
+      "rev-parse HEAD": {
+        "returncode": 128,
+        "stdout": "",
+        "stderr": "fatal: not a git repository (or any of the parent directories): .git\n"
+      },
+      "status --short --untracked-files=no": {
+        "returncode": 128,
+        "stdout": "",
+        "stderr": "fatal: not a git repository (or any of the parent directories): .git\n"
+      }
+    },
+    "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain": {
+      "rev-parse HEAD": {
+        "returncode": 128,
+        "stdout": "",
+        "stderr": "fatal: not a git repository (or any of the parent directories): .git\n"
+      },
+      "status --short --untracked-files=no": {
+        "returncode": 128,
+        "stdout": "",
+        "stderr": "fatal: not a git repository (or any of the parent directories): .git\n"
+      }
+    }
+  },
+  "source_inventory": [
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/PACKAGE_SHA256.txt",
+      "archive_path": "source_snapshot/longtrain/PACKAGE_SHA256.txt",
+      "sha256": "2c9d5a4a6594d55d6a5b1b88041e94161921a04ef5177b0cfd4a3ab5ca210356"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/STOP_AFTER_ROUND",
+      "archive_path": "source_snapshot/longtrain/STOP_AFTER_ROUND",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/output/stage2_E_independent_100_20261206/historical_seed_audit.json",
+      "archive_path": "source_snapshot/longtrain/output/stage2_E_independent_100_20261206/historical_seed_audit.json",
+      "sha256": "4d7e4e6bdc168b3601fb59caee71432618eb086ed57b8acd1b49e97b7263f9d4"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/output/stage2_E_independent_100_20261206/plan.json",
+      "archive_path": "source_snapshot/longtrain/output/stage2_E_independent_100_20261206/plan.json",
+      "sha256": "2974d8ba6159ef745c54832eb4544c790142deabe0ed5f5159ffba297bb95279"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/output/stage2_E_independent_100_20261206/summary.json",
+      "archive_path": "source_snapshot/longtrain/output/stage2_E_independent_100_20261206/summary.json",
+      "sha256": "0a000413d22a20364ab233b692ee4f04a12a52023edf857d7a427018402b5d91"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/scheduler.py",
+      "archive_path": "source_snapshot/longtrain/scheduler.py",
+      "sha256": "473ede5bb729cb57c7101f2536b276ac4c3c0a75da2a504fa5e145836818db03"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/action_contract.py",
+      "archive_path": "source_snapshot/longtrain/src/action_contract.py",
+      "sha256": "0456011429c915b7e71c4cab8037be7cf8d4667b572cae58d37f2a37683d0425"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/active_visual_features.py",
+      "archive_path": "source_snapshot/longtrain/src/active_visual_features.py",
+      "sha256": "212aabd254639f8bc067c0f0ad2c1de8a8f282e01a779b82e60afe4b679e6e0b"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/approach_reward.py",
+      "archive_path": "source_snapshot/longtrain/src/approach_reward.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/capture_depth.py",
+      "archive_path": "source_snapshot/longtrain/src/capture_depth.py",
+      "sha256": "890b4d378a261cde41a22beb405155cab263348a22b3ca3ad0f38b0957480d65"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/contact_entry_contract.py",
+      "archive_path": "source_snapshot/longtrain/src/contact_entry_contract.py",
+      "sha256": "6af196dd558af94f2dd53f19346c85805de9be52ba0ffbab631570d4f9bbcbc5"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/depth_hole_candidate.py",
+      "archive_path": "source_snapshot/longtrain/src/depth_hole_candidate.py",
+      "sha256": "fc839a68e9a3f8d9ba453fe2aebb52c2be00914f1cbad68e6f5b84a3529a7f7c"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/depth_peg_candidate.py",
+      "archive_path": "source_snapshot/longtrain/src/depth_peg_candidate.py",
+      "sha256": "7b4faa17c6fb4ef66b2ec504cb2d6fb1978bfabfc10f9a953660e10552735bc3"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/depth_relative_candidate.py",
+      "archive_path": "source_snapshot/longtrain/src/depth_relative_candidate.py",
+      "sha256": "fc674ecde46ace87a63b4c1e4190ad61d3114a43b42b236f78b4b6372eb70a6b"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/evaluation_sidecar.py",
+      "archive_path": "source_snapshot/longtrain/src/evaluation_sidecar.py",
+      "sha256": "95e1ef7903d5fe22515012bb048c99c551cc965b0601d010d4cc8fd33a10028d"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/flange_phase1a_contract.py",
+      "archive_path": "source_snapshot/longtrain/src/flange_phase1a_contract.py",
+      "sha256": "bf11a2fb02ae028b51892573ebf802767793373995d53561006a7b0e0f16514b"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/formal_core.py",
+      "archive_path": "source_snapshot/longtrain/src/formal_core.py",
+      "sha256": "7377b4a3cc5209a826310d5db6ecd468f0981c0476d79a8b32dc51eb29b87756"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/fresh_observation.py",
+      "archive_path": "source_snapshot/longtrain/src/fresh_observation.py",
+      "sha256": "e551bc1450d021183e7f375c9eb73d0fbc686469697e0a415167d830e2bd6d03"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/fresh_reward.py",
+      "archive_path": "source_snapshot/longtrain/src/fresh_reward.py",
+      "sha256": "8ea532ad20e034efd59b8b236ae8888507a21e46b4d58fdc4d7dfbfc3c11ddf9"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/geometry_memory.py",
+      "archive_path": "source_snapshot/longtrain/src/geometry_memory.py",
+      "sha256": "bfc758ca4377f7dd3dc47d0d8020ffcf105d02adb37684efa2e05ff59369bfb7"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/geometry_obs.py",
+      "archive_path": "source_snapshot/longtrain/src/geometry_obs.py",
+      "sha256": "9cbb2f6baf45825fac80af293e4986b999cd83f5a22e969452530889acfaac07"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/hole_center_estimator.py",
+      "archive_path": "source_snapshot/longtrain/src/hole_center_estimator.py",
+      "sha256": "a44e710744cd5415a6ba61d2a451710b3cf77d3ee9abad422ea6e1f632b51ed1"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/initial_acquisition.py",
+      "archive_path": "source_snapshot/longtrain/src/initial_acquisition.py",
+      "sha256": "5f7116f55cfcf23e305e6517a58282244e376184a32b37de7c1bcf8e2b95d47c"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/joint_progress.py",
+      "archive_path": "source_snapshot/longtrain/src/joint_progress.py",
+      "sha256": "c3e5a3de85cebb876ae3b087172fab32e78e8ea5fda4653d1ef6b27dceb55863"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/legal_global_fusion.py",
+      "archive_path": "source_snapshot/longtrain/src/legal_global_fusion.py",
+      "sha256": "f0104e4c9bb8e0fd3f87a5edecfa794a7c2cd67fb591cbeaaa4fa55d350a2479"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/legal_training_reward.py",
+      "archive_path": "source_snapshot/longtrain/src/legal_training_reward.py",
+      "sha256": "27ed0ddadc55d5cc1f1185a03d40f76a210ea611cb90e83bae94076b0b01cab0"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/longrun_update.py",
+      "archive_path": "source_snapshot/longtrain/src/longrun_update.py",
+      "sha256": "7510288f6e3ed45d4ab9db9febc6a4d08a446c679798b9b21c8f0e216d6e8350"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/memory_policy_obs.py",
+      "archive_path": "source_snapshot/longtrain/src/memory_policy_obs.py",
+      "sha256": "471e8b7fb6c3896eee0aa2d2ac094e6eff0332011747080e39f0c70d2aae6ca5"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/nearhole_curriculum.py",
+      "archive_path": "source_snapshot/longtrain/src/nearhole_curriculum.py",
+      "sha256": "930961a37b38ea33bbe3c795c2e76121eb6cf3694e2e70213fc5a1fbc4b805b3"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/nominal_fr3_kinematics.py",
+      "archive_path": "source_snapshot/longtrain/src/nominal_fr3_kinematics.py",
+      "sha256": "882b2ce2fd1a7f54348b7b6776955839e708a84e877dbb92b9c07bd988ebcb0a"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/nominal_ik_bridge.py",
+      "archive_path": "source_snapshot/longtrain/src/nominal_ik_bridge.py",
+      "sha256": "0a3d9f1ceaa33781eb4c79ae4c56847a80051decabad3e0fd659d05a61acabdf"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/partial_wrist_bridge.py",
+      "archive_path": "source_snapshot/longtrain/src/partial_wrist_bridge.py",
+      "sha256": "f8a2eaf1e11016eb2bce287f7810ebb0ea9824d296b4f6aee3cb85863e6bbae8"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/phase1a_entrypoint.py",
+      "archive_path": "source_snapshot/longtrain/src/phase1a_entrypoint.py",
+      "sha256": "4a01737154272907899955c50c52c427e1059fd2bd7541d5676c8acc43456cc7"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/phase1a_gae.py",
+      "archive_path": "source_snapshot/longtrain/src/phase1a_gae.py",
+      "sha256": "33db3c42181bb0fa6634c3ead739c5840c0a5fa8241367d2ed61787c757cf1c1"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/phase1a_nominal_gravity.py",
+      "archive_path": "source_snapshot/longtrain/src/phase1a_nominal_gravity.py",
+      "sha256": "f0cda12ddaaea624d1f99b2c8ae57199bea091500873d0ebaaf1c5fa80542c71"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/phase1a_runtime.py",
+      "archive_path": "source_snapshot/longtrain/src/phase1a_runtime.py",
+      "sha256": "a737d5e0608c6cf41e4e1ac69a437618c678e32487ec249d832bf4d2a41253c9"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/ppo_core.py",
+      "archive_path": "source_snapshot/longtrain/src/ppo_core.py",
+      "sha256": "17ce769eebb509a8519fcc041190fd8248338061ce9c13c8a7ccbbb21ccd182c"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/private_geometry_feedback.py",
+      "archive_path": "source_snapshot/longtrain/src/private_geometry_feedback.py",
+      "sha256": "8d4cf838db85abb06115d31e49d318e0b78e7e4b677ef7caaf3c9630186cdf09"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/relative_obs.py",
+      "archive_path": "source_snapshot/longtrain/src/relative_obs.py",
+      "sha256": "da22f715bcb84cc27e361511d2be657a2de494b6224b7884958034ade3a64e43"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/reward_sensor_proof.py",
+      "archive_path": "source_snapshot/longtrain/src/reward_sensor_proof.py",
+      "sha256": "3f446dad02b96e753038f0d2a48320e037561699c035d8f5582beead6393287e"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/rgbd_geometry.py",
+      "archive_path": "source_snapshot/longtrain/src/rgbd_geometry.py",
+      "sha256": "4ddb0da2509489cd265c00dd4a76f3fb120a05095beb169f233fe6fdc3985956"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/robust_geometry.py",
+      "archive_path": "source_snapshot/longtrain/src/robust_geometry.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/shallow_training_scalar.py",
+      "archive_path": "source_snapshot/longtrain/src/shallow_training_scalar.py",
+      "sha256": "b86886cc52844e2bc4dcfe8cf77001bb5b7e1f49c191d2e0195cafa82c960f08"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/sidewall.py",
+      "archive_path": "source_snapshot/longtrain/src/sidewall.py",
+      "sha256": "18b0ee289cf7c93df2a8d36646610c1742f5bba621df7daeabe07c27c69cb2cb"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/unified_observation.py",
+      "archive_path": "source_snapshot/longtrain/src/unified_observation.py",
+      "sha256": "80404137ec0126517e74aea18da3576b22b4f86b4c3e0331fe5d12ce964f0ef7"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/src/verified_nominal_chain.json",
+      "archive_path": "source_snapshot/longtrain/src/verified_nominal_chain.json",
+      "sha256": "c72ca816d558caa2645c8fdd62aea06ff01d590be298ec91b6c3637676884593"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/stage2_E_independent_100_20261206/LOCAL_TEST_REPORT.txt",
+      "archive_path": "source_snapshot/longtrain/stage2_E_independent_100_20261206/LOCAL_TEST_REPORT.txt",
+      "sha256": "d27b34fe6058a0d9d4cdfb665aa0a68733692b7dba72bd29bf78407868fa6837"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/stage2_E_independent_100_20261206/README_CN.md",
+      "archive_path": "source_snapshot/longtrain/stage2_E_independent_100_20261206/README_CN.md",
+      "sha256": "863dd6fe2e5fece43fefdc31437c7b4d7f32ba1fa0e72a3fa92185fba094a473"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/stage2_E_independent_100_20261206/SHA256.txt",
+      "archive_path": "source_snapshot/longtrain/stage2_E_independent_100_20261206/SHA256.txt",
+      "sha256": "50a1a4642f47d97dbe01dbe1481aba5ad2db215d8b16d3a34a53f3f062c909d1"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/stage2_E_independent_100_20261206/frozen_plan.json",
+      "archive_path": "source_snapshot/longtrain/stage2_E_independent_100_20261206/frozen_plan.json",
+      "sha256": "809ca76bc34fea7871668ef82b77579939a610c9dfc10acf0bab73ff7064dd81"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/stage2_E_independent_100_20261206/overlay/legal_training_reward.py",
+      "archive_path": "source_snapshot/longtrain/stage2_E_independent_100_20261206/overlay/legal_training_reward.py",
+      "sha256": "37b8e9d1d8bf40e652d37605e9fe68ec6fc0950a21b4d4956a587e202919b93c"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/stage2_E_independent_100_20261206/overlay/phase1a_entrypoint.py",
+      "archive_path": "source_snapshot/longtrain/stage2_E_independent_100_20261206/overlay/phase1a_entrypoint.py",
+      "sha256": "776a626e473568641855da179a7896a7ab1d1d0175f0d44e78c2c83c6efdd27d"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/stage2_E_independent_100_20261206/overlay/phase1a_runtime.py",
+      "archive_path": "source_snapshot/longtrain/stage2_E_independent_100_20261206/overlay/phase1a_runtime.py",
+      "sha256": "68e0d763a6fed6578fb227b3f4b5630b74ccf23560a2feb2276787a1e2402be6"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/stage2_E_independent_100_20261206/overlay/robust_geometry.py",
+      "archive_path": "source_snapshot/longtrain/stage2_E_independent_100_20261206/overlay/robust_geometry.py",
+      "sha256": "740084de92016badeb0b1eb15a8cfb7c83968027df9b5933b6f9dda6cac66a16"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/stage2_E_independent_100_20261206/run_eval.py",
+      "archive_path": "source_snapshot/longtrain/stage2_E_independent_100_20261206/run_eval.py",
+      "sha256": "0a0bc62378b18c3b09e62974338a6fdd9a67cc289a67cfa1cb9e2e93ef97634f"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/stage2_E_independent_100_20261206/run_independent.sh",
+      "archive_path": "source_snapshot/longtrain/stage2_E_independent_100_20261206/run_independent.sh",
+      "sha256": "293e7e83111d93446961cb7b2a2d404e8c7755fe34f58275de82733289937a66"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/stage2_E_independent_100_20261206/test_local.py",
+      "archive_path": "source_snapshot/longtrain/stage2_E_independent_100_20261206/test_local.py",
+      "sha256": "68ebf96feb08e78b53e2aa19e95a54ff929430eeae8a521247b9c44d799a3102"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/generated/flange_phase1a.py",
+      "archive_path": "source_snapshot/project/generated/flange_phase1a.py",
+      "sha256": "f22729d12fce409c95784f447c4855567ed09cbedf522935f90e19b7d1fe6e8e"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/generated/pinned_phase1a_generated.py",
+      "archive_path": "source_snapshot/project/generated/pinned_phase1a_generated.py",
+      "sha256": "5f8c5356694436a780e72278d66bdd81e0eaf24017029d02cf0921f30fb3d710"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/__init__.py",
+      "archive_path": "source_snapshot/project/src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/action_contract.py",
+      "archive_path": "source_snapshot/project/src/action_contract.py",
+      "sha256": "0456011429c915b7e71c4cab8037be7cf8d4667b572cae58d37f2a37683d0425"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/active_visual_features.py",
+      "archive_path": "source_snapshot/project/src/active_visual_features.py",
+      "sha256": "212aabd254639f8bc067c0f0ad2c1de8a8f282e01a779b82e60afe4b679e6e0b"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/evaluation_sidecar.py",
+      "archive_path": "source_snapshot/project/src/evaluation_sidecar.py",
+      "sha256": "95e1ef7903d5fe22515012bb048c99c551cc965b0601d010d4cc8fd33a10028d"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/flange_only_scene.py",
+      "archive_path": "source_snapshot/project/src/flange_only_scene.py",
+      "sha256": "e465216d04241e9a32c0f14ba0864256ce6122edb61315e9b254f7de2093fd4d"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/flange_phase1a_contract.py",
+      "archive_path": "source_snapshot/project/src/flange_phase1a_contract.py",
+      "sha256": "bf11a2fb02ae028b51892573ebf802767793373995d53561006a7b0e0f16514b"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/formal_core.py",
+      "archive_path": "source_snapshot/project/src/formal_core.py",
+      "sha256": "7377b4a3cc5209a826310d5db6ecd468f0981c0476d79a8b32dc51eb29b87756"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/formal_entrypoint.py",
+      "archive_path": "source_snapshot/project/src/formal_entrypoint.py",
+      "sha256": "09db137954ed85f0f64fcadf0c45972850c9ead298501d2bd415b6cbf054bd88"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/formal_runtime.py",
+      "archive_path": "source_snapshot/project/src/formal_runtime.py",
+      "sha256": "07034571e6546745eefb27e9113478a493a1745661d294a4b14a772ec832ca19"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/hole_center_estimator.py",
+      "archive_path": "source_snapshot/project/src/hole_center_estimator.py",
+      "sha256": "a44e710744cd5415a6ba61d2a451710b3cf77d3ee9abad422ea6e1f632b51ed1"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/joint_memory.py",
+      "archive_path": "source_snapshot/project/src/joint_memory.py",
+      "sha256": "d25289cf8761050ed2733acd5a02bcc28f37e75da8afb60f0bad7aec0f6921be"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/legal_global_fusion.py",
+      "archive_path": "source_snapshot/project/src/legal_global_fusion.py",
+      "sha256": "f0104e4c9bb8e0fd3f87a5edecfa794a7c2cd67fb591cbeaaa4fa55d350a2479"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/legal_training_reward.py",
+      "archive_path": "source_snapshot/project/src/legal_training_reward.py",
+      "sha256": "20cc3c886d732bf81a1ef477146e4b5756b8d509fd4604ed85b56741d59688a9"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/nominal_fr3_kinematics.py",
+      "archive_path": "source_snapshot/project/src/nominal_fr3_kinematics.py",
+      "sha256": "882b2ce2fd1a7f54348b7b6776955839e708a84e877dbb92b9c07bd988ebcb0a"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/nominal_ik_bridge.py",
+      "archive_path": "source_snapshot/project/src/nominal_ik_bridge.py",
+      "sha256": "0a3d9f1ceaa33781eb4c79ae4c56847a80051decabad3e0fd659d05a61acabdf"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/nominal_wrist_axis_prior.py",
+      "archive_path": "source_snapshot/project/src/nominal_wrist_axis_prior.py",
+      "sha256": "678cc4dffd360197519273b2df414d84555fdce1d3e1065049ef3241249ea06f"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/phase1a_entrypoint.py",
+      "archive_path": "source_snapshot/project/src/phase1a_entrypoint.py",
+      "sha256": "ed1b88518b1ff90cd39258064ea1018ad08f04d571e896aabab07408901aa1c8"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/phase1a_gae.py",
+      "archive_path": "source_snapshot/project/src/phase1a_gae.py",
+      "sha256": "33db3c42181bb0fa6634c3ead739c5840c0a5fa8241367d2ed61787c757cf1c1"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/phase1a_nominal_gravity.py",
+      "archive_path": "source_snapshot/project/src/phase1a_nominal_gravity.py",
+      "sha256": "f0cda12ddaaea624d1f99b2c8ae57199bea091500873d0ebaaf1c5fa80542c71"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/phase1a_runtime.py",
+      "archive_path": "source_snapshot/project/src/phase1a_runtime.py",
+      "sha256": "e35828bd5be6936c6e70b0776984fb084eecf4404a1335a540d2374c3e5f083c"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/physical_episode_reset.py",
+      "archive_path": "source_snapshot/project/src/physical_episode_reset.py",
+      "sha256": "066c2dbe570ac351936fc7abdf64e761d1aa35fc3054b2dcfd712208524954cd"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/physx_mass_ownership.py",
+      "archive_path": "source_snapshot/project/src/physx_mass_ownership.py",
+      "sha256": "54de1aee9ff7ba036d9c8c3d3b49dab8e8764f238e388391bcd4d6055b2bbfd6"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/physx_proof.py",
+      "archive_path": "source_snapshot/project/src/physx_proof.py",
+      "sha256": "fd10cc2dc217c5bb0bc853fa00b26c96053564e5f312c5115d06a858df7c75ca"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/ppo_core.py",
+      "archive_path": "source_snapshot/project/src/ppo_core.py",
+      "sha256": "99baea275124aeee4cacb7866bbbb676537389eda9d5433738acaffc055a1d5a"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/reward_contract.py",
+      "archive_path": "source_snapshot/project/src/reward_contract.py",
+      "sha256": "a5d10bc1950274cdae2b8bacdf94eb7bc3d902b5b226e8d69f956ed6d1ba1760"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/static_precontact_gate.py",
+      "archive_path": "source_snapshot/project/src/static_precontact_gate.py",
+      "sha256": "ce790865b6ab785e85e16183cab3d6fed9645879bbb263966dcc0e248c1db8a2"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/success_evidence_gate.py",
+      "archive_path": "source_snapshot/project/src/success_evidence_gate.py",
+      "sha256": "21989709cf0058c18be12a14d2689d9699495b6af56e87db45b2a832321c7833"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/unified_observation.py",
+      "archive_path": "source_snapshot/project/src/unified_observation.py",
+      "sha256": "ff5f644276f0180d9d44417f1d9527f617b063190a9dd611121be1dbf5374cb7"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/verified_nominal_chain.json",
+      "archive_path": "source_snapshot/project/src/verified_nominal_chain.json",
+      "sha256": "c72ca816d558caa2645c8fdd62aea06ff01d590be298ec91b6c3637676884593"
+    },
+    {
+      "path": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/src/wrist_memory_observation.py",
+      "archive_path": "source_snapshot/project/src/wrist_memory_observation.py",
+      "sha256": "9a9820b6821aef3fd0f9c4743e7d617b2a32c3fba9413e86241860e322b6fceb"
+    }
+  ],
+  "certification_pending": true,
+  "note": "No Isaac, no source import, no training or modifications. Formal mount resolution, permission A/B/C and physical tests remain pending."
+}

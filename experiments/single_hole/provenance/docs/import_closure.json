@@ -1,0 +1,594 @@
+{
+  "selected": {
+    "ENTRY": {
+      "layer": "formal_generated",
+      "path": "close/source_snapshot/project/generated/flange_phase1a.py"
+    },
+    "fr3_sim.ik_math": {
+      "layer": "project",
+      "path": "dep/src/fr3_sim/ik_math.py"
+    },
+    "fr3_sim": {
+      "layer": "project",
+      "path": "dep/src/fr3_sim/__init__.py"
+    },
+    "flange_only_scene": {
+      "layer": "formal",
+      "path": "close/source_snapshot/project/src/flange_only_scene.py"
+    },
+    "phase1a_entrypoint": {
+      "layer": "overlay",
+      "path": "eval/stage2_E_independent_100_20261206/overlay/phase1a_entrypoint.py"
+    },
+    "legal_training_reward": {
+      "layer": "overlay",
+      "path": "eval/stage2_E_independent_100_20261206/overlay/legal_training_reward.py"
+    },
+    "initial_acquisition": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/initial_acquisition.py"
+    },
+    "joint_progress": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/joint_progress.py"
+    },
+    "active_visual_features": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/active_visual_features.py"
+    },
+    "capture_depth": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/capture_depth.py"
+    },
+    "nominal_fr3_kinematics": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/nominal_fr3_kinematics.py"
+    },
+    "relative_obs": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/relative_obs.py"
+    },
+    "formal_core": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/formal_core.py"
+    },
+    "sidewall": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/sidewall.py"
+    },
+    "geometry_obs": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/geometry_obs.py"
+    },
+    "rgbd_geometry": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/rgbd_geometry.py"
+    },
+    "depth_peg_candidate": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/depth_peg_candidate.py"
+    },
+    "phase1a_runtime": {
+      "layer": "overlay",
+      "path": "eval/stage2_E_independent_100_20261206/overlay/phase1a_runtime.py"
+    },
+    "nominal_wrist_axis_prior": {
+      "layer": "formal",
+      "path": "close/source_snapshot/project/src/nominal_wrist_axis_prior.py"
+    },
+    "wrist_memory_observation": {
+      "layer": "formal",
+      "path": "close/source_snapshot/project/src/wrist_memory_observation.py"
+    },
+    "phase1a_nominal_gravity": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/phase1a_nominal_gravity.py"
+    },
+    "unified_observation": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/unified_observation.py"
+    },
+    "joint_memory": {
+      "layer": "formal",
+      "path": "close/source_snapshot/project/src/joint_memory.py"
+    },
+    "hole_center_estimator": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/hole_center_estimator.py"
+    },
+    "fresh_reward": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/fresh_reward.py"
+    },
+    "shallow_training_scalar": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/shallow_training_scalar.py"
+    },
+    "nearhole_curriculum": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/nearhole_curriculum.py"
+    },
+    "contact_entry_contract": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/contact_entry_contract.py"
+    },
+    "reward_sensor_proof": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/reward_sensor_proof.py"
+    },
+    "partial_wrist_bridge": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/partial_wrist_bridge.py"
+    },
+    "depth_relative_candidate": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/depth_relative_candidate.py"
+    },
+    "depth_hole_candidate": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/depth_hole_candidate.py"
+    },
+    "private_geometry_feedback": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/private_geometry_feedback.py"
+    },
+    "robust_geometry": {
+      "layer": "overlay",
+      "path": "eval/stage2_E_independent_100_20261206/overlay/robust_geometry.py"
+    },
+    "geometry_memory": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/geometry_memory.py"
+    },
+    "fresh_observation": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/fresh_observation.py"
+    },
+    "legal_global_fusion": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/legal_global_fusion.py"
+    },
+    "evaluation_sidecar": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/evaluation_sidecar.py"
+    },
+    "action_contract": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/action_contract.py"
+    },
+    "nominal_ik_bridge": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/nominal_ik_bridge.py"
+    },
+    "ppo_core": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/ppo_core.py"
+    },
+    "phase1a_gae": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/phase1a_gae.py"
+    },
+    "flange_phase1a_contract": {
+      "layer": "train",
+      "path": "close/source_snapshot/longtrain/src/flange_phase1a_contract.py"
+    },
+    "physx_mass_ownership": {
+      "layer": "formal",
+      "path": "close/source_snapshot/project/src/physx_mass_ownership.py"
+    },
+    "fr3_sim.control.contact_wall_positive": {
+      "layer": "project",
+      "path": "dep/src/fr3_sim/control/contact_wall_positive.py"
+    },
+    "fr3_sim.control": {
+      "layer": "project",
+      "path": "dep/src/fr3_sim/control/__init__.py"
+    },
+    "fr3_sim.control.ik": {
+      "layer": "project",
+      "path": "dep/src/fr3_sim/control/ik.py"
+    },
+    "fr3_sim.control.contact_guard": {
+      "layer": "project",
+      "path": "dep/src/fr3_sim/control/contact_guard.py"
+    },
+    "fr3_sim.control.preinsert_schedule": {
+      "layer": "project",
+      "path": "dep/src/fr3_sim/control/preinsert_schedule.py"
+    },
+    "fr3_sim.control.high_xy_profile": {
+      "layer": "project",
+      "path": "dep/src/fr3_sim/control/high_xy_profile.py"
+    },
+    "fr3_sim.control.preinsert_profile": {
+      "layer": "project",
+      "path": "dep/src/fr3_sim/control/preinsert_profile.py"
+    },
+    "fr3_sim.geometry": {
+      "layer": "project",
+      "path": "dep/src/fr3_sim/geometry.py"
+    },
+    "fr3_sim.control.gravity_ff": {
+      "layer": "project",
+      "path": "dep/src/fr3_sim/control/gravity_ff.py"
+    },
+    "fr3_sim.perception.wrist_mount": {
+      "layer": "project",
+      "path": "dep/src/fr3_sim/perception/wrist_mount.py"
+    },
+    "fr3_sim.perception": {
+      "layer": "project",
+      "path": "dep/src/fr3_sim/perception/__init__.py"
+    },
+    "fr3_sim.perception.rgbd_health": {
+      "layer": "project",
+      "path": "dep/src/fr3_sim/perception/rgbd_health.py"
+    }
+  },
+  "external_import_roots": [
+    "__future__",
+    "argparse",
+    "copy",
+    "csv",
+    "cv2",
+    "dataclasses",
+    "gymnasium",
+    "hashlib",
+    "importlib",
+    "inspect",
+    "isaaclab",
+    "isaacsim",
+    "json",
+    "math",
+    "numpy",
+    "omni",
+    "os",
+    "pathlib",
+    "pxr",
+    "random",
+    "scipy",
+    "shutil",
+    "struct",
+    "time",
+    "torch",
+    "traceback",
+    "types",
+    "typing",
+    "unittest",
+    "zlib"
+  ],
+  "edges": [
+    [
+      "ENTRY",
+      "flange_only_scene"
+    ],
+    [
+      "ENTRY",
+      "fr3_sim"
+    ],
+    [
+      "ENTRY",
+      "fr3_sim.control"
+    ],
+    [
+      "ENTRY",
+      "fr3_sim.control.contact_guard"
+    ],
+    [
+      "ENTRY",
+      "fr3_sim.control.contact_wall_positive"
+    ],
+    [
+      "ENTRY",
+      "fr3_sim.control.gravity_ff"
+    ],
+    [
+      "ENTRY",
+      "fr3_sim.control.high_xy_profile"
+    ],
+    [
+      "ENTRY",
+      "fr3_sim.control.ik"
+    ],
+    [
+      "ENTRY",
+      "fr3_sim.control.preinsert_profile"
+    ],
+    [
+      "ENTRY",
+      "fr3_sim.control.preinsert_schedule"
+    ],
+    [
+      "ENTRY",
+      "fr3_sim.geometry"
+    ],
+    [
+      "ENTRY",
+      "fr3_sim.ik_math"
+    ],
+    [
+      "ENTRY",
+      "fr3_sim.perception"
+    ],
+    [
+      "ENTRY",
+      "fr3_sim.perception.rgbd_health"
+    ],
+    [
+      "ENTRY",
+      "fr3_sim.perception.wrist_mount"
+    ],
+    [
+      "ENTRY",
+      "phase1a_entrypoint"
+    ],
+    [
+      "capture_depth",
+      "formal_core"
+    ],
+    [
+      "capture_depth",
+      "geometry_obs"
+    ],
+    [
+      "capture_depth",
+      "hole_center_estimator"
+    ],
+    [
+      "capture_depth",
+      "nominal_fr3_kinematics"
+    ],
+    [
+      "capture_depth",
+      "phase1a_runtime"
+    ],
+    [
+      "capture_depth",
+      "relative_obs"
+    ],
+    [
+      "capture_depth",
+      "sidewall"
+    ],
+    [
+      "capture_depth",
+      "unified_observation"
+    ],
+    [
+      "depth_relative_candidate",
+      "depth_hole_candidate"
+    ],
+    [
+      "depth_relative_candidate",
+      "depth_peg_candidate"
+    ],
+    [
+      "evaluation_sidecar",
+      "nominal_fr3_kinematics"
+    ],
+    [
+      "flange_phase1a_contract",
+      "physx_mass_ownership"
+    ],
+    [
+      "fresh_reward",
+      "shallow_training_scalar"
+    ],
+    [
+      "geometry_obs",
+      "active_visual_features"
+    ],
+    [
+      "geometry_obs",
+      "relative_obs"
+    ],
+    [
+      "geometry_obs",
+      "rgbd_geometry"
+    ],
+    [
+      "joint_memory",
+      "wrist_memory_observation"
+    ],
+    [
+      "legal_global_fusion",
+      "hole_center_estimator"
+    ],
+    [
+      "legal_training_reward",
+      "active_visual_features"
+    ],
+    [
+      "legal_training_reward",
+      "initial_acquisition"
+    ],
+    [
+      "legal_training_reward",
+      "joint_progress"
+    ],
+    [
+      "nominal_ik_bridge",
+      "action_contract"
+    ],
+    [
+      "nominal_wrist_axis_prior",
+      "wrist_memory_observation"
+    ],
+    [
+      "partial_wrist_bridge",
+      "depth_relative_candidate"
+    ],
+    [
+      "phase1a_entrypoint",
+      "action_contract"
+    ],
+    [
+      "phase1a_entrypoint",
+      "capture_depth"
+    ],
+    [
+      "phase1a_entrypoint",
+      "evaluation_sidecar"
+    ],
+    [
+      "phase1a_entrypoint",
+      "flange_phase1a_contract"
+    ],
+    [
+      "phase1a_entrypoint",
+      "formal_core"
+    ],
+    [
+      "phase1a_entrypoint",
+      "fresh_observation"
+    ],
+    [
+      "phase1a_entrypoint",
+      "fresh_reward"
+    ],
+    [
+      "phase1a_entrypoint",
+      "legal_training_reward"
+    ],
+    [
+      "phase1a_entrypoint",
+      "nominal_fr3_kinematics"
+    ],
+    [
+      "phase1a_entrypoint",
+      "nominal_ik_bridge"
+    ],
+    [
+      "phase1a_entrypoint",
+      "nominal_wrist_axis_prior"
+    ],
+    [
+      "phase1a_entrypoint",
+      "phase1a_gae"
+    ],
+    [
+      "phase1a_entrypoint",
+      "phase1a_runtime"
+    ],
+    [
+      "phase1a_entrypoint",
+      "ppo_core"
+    ],
+    [
+      "phase1a_entrypoint",
+      "private_geometry_feedback"
+    ],
+    [
+      "phase1a_entrypoint",
+      "robust_geometry"
+    ],
+    [
+      "phase1a_nominal_gravity",
+      "nominal_fr3_kinematics"
+    ],
+    [
+      "phase1a_runtime",
+      "action_contract"
+    ],
+    [
+      "phase1a_runtime",
+      "contact_entry_contract"
+    ],
+    [
+      "phase1a_runtime",
+      "evaluation_sidecar"
+    ],
+    [
+      "phase1a_runtime",
+      "formal_core"
+    ],
+    [
+      "phase1a_runtime",
+      "fresh_observation"
+    ],
+    [
+      "phase1a_runtime",
+      "fresh_reward"
+    ],
+    [
+      "phase1a_runtime",
+      "geometry_obs"
+    ],
+    [
+      "phase1a_runtime",
+      "legal_global_fusion"
+    ],
+    [
+      "phase1a_runtime",
+      "legal_training_reward"
+    ],
+    [
+      "phase1a_runtime",
+      "nearhole_curriculum"
+    ],
+    [
+      "phase1a_runtime",
+      "nominal_fr3_kinematics"
+    ],
+    [
+      "phase1a_runtime",
+      "nominal_ik_bridge"
+    ],
+    [
+      "phase1a_runtime",
+      "nominal_wrist_axis_prior"
+    ],
+    [
+      "phase1a_runtime",
+      "partial_wrist_bridge"
+    ],
+    [
+      "phase1a_runtime",
+      "phase1a_nominal_gravity"
+    ],
+    [
+      "phase1a_runtime",
+      "private_geometry_feedback"
+    ],
+    [
+      "phase1a_runtime",
+      "relative_obs"
+    ],
+    [
+      "phase1a_runtime",
+      "reward_sensor_proof"
+    ],
+    [
+      "phase1a_runtime",
+      "robust_geometry"
+    ],
+    [
+      "phase1a_runtime",
+      "unified_observation"
+    ],
+    [
+      "rgbd_geometry",
+      "depth_peg_candidate"
+    ],
+    [
+      "robust_geometry",
+      "geometry_memory"
+    ],
+    [
+      "unified_observation",
+      "hole_center_estimator"
+    ],
+    [
+      "unified_observation",
+      "joint_memory"
+    ],
+    [
+      "unified_observation",
+      "nominal_wrist_axis_prior"
+    ],
+    [
+      "unified_observation",
+      "sidewall"
+    ]
+  ]
+}

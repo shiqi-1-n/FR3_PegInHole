@@ -1,0 +1,34 @@
+{
+  "status": "OFFLINE_LAYOUT_CHECK_PASS",
+  "runtime_files": 71,
+  "runtime_hash_checks": 70,
+  "source_files_unchanged": 59,
+  "source_counts": {
+    "simulation": 9,
+    "runtime": 36,
+    "robotics": 14
+  },
+  "original_RC3_files_preserved": 476,
+  "original_RC3_hash_manifest_entries": 475,
+  "standalone_without_experiments": [
+    "verify",
+    "smoke --dry-run",
+    "infer --seed 123 --dry-run",
+    "main.py --mode eval --protocol independent100 --dry-run"
+  ],
+  "normalized_docker_commands_match": [
+    "smoke",
+    "demo",
+    "eval10",
+    "independent100"
+  ],
+  "syntax_python": 93,
+  "syntax_shell": 6,
+  "modified_source_rejected": true,
+  "demo_video_hash_verified": true,
+  "training_updates": 0,
+  "simulation_started": false,
+  "new_layout_physics_validated": false,
+  "physical_success_certified": false,
+  "collision_response_audited": false
+}

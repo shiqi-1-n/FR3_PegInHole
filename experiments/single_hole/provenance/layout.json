@@ -1,0 +1,11 @@
+{
+  "old_single_hole_relative_experiments": "experiments/single_hole",
+  "old_single_hole_relative_docs": "experiments/single_hole/provenance/docs",
+  "old_single_hole_relative_demo": "experiments/single_hole/demo",
+  "src/train": "single_hole/src/runtime",
+  "src/formal": "single_hole/src/simulation",
+  "src/project": "single_hole/src/robotics",
+  "historical_scripts_require_original_layout": true,
+  "physical_success_certified": false,
+  "collision_response_audited": false
+}

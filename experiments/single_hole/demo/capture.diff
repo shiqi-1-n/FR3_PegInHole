@@ -1,0 +1,64 @@
+--- frozen E entrypoint
++++ E demo capture entrypoint
+@@ -54,6 +54,30 @@
+         with patch.object(Normal,'sample',at_mean),patch.object(Normal,'rsample',at_mean):a,z,*_=actor.act(inp)
+         if tuple(a.shape)!=(1,5) or not torch.allclose(z,mu,atol=1e-5,rtol=1e-5) or not torch.isfinite(a).all() or torch.any(torch.abs(a)>1.00001):raise RuntimeError('EVAL_DETERMINISTIC_ACTION_INVALID')
+         return a
++
++
++
++# Visualization only: read already rendered RGB, never set any simulation state.
++def demo_frame(u,folder,index):
++    import struct,zlib
++    def rgb(name):
++        a=u.rgbd_cameras[name].data.output['rgb'][0].detach().cpu().numpy()
++        if a.ndim!=3 or a.shape[2]<3:raise RuntimeError('DEMO_RGB_SHAPE '+name)
++        a=a[:,:,:3]
++        if np.issubdtype(a.dtype,np.floating):
++            if np.max(a)<=1.0001:a=a*255
++        return np.clip(a,0,255).astype(np.uint8)
++    def tile(a,w,h):
++        oh,ow=a.shape[:2]; s=min(w/ow,h/oh); nw=max(1,round(ow*s)); nh=max(1,round(oh*s))
++        rr=np.minimum((np.arange(nh)*oh/nh).astype(int),oh-1); cc=np.minimum((np.arange(nw)*ow/nw).astype(int),ow-1)
++        out=np.zeros((h,w,3),dtype=np.uint8); y=(h-nh)//2; x=(w-nw)//2
++        out[y:y+nh,x:x+nw]=a[rr[:,None],cc[None,:]]; return out
++    canvas=np.concatenate((tile(rgb('oblique'),640,480),np.concatenate((tile(rgb('top'),320,240),tile(rgb('wrist'),320,240)),axis=0)),axis=1)
++    def chunk(tag,data):return struct.pack('>I',len(data))+tag+data+struct.pack('>I',zlib.crc32(tag+data)&0xffffffff)
++    h,w=canvas.shape[:2]; scan=b''.join(b'\x00'+r.tobytes() for r in canvas)
++    png=b'\x89PNG\r\n\x1a\n'+chunk(b'IHDR',struct.pack('>IIBBBBB',w,h,8,2,0,0,0))+chunk(b'IDAT',zlib.compress(scan,1))+chunk(b'IEND',b'')
++    (folder/f'frame_{index:06d}.png').write_bytes(png)
++
+ 
+ def run_phase1a(args,cfg_class,env_class,rgbd_rig,geom,mount_path,simulation_app):
+     import gymnasium as gym
+@@ -224,6 +248,10 @@
+             print('[FR3_FROZEN_COLLECT_COMPLETE] '+str(len(xs)),flush=True);return 0
+         if mode=='eval':
+             actor.eval(); episodes=[]
++            demo_dir=root/'frames'; demo_dir.mkdir(exist_ok=False)
++            demo_stride=3; demo_count=0; demo_error=None
++            demo_dt=float(cfg.sim.dt)*int(cfg.decimation)
++            (root/'video_meta.json').write_text(json.dumps({'stride':demo_stride,'policy_dt_s':demo_dt,'fps':1/(demo_stride*demo_dt),'layout':'left oblique; upper right top; lower right wrist','capture':'pre-action; terminal autoreset not captured'}))
+             n_eval=int(os.environ.get('FR3_EVAL_EPISODES','3'))
+             if not 1<=n_eval<=10:raise RuntimeError('BAD_EVAL_COUNT')
+             for ep in range(n_eval):
+@@ -231,6 +259,11 @@
+                 initial={'depth_m':stack.shallow_shaper.prev_depth,'entry_radial_m':stack.shallow_shaper.prev_radial,'tilt_rad':stack.shallow_shaper.prev_tilt}
+                 first_entry=None; z_nonnegative=0; z_count=0
+                 for j in range(HORIZON):
++                    if j%demo_stride==0 and demo_error is None:
++                        try:
++                            demo_frame(u,demo_dir,demo_count); demo_count+=1
++                        except Exception as exc:
++                            demo_error=repr(exc); print('[FR3_DEMO_CAPTURE_ERROR] '+demo_error,flush=True)
+                     # Preserve base observation for reward, perception and reset; modify only Actor input in B.
+                     if not np.allclose(x.cpu().numpy(),stack.last_policy_obs,atol=1e-7,rtol=0):raise RuntimeError('ABLATION_OBSERVATION_TIMING_DRIFT')
+                     ax,spec=phase1a_runtime.approach_ablation(x.cpu().numpy(),bool(stack.last_absolute_obs54[40]>.5),variant)
+@@ -249,6 +282,7 @@
+                 episodes.append({'episode':ep,'steps':j+1,'candidate_success':bool(row['train_proxy']['success_candidate']),'reason':row['reason'],'last_private_geometry':row['private_joint_geometry'],'max_depth_m':max_depth,'min_entry_radial_m':min_rad,'max_wall_force_N':max_wall,'unsafe':unsafe,'initial_private_geometry':initial,'first_entry_private_geometry':first_entry,'nonnegative_z_steps':z_nonnegative,'z_action_count':z_count})
+                 if ep<n_eval-1:x=settle()
+             trace.flush();os.fsync(trace.fileno())
++            result['demo_capture']={'frames':demo_count,'error':demo_error};
+             result['episodes']=episodes;result['fixed_level']=int(os.environ['FR3_FIXED_LEVEL']);result['status']='FROZEN_EVAL_COMPLETE';return 0
+         # Audit actual external trainer configuration; no host torch.
+         gamma=float(trainer.cfg.gamma);lam=float(trainer.cfg.gae_lambda)

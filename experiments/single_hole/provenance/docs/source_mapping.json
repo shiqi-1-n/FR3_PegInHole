@@ -1,0 +1,502 @@
+[
+  {
+    "path": "src/formal/generated/flange_phase1a.py",
+    "source": "close/source_snapshot/project/generated/flange_phase1a.py",
+    "sha256": "f22729d12fce409c95784f447c4855567ed09cbedf522935f90e19b7d1fe6e8e"
+  },
+  {
+    "path": "src/project/src/fr3_sim/ik_math.py",
+    "source": "dep/src/fr3_sim/ik_math.py",
+    "sha256": "d3e7befb2bcbc7459be0f0ebce6e6bdf84dd612d65d7d006f0c4e6307b8e8caf"
+  },
+  {
+    "path": "src/project/src/fr3_sim/__init__.py",
+    "source": "dep/src/fr3_sim/__init__.py",
+    "sha256": "c9ade4819fc25322be43684d1b2101a9999dcdb92bab1025322036a456f0cbef"
+  },
+  {
+    "path": "src/formal/src/flange_only_scene.py",
+    "source": "close/source_snapshot/project/src/flange_only_scene.py",
+    "sha256": "e465216d04241e9a32c0f14ba0864256ce6122edb61315e9b254f7de2093fd4d"
+  },
+  {
+    "path": "src/train/phase1a_entrypoint.py",
+    "source": "eval/stage2_E_independent_100_20261206/overlay/phase1a_entrypoint.py",
+    "sha256": "776a626e473568641855da179a7896a7ab1d1d0175f0d44e78c2c83c6efdd27d"
+  },
+  {
+    "path": "src/train/legal_training_reward.py",
+    "source": "eval/stage2_E_independent_100_20261206/overlay/legal_training_reward.py",
+    "sha256": "37b8e9d1d8bf40e652d37605e9fe68ec6fc0950a21b4d4956a587e202919b93c"
+  },
+  {
+    "path": "src/train/initial_acquisition.py",
+    "source": "close/source_snapshot/longtrain/src/initial_acquisition.py",
+    "sha256": "5f7116f55cfcf23e305e6517a58282244e376184a32b37de7c1bcf8e2b95d47c"
+  },
+  {
+    "path": "src/train/joint_progress.py",
+    "source": "close/source_snapshot/longtrain/src/joint_progress.py",
+    "sha256": "c3e5a3de85cebb876ae3b087172fab32e78e8ea5fda4653d1ef6b27dceb55863"
+  },
+  {
+    "path": "src/train/active_visual_features.py",
+    "source": "close/source_snapshot/longtrain/src/active_visual_features.py",
+    "sha256": "212aabd254639f8bc067c0f0ad2c1de8a8f282e01a779b82e60afe4b679e6e0b"
+  },
+  {
+    "path": "src/train/capture_depth.py",
+    "source": "close/source_snapshot/longtrain/src/capture_depth.py",
+    "sha256": "890b4d378a261cde41a22beb405155cab263348a22b3ca3ad0f38b0957480d65"
+  },
+  {
+    "path": "src/train/nominal_fr3_kinematics.py",
+    "source": "close/source_snapshot/longtrain/src/nominal_fr3_kinematics.py",
+    "sha256": "882b2ce2fd1a7f54348b7b6776955839e708a84e877dbb92b9c07bd988ebcb0a"
+  },
+  {
+    "path": "src/train/relative_obs.py",
+    "source": "close/source_snapshot/longtrain/src/relative_obs.py",
+    "sha256": "da22f715bcb84cc27e361511d2be657a2de494b6224b7884958034ade3a64e43"
+  },
+  {
+    "path": "src/train/formal_core.py",
+    "source": "close/source_snapshot/longtrain/src/formal_core.py",
+    "sha256": "7377b4a3cc5209a826310d5db6ecd468f0981c0476d79a8b32dc51eb29b87756"
+  },
+  {
+    "path": "src/train/sidewall.py",
+    "source": "close/source_snapshot/longtrain/src/sidewall.py",
+    "sha256": "18b0ee289cf7c93df2a8d36646610c1742f5bba621df7daeabe07c27c69cb2cb"
+  },
+  {
+    "path": "src/train/geometry_obs.py",
+    "source": "close/source_snapshot/longtrain/src/geometry_obs.py",
+    "sha256": "9cbb2f6baf45825fac80af293e4986b999cd83f5a22e969452530889acfaac07"
+  },
+  {
+    "path": "src/train/rgbd_geometry.py",
+    "source": "close/source_snapshot/longtrain/src/rgbd_geometry.py",
+    "sha256": "4ddb0da2509489cd265c00dd4a76f3fb120a05095beb169f233fe6fdc3985956"
+  },
+  {
+    "path": "src/train/depth_peg_candidate.py",
+    "source": "close/source_snapshot/longtrain/src/depth_peg_candidate.py",
+    "sha256": "7b4faa17c6fb4ef66b2ec504cb2d6fb1978bfabfc10f9a953660e10552735bc3"
+  },
+  {
+    "path": "src/train/phase1a_runtime.py",
+    "source": "eval/stage2_E_independent_100_20261206/overlay/phase1a_runtime.py",
+    "sha256": "68e0d763a6fed6578fb227b3f4b5630b74ccf23560a2feb2276787a1e2402be6"
+  },
+  {
+    "path": "src/formal/src/nominal_wrist_axis_prior.py",
+    "source": "close/source_snapshot/project/src/nominal_wrist_axis_prior.py",
+    "sha256": "678cc4dffd360197519273b2df414d84555fdce1d3e1065049ef3241249ea06f"
+  },
+  {
+    "path": "src/formal/src/wrist_memory_observation.py",
+    "source": "close/source_snapshot/project/src/wrist_memory_observation.py",
+    "sha256": "9a9820b6821aef3fd0f9c4743e7d617b2a32c3fba9413e86241860e322b6fceb"
+  },
+  {
+    "path": "src/train/phase1a_nominal_gravity.py",
+    "source": "close/source_snapshot/longtrain/src/phase1a_nominal_gravity.py",
+    "sha256": "f0cda12ddaaea624d1f99b2c8ae57199bea091500873d0ebaaf1c5fa80542c71"
+  },
+  {
+    "path": "src/train/unified_observation.py",
+    "source": "close/source_snapshot/longtrain/src/unified_observation.py",
+    "sha256": "80404137ec0126517e74aea18da3576b22b4f86b4c3e0331fe5d12ce964f0ef7"
+  },
+  {
+    "path": "src/formal/src/joint_memory.py",
+    "source": "close/source_snapshot/project/src/joint_memory.py",
+    "sha256": "d25289cf8761050ed2733acd5a02bcc28f37e75da8afb60f0bad7aec0f6921be"
+  },
+  {
+    "path": "src/train/hole_center_estimator.py",
+    "source": "close/source_snapshot/longtrain/src/hole_center_estimator.py",
+    "sha256": "a44e710744cd5415a6ba61d2a451710b3cf77d3ee9abad422ea6e1f632b51ed1"
+  },
+  {
+    "path": "src/train/fresh_reward.py",
+    "source": "close/source_snapshot/longtrain/src/fresh_reward.py",
+    "sha256": "8ea532ad20e034efd59b8b236ae8888507a21e46b4d58fdc4d7dfbfc3c11ddf9"
+  },
+  {
+    "path": "src/train/shallow_training_scalar.py",
+    "source": "close/source_snapshot/longtrain/src/shallow_training_scalar.py",
+    "sha256": "b86886cc52844e2bc4dcfe8cf77001bb5b7e1f49c191d2e0195cafa82c960f08"
+  },
+  {
+    "path": "src/train/nearhole_curriculum.py",
+    "source": "close/source_snapshot/longtrain/src/nearhole_curriculum.py",
+    "sha256": "930961a37b38ea33bbe3c795c2e76121eb6cf3694e2e70213fc5a1fbc4b805b3"
+  },
+  {
+    "path": "src/train/contact_entry_contract.py",
+    "source": "close/source_snapshot/longtrain/src/contact_entry_contract.py",
+    "sha256": "6af196dd558af94f2dd53f19346c85805de9be52ba0ffbab631570d4f9bbcbc5"
+  },
+  {
+    "path": "src/train/reward_sensor_proof.py",
+    "source": "close/source_snapshot/longtrain/src/reward_sensor_proof.py",
+    "sha256": "3f446dad02b96e753038f0d2a48320e037561699c035d8f5582beead6393287e"
+  },
+  {
+    "path": "src/train/partial_wrist_bridge.py",
+    "source": "close/source_snapshot/longtrain/src/partial_wrist_bridge.py",
+    "sha256": "f8a2eaf1e11016eb2bce287f7810ebb0ea9824d296b4f6aee3cb85863e6bbae8"
+  },
+  {
+    "path": "src/train/depth_relative_candidate.py",
+    "source": "close/source_snapshot/longtrain/src/depth_relative_candidate.py",
+    "sha256": "fc674ecde46ace87a63b4c1e4190ad61d3114a43b42b236f78b4b6372eb70a6b"
+  },
+  {
+    "path": "src/train/depth_hole_candidate.py",
+    "source": "close/source_snapshot/longtrain/src/depth_hole_candidate.py",
+    "sha256": "fc839a68e9a3f8d9ba453fe2aebb52c2be00914f1cbad68e6f5b84a3529a7f7c"
+  },
+  {
+    "path": "src/train/private_geometry_feedback.py",
+    "source": "close/source_snapshot/longtrain/src/private_geometry_feedback.py",
+    "sha256": "8d4cf838db85abb06115d31e49d318e0b78e7e4b677ef7caaf3c9630186cdf09"
+  },
+  {
+    "path": "src/train/robust_geometry.py",
+    "source": "eval/stage2_E_independent_100_20261206/overlay/robust_geometry.py",
+    "sha256": "740084de92016badeb0b1eb15a8cfb7c83968027df9b5933b6f9dda6cac66a16"
+  },
+  {
+    "path": "src/train/geometry_memory.py",
+    "source": "close/source_snapshot/longtrain/src/geometry_memory.py",
+    "sha256": "bfc758ca4377f7dd3dc47d0d8020ffcf105d02adb37684efa2e05ff59369bfb7"
+  },
+  {
+    "path": "src/train/fresh_observation.py",
+    "source": "close/source_snapshot/longtrain/src/fresh_observation.py",
+    "sha256": "e551bc1450d021183e7f375c9eb73d0fbc686469697e0a415167d830e2bd6d03"
+  },
+  {
+    "path": "src/train/legal_global_fusion.py",
+    "source": "close/source_snapshot/longtrain/src/legal_global_fusion.py",
+    "sha256": "f0104e4c9bb8e0fd3f87a5edecfa794a7c2cd67fb591cbeaaa4fa55d350a2479"
+  },
+  {
+    "path": "src/train/evaluation_sidecar.py",
+    "source": "close/source_snapshot/longtrain/src/evaluation_sidecar.py",
+    "sha256": "95e1ef7903d5fe22515012bb048c99c551cc965b0601d010d4cc8fd33a10028d"
+  },
+  {
+    "path": "src/train/action_contract.py",
+    "source": "close/source_snapshot/longtrain/src/action_contract.py",
+    "sha256": "0456011429c915b7e71c4cab8037be7cf8d4667b572cae58d37f2a37683d0425"
+  },
+  {
+    "path": "src/train/nominal_ik_bridge.py",
+    "source": "close/source_snapshot/longtrain/src/nominal_ik_bridge.py",
+    "sha256": "0a3d9f1ceaa33781eb4c79ae4c56847a80051decabad3e0fd659d05a61acabdf"
+  },
+  {
+    "path": "src/train/ppo_core.py",
+    "source": "close/source_snapshot/longtrain/src/ppo_core.py",
+    "sha256": "17ce769eebb509a8519fcc041190fd8248338061ce9c13c8a7ccbbb21ccd182c"
+  },
+  {
+    "path": "src/train/phase1a_gae.py",
+    "source": "close/source_snapshot/longtrain/src/phase1a_gae.py",
+    "sha256": "33db3c42181bb0fa6634c3ead739c5840c0a5fa8241367d2ed61787c757cf1c1"
+  },
+  {
+    "path": "src/train/flange_phase1a_contract.py",
+    "source": "close/source_snapshot/longtrain/src/flange_phase1a_contract.py",
+    "sha256": "bf11a2fb02ae028b51892573ebf802767793373995d53561006a7b0e0f16514b"
+  },
+  {
+    "path": "src/formal/src/physx_mass_ownership.py",
+    "source": "close/source_snapshot/project/src/physx_mass_ownership.py",
+    "sha256": "54de1aee9ff7ba036d9c8c3d3b49dab8e8764f238e388391bcd4d6055b2bbfd6"
+  },
+  {
+    "path": "src/project/src/fr3_sim/control/contact_wall_positive.py",
+    "source": "dep/src/fr3_sim/control/contact_wall_positive.py",
+    "sha256": "b97d7b9adb146fada78adf72e0c740031ad4fa112ee97b291cb40de65a146f84"
+  },
+  {
+    "path": "src/project/src/fr3_sim/control/__init__.py",
+    "source": "dep/src/fr3_sim/control/__init__.py",
+    "sha256": "48cd73f681732224036149ac3620da1d14c15aa09397d6dc838be567b2a7ace0"
+  },
+  {
+    "path": "src/project/src/fr3_sim/control/ik.py",
+    "source": "dep/src/fr3_sim/control/ik.py",
+    "sha256": "34b20ca2df7509ce5542a5efdc6593a29e3569a52f9c6937fb90f3988f9ba8a4"
+  },
+  {
+    "path": "src/project/src/fr3_sim/control/contact_guard.py",
+    "source": "dep/src/fr3_sim/control/contact_guard.py",
+    "sha256": "6ec6ca79b5b9cceaabcae8fbbeba07d98e2348bc676677bb5d8a20a243403cff"
+  },
+  {
+    "path": "src/project/src/fr3_sim/control/preinsert_schedule.py",
+    "source": "dep/src/fr3_sim/control/preinsert_schedule.py",
+    "sha256": "0bd7a36255f93f10acfa27e483cc42b30f7c8089addd853b52c92febe65720ac"
+  },
+  {
+    "path": "src/project/src/fr3_sim/control/high_xy_profile.py",
+    "source": "dep/src/fr3_sim/control/high_xy_profile.py",
+    "sha256": "2ddd3ecd79398c9ce5f8dd0c99ca3c3b317a8e6580a13541ad73be0f797b11d0"
+  },
+  {
+    "path": "src/project/src/fr3_sim/control/preinsert_profile.py",
+    "source": "dep/src/fr3_sim/control/preinsert_profile.py",
+    "sha256": "e945c1142e046ed574edf5ee546fbb9dd8e7eee9883f2287bf1fb2cf2c860fe2"
+  },
+  {
+    "path": "src/project/src/fr3_sim/geometry.py",
+    "source": "dep/src/fr3_sim/geometry.py",
+    "sha256": "6997a5d29fdcd5bb744295af265a3dff4d60394b362b4478232832e61dbe198d"
+  },
+  {
+    "path": "src/project/src/fr3_sim/control/gravity_ff.py",
+    "source": "dep/src/fr3_sim/control/gravity_ff.py",
+    "sha256": "a527ea984f62a808c87682d53ae6ca4619621eba5fab2cbce2ba945d047c0157"
+  },
+  {
+    "path": "src/project/src/fr3_sim/perception/wrist_mount.py",
+    "source": "dep/src/fr3_sim/perception/wrist_mount.py",
+    "sha256": "026180d52122950e143ae3ac9c5c0496afcdc38f601f87aa27f4414f24546a5e"
+  },
+  {
+    "path": "src/project/src/fr3_sim/perception/__init__.py",
+    "source": "dep/src/fr3_sim/perception/__init__.py",
+    "sha256": "443403871a8436bb32386f15bba31e3f61ffb9f39dc2f2bc35a0118420b568f0"
+  },
+  {
+    "path": "src/project/src/fr3_sim/perception/rgbd_health.py",
+    "source": "dep/src/fr3_sim/perception/rgbd_health.py",
+    "sha256": "1fdfb7fdd80c53f64d85183adff41200c541072c35645d69628a5c6d0b32f94d"
+  },
+  {
+    "path": "src/formal/src/verified_nominal_chain.json",
+    "source": "close/source_snapshot/project/src/verified_nominal_chain.json",
+    "sha256": "c72ca816d558caa2645c8fdd62aea06ff01d590be298ec91b6c3637676884593"
+  },
+  {
+    "path": "src/formal/src/reference/wrist_mount.py",
+    "source": "dep/src/fr3_sim/perception/wrist_mount.py",
+    "sha256": "026180d52122950e143ae3ac9c5c0496afcdc38f601f87aa27f4414f24546a5e"
+  },
+  {
+    "path": "configs/preflight_positive/report.json",
+    "source": "dep/output/preflight_positive/report.json",
+    "sha256": "3f246dc8a20448feb86f1bbb4b8f3bcbd781868407508f2482b77321af8cc0e4"
+  },
+  {
+    "path": "configs/preflight_negative/report.json",
+    "source": "dep/output/preflight_negative/report.json",
+    "sha256": "d75b8defab377252287c58b875c35a1ccc9962271de1517e64c42dc6d44feb2f"
+  },
+  {
+    "path": "configs/frozen_plan.json",
+    "source": "eval/stage2_E_independent_100_20261206/frozen_plan.json",
+    "sha256": "809ca76bc34fea7871668ef82b77579939a610c9dfc10acf0bab73ff7064dd81"
+  },
+  {
+    "path": "docs/FR3_SINGLE_E_FREEZE_MANIFEST_20261207.json",
+    "source": "handoff/FR3_SINGLE_E_FREEZE_MANIFEST_20261207.json",
+    "sha256": "d2a4ef8799a2470fa32005362ea5bca106e841095641538f38100a73576a467a"
+  },
+  {
+    "path": "docs/FR3_SINGLE_FINAL_HANDOFF_20261207.md",
+    "source": "handoff/FR3_SINGLE_FINAL_HANDOFF_20261207.md",
+    "sha256": "db80fc7f4c624a53249b66764c7875d5f9db50940a4b14ca4236504dda735653"
+  },
+  {
+    "path": "docs/PROJECT_MASTER_v0.9(1)(3).md",
+    "source": "handoff/PROJECT_MASTER_v0.9(1)(3).md",
+    "sha256": "2bcc6bb0d35556f342e202dde0eedf9099a38a637724d82dda427c87e33ff63b"
+  },
+  {
+    "path": "docs/FR3_SINGLE_DEPENDENCY_AUDIT_20261207.md",
+    "source": "handoff/FR3_SINGLE_DEPENDENCY_AUDIT_20261207.md",
+    "sha256": "6f7189a4c88b68eb992321c0119369f87c200c613b478aadedcaf135d7215256"
+  },
+  {
+    "path": "docs/FR3_SINGLE_PERMISSION_AUDIT_20261207.md",
+    "source": "handoff/FR3_SINGLE_PERMISSION_AUDIT_20261207.md",
+    "sha256": "287fa426dd0f6ebaa5a7445b092e029b0b00d72bc9d65ea0979b1713bfb23957"
+  },
+  {
+    "path": "docs/FR3_SINGLE_STATUS_20261207.md",
+    "source": "handoff/FR3_SINGLE_STATUS_20261207.md",
+    "sha256": "1faa290c25c28952215af92153bb5cfb0118d8da80e7537f5486473f57de5162"
+  },
+  {
+    "path": "experiments/audits/freeze_manifest.json",
+    "source": "close/freeze_manifest.json",
+    "sha256": "d2a4ef8799a2470fa32005362ea5bca106e841095641538f38100a73576a467a"
+  },
+  {
+    "path": "experiments/audits/readonly_report.json",
+    "source": "close/readonly_report.json",
+    "sha256": "da90a593ffa14a22738c22c6c8b046922d3d94e1416356730d4a4dd2eba18412"
+  },
+  {
+    "path": "experiments/audits/train_manifest.json",
+    "source": "dep/train_manifest.json",
+    "sha256": "d93ac4d24294a0853c3f3df36f41dfcdb5b629e3bb960c234ed6f4fd0c33b049"
+  },
+  {
+    "path": "experiments/evaluation/plan.json",
+    "source": "close/source_snapshot/longtrain/output/stage2_E_independent_100_20261206/plan.json",
+    "sha256": "2974d8ba6159ef745c54832eb4544c790142deabe0ed5f5159ffba297bb95279"
+  },
+  {
+    "path": "experiments/evaluation/summary.json",
+    "source": "close/source_snapshot/longtrain/output/stage2_E_independent_100_20261206/summary.json",
+    "sha256": "0a000413d22a20364ab233b692ee4f04a12a52023edf857d7a427018402b5d91"
+  },
+  {
+    "path": "experiments/evaluation/historical_seed_audit.json",
+    "source": "close/source_snapshot/longtrain/output/stage2_E_independent_100_20261206/historical_seed_audit.json",
+    "sha256": "4d7e4e6bdc168b3601fb59caee71432618eb086ed57b8acd1b49e97b7263f9d4"
+  },
+  {
+    "path": "experiments/evaluation/original/run_eval.py",
+    "source": "eval/stage2_E_independent_100_20261206/run_eval.py",
+    "sha256": "0a0bc62378b18c3b09e62974338a6fdd9a67cc289a67cfa1cb9e2e93ef97634f"
+  },
+  {
+    "path": "experiments/evaluation/original/run_independent.sh",
+    "source": "eval/stage2_E_independent_100_20261206/run_independent.sh",
+    "sha256": "293e7e83111d93446961cb7b2a2d404e8c7755fe34f58275de82733289937a66"
+  },
+  {
+    "path": "experiments/evaluation/original/test_local.py",
+    "source": "eval/stage2_E_independent_100_20261206/test_local.py",
+    "sha256": "68ebf96feb08e78b53e2aa19e95a54ff929430eeae8a521247b9c44d799a3102"
+  },
+  {
+    "path": "experiments/evaluation/original/README_CN.md",
+    "source": "eval/stage2_E_independent_100_20261206/README_CN.md",
+    "sha256": "863dd6fe2e5fece43fefdc31437c7b4d7f32ba1fa0e72a3fa92185fba094a473"
+  },
+  {
+    "path": "experiments/evaluation/original/LOCAL_TEST_REPORT.txt",
+    "source": "eval/stage2_E_independent_100_20261206/LOCAL_TEST_REPORT.txt",
+    "sha256": "d27b34fe6058a0d9d4cdfb665aa0a68733692b7dba72bd29bf78407868fa6837"
+  },
+  {
+    "path": "experiments/evaluation/original/SHA256.txt",
+    "source": "eval/stage2_E_independent_100_20261206/SHA256.txt",
+    "sha256": "50a1a4642f47d97dbe01dbe1481aba5ad2db215d8b16d3a34a53f3f062c909d1"
+  },
+  {
+    "path": "experiments/training/original/scheduler.py",
+    "source": "close/source_snapshot/longtrain/scheduler.py",
+    "sha256": "473ede5bb729cb57c7101f2536b276ac4c3c0a75da2a504fa5e145836818db03"
+  },
+  {
+    "path": "experiments/training/original/PACKAGE_SHA256.txt",
+    "source": "close/source_snapshot/longtrain/PACKAGE_SHA256.txt",
+    "sha256": "2c9d5a4a6594d55d6a5b1b88041e94161921a04ef5177b0cfd4a3ab5ca210356"
+  },
+  {
+    "path": "experiments/training/original/STOP_AFTER_ROUND",
+    "source": "close/source_snapshot/longtrain/STOP_AFTER_ROUND",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "experiments/training/historical_source/longtrain/legal_training_reward.py",
+    "source": "close/source_snapshot/longtrain/src/legal_training_reward.py",
+    "sha256": "27ed0ddadc55d5cc1f1185a03d40f76a210ea611cb90e83bae94076b0b01cab0"
+  },
+  {
+    "path": "experiments/training/historical_source/longtrain/longrun_update.py",
+    "source": "close/source_snapshot/longtrain/src/longrun_update.py",
+    "sha256": "7510288f6e3ed45d4ab9db9febc6a4d08a446c679798b9b21c8f0e216d6e8350"
+  },
+  {
+    "path": "experiments/training/historical_source/longtrain/memory_policy_obs.py",
+    "source": "close/source_snapshot/longtrain/src/memory_policy_obs.py",
+    "sha256": "471e8b7fb6c3896eee0aa2d2ac094e6eff0332011747080e39f0c70d2aae6ca5"
+  },
+  {
+    "path": "experiments/training/historical_source/longtrain/phase1a_entrypoint.py",
+    "source": "close/source_snapshot/longtrain/src/phase1a_entrypoint.py",
+    "sha256": "4a01737154272907899955c50c52c427e1059fd2bd7541d5676c8acc43456cc7"
+  },
+  {
+    "path": "experiments/training/historical_source/longtrain/phase1a_runtime.py",
+    "source": "close/source_snapshot/longtrain/src/phase1a_runtime.py",
+    "sha256": "a737d5e0608c6cf41e4e1ac69a437618c678e32487ec249d832bf4d2a41253c9"
+  },
+  {
+    "path": "experiments/training/historical_source/formal/formal_entrypoint.py",
+    "source": "close/source_snapshot/project/src/formal_entrypoint.py",
+    "sha256": "09db137954ed85f0f64fcadf0c45972850c9ead298501d2bd415b6cbf054bd88"
+  },
+  {
+    "path": "experiments/training/historical_source/formal/formal_runtime.py",
+    "source": "close/source_snapshot/project/src/formal_runtime.py",
+    "sha256": "07034571e6546745eefb27e9113478a493a1745661d294a4b14a772ec832ca19"
+  },
+  {
+    "path": "experiments/training/historical_source/formal/legal_training_reward.py",
+    "source": "close/source_snapshot/project/src/legal_training_reward.py",
+    "sha256": "20cc3c886d732bf81a1ef477146e4b5756b8d509fd4604ed85b56741d59688a9"
+  },
+  {
+    "path": "experiments/training/historical_source/formal/phase1a_entrypoint.py",
+    "source": "close/source_snapshot/project/src/phase1a_entrypoint.py",
+    "sha256": "ed1b88518b1ff90cd39258064ea1018ad08f04d571e896aabab07408901aa1c8"
+  },
+  {
+    "path": "experiments/training/historical_source/formal/phase1a_runtime.py",
+    "source": "close/source_snapshot/project/src/phase1a_runtime.py",
+    "sha256": "e35828bd5be6936c6e70b0776984fb084eecf4404a1335a540d2374c3e5f083c"
+  },
+  {
+    "path": "experiments/training/historical_source/formal/physical_episode_reset.py",
+    "source": "close/source_snapshot/project/src/physical_episode_reset.py",
+    "sha256": "066c2dbe570ac351936fc7abdf64e761d1aa35fc3054b2dcfd712208524954cd"
+  },
+  {
+    "path": "experiments/training/historical_source/formal/physx_proof.py",
+    "source": "close/source_snapshot/project/src/physx_proof.py",
+    "sha256": "fd10cc2dc217c5bb0bc853fa00b26c96053564e5f312c5115d06a858df7c75ca"
+  },
+  {
+    "path": "experiments/training/historical_source/formal/ppo_core.py",
+    "source": "close/source_snapshot/project/src/ppo_core.py",
+    "sha256": "99baea275124aeee4cacb7866bbbb676537389eda9d5433738acaffc055a1d5a"
+  },
+  {
+    "path": "experiments/training/historical_source/formal/reward_contract.py",
+    "source": "close/source_snapshot/project/src/reward_contract.py",
+    "sha256": "a5d10bc1950274cdae2b8bacdf94eb7bc3d902b5b226e8d69f956ed6d1ba1760"
+  },
+  {
+    "path": "experiments/training/historical_source/formal/static_precontact_gate.py",
+    "source": "close/source_snapshot/project/src/static_precontact_gate.py",
+    "sha256": "ce790865b6ab785e85e16183cab3d6fed9645879bbb263966dcc0e248c1db8a2"
+  },
+  {
+    "path": "experiments/training/historical_source/formal/success_evidence_gate.py",
+    "source": "close/source_snapshot/project/src/success_evidence_gate.py",
+    "sha256": "21989709cf0058c18be12a14d2689d9699495b6af56e87db45b2a832321c7833"
+  },
+  {
+    "path": "experiments/training/historical_source/formal/unified_observation.py",
+    "source": "close/source_snapshot/project/src/unified_observation.py",
+    "sha256": "ff5f644276f0180d9d44417f1d9527f617b063190a9dd611121be1dbf5374cb7"
+  },
+  {
+    "path": "experiments/audits/source/scene_preview.py",
+    "source": "dep/scripts/scene_preview.py",
+    "sha256": "f960f948c2dfea1b49984fc8b1b063d359fed6c7d37831e0895245d6933c737d"
+  }
+]

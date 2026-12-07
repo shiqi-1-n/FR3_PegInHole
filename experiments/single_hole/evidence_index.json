@@ -1,0 +1,52 @@
+{
+  "archives": [
+    {
+      "kind": "independent100",
+      "filename": "stage2_E_independent_100_20261206.tar.gz",
+      "uploaded_filename": "stage2_E_independent_100_20261206.tar(1).gz",
+      "sha256": "2bfef3f9b1516926722b4a3afb712f8a70825f26f7c8af1162267cf9d7f4a728",
+      "bytes": 160193695,
+      "file_count": 714,
+      "storage": "Original complete archive; keep as release attachment, not unpacked in Git. Selected source and reports in repository."
+    },
+    {
+      "kind": "permission",
+      "filename": "single_E_permission_20261207_r2_1796624983180783280.tar.gz",
+      "uploaded_filename": "single_E_permission_20261207_r2_1796624983180783280.tar(1).gz",
+      "sha256": "874a82a33d2f88e326a3403fee43cb5b0ded2efb83f13394b8f8aea49d16d878",
+      "bytes": 373588,
+      "file_count": 26,
+      "storage": "Original complete archive; keep as release attachment, not unpacked in Git. Selected source and reports in repository."
+    },
+    {
+      "kind": "physics",
+      "filename": "single_E_physics_20261207_1796626933257722496.tar.gz",
+      "uploaded_filename": "single_E_physics_20261207_1796626933257722496.tar(1).gz",
+      "sha256": "8b21901450820f5fa4573b3ed5ac2c646ad386f543f66659b9162872d207842a",
+      "bytes": 5464928,
+      "file_count": 22,
+      "storage": "Original complete archive; keep as release attachment, not unpacked in Git. Selected source and reports in repository."
+    },
+    {
+      "kind": "smoke",
+      "filename": "FR3_Final_E_Smoke_Evidence.tar.gz",
+      "uploaded_filename": "FR3_Final_E_Smoke_Evidence.tar.gz",
+      "sha256": "83a91a0ae5ed598243dea3ec15817af44a20625f16605403c7aeee4a6ceb0002",
+      "bytes": 1448814,
+      "file_count": 11,
+      "storage": "Original complete archive; keep as release attachment, not unpacked in Git. Selected source and reports in repository."
+    }
+  ],
+  "independent100": {
+    "case_count": 100,
+    "pinned_hashes_verified": 300,
+    "trajectory_lines": 106759,
+    "successes": 93,
+    "unsafe": 7
+  },
+  "smoke_review_recomputed": true,
+  "permission_summary_checks": true,
+  "physics_summary_checks": true,
+  "physical_success_certified": false,
+  "collision_response_audited": false
+}

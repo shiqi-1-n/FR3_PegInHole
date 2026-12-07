@@ -1,0 +1,91 @@
+[3g
+H    H    H    H    H    H    H    H    H    H    H    H    H    H    H    H    H    H    H    H   
+[INFO] Using python from: /workspace/isaaclab/_isaac_sim/python.sh
+[Info] [carb] Logging to file: /isaac-sim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261207_134445.log
+2026-12-07T13:44:45Z [250ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-07T13:44:45Z [250ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-07T13:44:45Z [265ms] [Warning] [omni.platforminfo.plugin] failed to open the default display.  Can't verify X Server version.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 580.95.05     | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA Tegra NVIDIA GB10         | Yes: 0 |     | 91927   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2e12      | 40705d91.. |
+|     |                                  |        |     |            | 1         |            |
+|=============================================================================================|
+| OS: 24.04.2 LTS (Noble Numbat) ubuntu, Version: 24.04.2, Kernel: 6.14.0-1015-nvidia
+| Processor: -
+| Cores: 20 | Logical Cores: 20
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 122570 | Free Memory: 117220
+| Total Page/Swap (MB): 16383 | Free Page/Swap: 0
+|---------------------------------------------------------------------------------------------|
+2026-12-07T13:44:47Z [1,786ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-07T13:44:47Z [1,786ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-07T13:44:47Z [1,955ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-07T13:44:47Z [1,955ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-07T13:44:47Z [1,962ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-07T13:44:47Z [1,962ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-07T13:44:47Z [1,971ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-07T13:44:47Z [1,971ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-07T13:44:47Z [1,972ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-07T13:44:47Z [1,972ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-07T13:44:47Z [1,972ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-07T13:44:47Z [1,972ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-07T13:44:47Z [2,158ms] [Warning] [omni.log] Source: omni.hydra was already registered.
+2026-12-07T13:44:48Z [2,693ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+[INFO][AppLauncher]: Using device: cuda:0
+[INFO][AppLauncher]: Loading experience file: /workspace/isaaclab/apps/isaaclab.python.headless.rendering.kit
+[FR3_NEARHOLE_GEOMETRY_RUNTIME_LOADED] /eno/train/src/phase1a_runtime.py
+[DEPTH_NOMINAL_GEOMETRY_PASS] {"outer_radius_mm": 35.00000000000001, "inner_radius_mm": 11.503464628474969, "z_min_mm": -30.0, "z_max_mm": 0.0, "plane_z_m": 0.4, "source": "nominal_local_mesh_factory", "geometry_source_sha256": "6997a5d29fdcd5bb744295af265a3dff4d60394b362b4478232832e61dbe198d"}
+/workspace/isaaclab/_isaac_sim/kit/python/lib/python3.11/site-packages/torch/cuda/__init__.py:283: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  warnings.warn(
+Setting seed: 1811435631
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : 1811435631
+	Physics step-size     : 0.004166666666666667
+	Rendering step-size   : 0.05
+	Environment step-size : 0.05
+[FR3_SCENE_USD_CHECK] {"wall_segment_count": 1, "wall_triangle_count": 1024, "wall_collision_approximation": "none", "all_wall_colliders_enabled": true, "peg_collider_enabled": true, "peg_rigidbody_absent": true, "hole_origin_world_m": [0.538150109501518, 0.048553216722561895, 0.4], "gripper_colliders_disabled_count": 9, "hole_entrance_z_m": 0.4, "peg_diameter_mm": 20.0, "hole_diameter_mm": 23.0, "hole_depth_mm": 30.0, "peg_length_mm": 40.0}
+[FR3_WRIST_CAMERA_MOUNT] {"preset": "compact_up20", "radial_offset_m": 0.09, "local_pos_m": [0.09, -6.123233995736766e-19, 0.005], "local_rot_wxyz": [0.3664346579162378, -0.6047525456563286, 0.6047525456563286, -0.3664346579162377], "nominal_aim_point_local_m": [0.0, -6.3681633555662364e-18, 0.052], "nominal_tool_down_link8": [0.0, -1.2246467991473532e-16, 1.0], "source": "static_robot_usd_nominal_geometry_no_episode_truth"}
+[INFO]: Time taken for scene creation : 69.503265 seconds
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 1
+	Environment spacing   : 3.0
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : []
+	Replicate physics     : True
+[INFO]: Starting the simulation. This may take a few seconds. Please wait...
+[INFO]: Time taken for simulation start : 3.475731 seconds
+[INFO]: Completed setting up the environment...
+[FR3_NEARHOLE_COURSE_RESET_PREPARED] {"q_start7": [0.0, -0.16696197186014136, 0.0, -2.17090978948831, 0.0, 2.003939680915107, 0.0], "source": "STATIC_FIXED_HOME_Q7", "course": {"level": 0, "episode_index": 0, "reset_q7": [0.0, -0.16696197186014136, 0.0, -2.17090978948831, 0.0, 2.003939680915107, 0.0], "source": "STATIC_FIXED_HOME_Q7", "truth_used_by_reset": false, "start_not_policy_success": true}}
+[PHASE1A_NOMINAL_PEG_MOUNT_AUDIT] {"consistency": "PASS", "controller_nominal_tip_link8_m": [0.0, 0.0, 0.04], "mount_minus_Z_to_nominal_down": [0.0, 0.0, 1.0], "randomized_mount_not_used_for_actor_ik": true, "scene_peg_tip_from_mount_minus_Z_link8_m": [4.898587196589413e-18, 0.0, 0.04]}
+[PHASE1A_STATIC_MASS_PROVENANCE] {"links": [{"com_authored": true, "link": "fr3_link1", "mass_authored": true, "nominal_mass_kg": 2.9274654388427734, "source": "EXPLICIT_STATIC_USD"}, {"com_authored": true, "link": "fr3_link2", "mass_authored": true, "nominal_mass_kg": 2.935537099838257, "source": "EXPLICIT_STATIC_USD"}, {"com_authored": true, "link": "fr3_link3", "mass_authored": true, "nominal_mass_kg": 2.244901418685913, "source": "EXPLICIT_STATIC_USD"}, {"com_authored": true, "link": "fr3_link4", "mass_authored": true, "nominal_mass_kg": 2.615595579147339, "source": "EXPLICIT_STATIC_USD"}, {"com_authored": true, "link": "fr3_link5", "mass_authored": true, "nominal_mass_kg": 2.327120780944824, "source": "EXPLICIT_STATIC_USD"}, {"com_authored": true, "link": "fr3_link6", "mass_authored": true, "nominal_mass_kg": 1.8170377016067505, "source": "EXPLICIT_STATIC_USD"}, {"com_authored": true, "link": "fr3_link7", "mass_authored": true, "nominal_mass_kg": 0.6271432638168335, "source": "EXPLICIT_STATIC_USD"}, {"com_authored": false, "link": "fr3_link8", "mass_authored": false, "nominal_mass_kg": 0.0, "physx_effective_mass_certified_zero": false, "source": "MASSLESS_FIXED_FRAME_IN_PINNED_NOMINAL_CHAIN"}], "model_scope": "ARM_LINK1_TO_LINK8_ONLY", "not_a_physx_hold_validation": true, "physx_mass_equivalence_claim": false, "tool_and_gripper_payload_included": false}
+[PHASE1A_STATIC_NOMINAL_MODEL] {"mass_model_sha256": "d1b8388529794286249ab683e031439067f27b62d1bb087572916780616634bb", "link_count": 8, "total_mass_kg": 15.49480128288269, "nominal_tip_offset_link8_m": [0.0, 0.0, 0.04], "source": "STATIC_FR3_USD_LINK_MASS_AND_COM_NOT_PHYSX_RUNTIME", "not_certified_against_physx": true}
+Setting seed: 1811435631
+[FR3_NEARHOLE_RESET_READY] {"episode": 0, "geometry_private_reset_only": {"depth_m": -0.024921629637569276, "radial_m": 0.06317221889948388, "tilt_deg": 0.3002176235785367}, "new_visual_valid": false, "legal_obs30": [-2.021248093342365e-07, -0.166830912232399, -1.3838138102073572e-07, -2.1709792613983154, 2.630008566484321e-07, 2.003939628601074, -2.3128829962359987e-09, -2.991981091327034e-06, -0.00019327632617205381, 6.776633654226316e-06, -0.0004180005635134876, -4.79050213471055e-05, -0.00016071218124125153, 4.5122362735128263e-07, 0.37321004271507263, 0.48314934968948364, -0.623014509677887, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "private_rotation_scoring_only_B": [0.0018249118996336534, 0.0049117005874907554, 0.0]}
+[FR3_NEARHOLE_NEXT_EPISODE_RESET] {"episode_index": 1, "level": 0, "reset_q7": [0.0, -0.16696197186014136, 0.0, -2.17090978948831, 0.0, 2.003939680915107, 0.0], "source": "STATIC_FIXED_HOME_Q7", "start_not_policy_success": true, "truth_used_by_reset": false}
+2026-12-07T13:44:48Z [2,699ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-12-07T13:44:50Z [4,621ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead
+2026-12-07T13:44:50Z [4,856ms] [Warning] [omni.graph.core.plugin] Found duplicate of category 'Replicator' - was 'Annotators', adding 'Fabric Reader'
+2026-12-07T13:44:50Z [4,856ms] [Warning] [omni.graph.core.plugin] Category 'Replicator' not accepted on node type 'omni.replicator.core.FabricReader' in extension 'omni.replicator.core'
+2026-12-07T13:44:50Z [4,857ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.
+2026-12-07T13:45:18Z [32,649ms] [Warning] [omni.fabric.plugin] Warning: attribute viewPickingId not found for bucket id 7
+
+2026-12-07T13:46:05Z [79,552ms] [Warning] [omni.client.python] Detected a blocking function. This will cause hitches or hangs in the UI. Please switch to the async version:
+  File "/eno/formal/generated/flange_phase1a.py", line 185, in <module>
+  File "/isaac-sim/exts/isaacsim.storage.native/isaacsim/storage/native/nucleus.py", line 489, in get_assets_root_path
+  File "/isaac-sim/exts/isaacsim.storage.native/isaacsim/storage/native/nucleus.py", line 205, in check_server
+  File "/isaac-sim/kit/extscore/omni.client.lib/omni/client/impl/__init__.py", line 138, in stat
+
+2026-12-07T13:47:26Z [160,733ms] [Warning] [omni.physx.plugin] Detected an articulation at /World/envs/env_0/Robot with more than 4 velocity iterations being added to a TGS scene.The related behavior changed recently, please consult the changelog. This warning will only print once.
+2026-12-07T13:47:29Z [163,574ms] [Warning] [rtx.postprocessing.plugin] DLSS increasing input dimensions: Render resolution of (186, 139) is below minimal input resolution of 300.

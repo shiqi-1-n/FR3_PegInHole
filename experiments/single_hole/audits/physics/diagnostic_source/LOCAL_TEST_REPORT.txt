@@ -1,0 +1,3 @@
+bottom 11065 BOUNDED_CONTACT_PROBE_COMPLETE
+rim 5053 BOUNDED_CONTACT_PROBE_COMPLETE
+10 vertical/offset analytic checks, 128 tilted geometry bounds, 2 mock control loops passed. NOT ISAAC SIM.

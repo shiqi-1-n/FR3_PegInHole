@@ -1,0 +1,28 @@
+{
+  "case_result": {
+    "case": "e_independent_000",
+    "seed": 1811435631,
+    "success": true,
+    "unsafe": false,
+    "reason": "GEOMETRY_FORCE_HOLD_CANDIDATE",
+    "steps": 1336,
+    "max_depth_mm": 20.14338767108398,
+    "physical_success_certified": false,
+    "policy_steps": 1336,
+    "scale_active_steps": 579,
+    "new_coverage_steps": 202,
+    "max_xy_scale_mm": 0.18,
+    "max_input_gain": 4.0
+  },
+  "frames": 446,
+  "capture_stride": 3,
+  "capture_error": null,
+  "video_status": "MP4_CREATED",
+  "encoding_error": null,
+  "counts_toward_independent100": false,
+  "training_updates": 0,
+  "physical_success_certified": false,
+  "collision_response_audited": false,
+  "capture_entrypoint_sha256": "e25ea25ec3c5e008f216e971354c817f7617dfdd983c19277b20a3d6e62791d8",
+  "video_sha256": "03095a54c4df45faa9c47d0c1288a65afec18a53112c4dc579a74d103104021d"
+}

@@ -1,0 +1,10 @@
+{
+  "frozen_plan_sha256": "809ca76bc34fea7871668ef82b77579939a610c9dfc10acf0bab73ff7064dd81",
+  "states": {
+    "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/output/state.json": "bd7cc36c778e9cf1f115d95617e48f76bb7d2681e333c2326336891a5856c404",
+    "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/output/stage2_balanced_20261202/state.json": "c5e0723761306fd997d98b936329c794d60b299b9031536faa8d795104320ef5",
+    "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/output/stage2_approach_20261203/state.json": "7170e52a55016a1732f21f50ee7ef8b22772b87ac4f23640885d66f7d40524f5"
+  },
+  "protocol": "E_INDEPENDENT_100_V1_20261206",
+  "training_updates": 0
+}

@@ -1,0 +1,113 @@
+{
+  "status": "FROZEN_CANDIDATE_NOT_CERTIFIED",
+  "root": "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain",
+  "protocol": "E_INDEPENDENT_100_V1_20261206",
+  "parent": {
+    "steps": 100734,
+    "checkpoint": "output/stage2_balanced_20261202/rounds/round_000007/update/child.pt",
+    "sha256": "951328f9ec7076d2ac7fa2044063ced8734c43133d363a96dc3817d78dca1b19"
+  },
+  "parameters": {
+    "taper_mm": [
+      10,
+      30
+    ],
+    "gain_max": 4,
+    "xy_max_mm": 0.18,
+    "original_xy_mm": 0.09,
+    "scale_source": "fresh valid Oblique XY before input enhancement",
+    "input_rule": "D unchanged"
+  },
+  "overlays": {
+    "legal_training_reward.py": "37b8e9d1d8bf40e652d37605e9fe68ec6fc0950a21b4d4956a587e202919b93c",
+    "robust_geometry.py": "740084de92016badeb0b1eb15a8cfb7c83968027df9b5933b6f9dda6cac66a16",
+    "phase1a_entrypoint.py": "776a626e473568641855da179a7896a7ab1d1d0175f0d44e78c2c83c6efdd27d",
+    "phase1a_runtime.py": "68e0d763a6fed6578fb227b3f4b5630b74ccf23560a2feb2276787a1e2402be6"
+  },
+  "loaded_modules": {
+    "nominal_wrist_axis_prior": "678cc4dffd360197519273b2df414d84555fdce1d3e1065049ef3241249ea06f",
+    "phase1a_runtime": "68e0d763a6fed6578fb227b3f4b5630b74ccf23560a2feb2276787a1e2402be6",
+    "formal_core": "7377b4a3cc5209a826310d5db6ecd468f0981c0476d79a8b32dc51eb29b87756",
+    "phase1a_gae": "33db3c42181bb0fa6634c3ead739c5840c0a5fa8241367d2ed61787c757cf1c1",
+    "nominal_ik_bridge": "0a3d9f1ceaa33781eb4c79ae4c56847a80051decabad3e0fd659d05a61acabdf",
+    "action_contract": "0456011429c915b7e71c4cab8037be7cf8d4667b572cae58d37f2a37683d0425",
+    "fresh_observation": "e551bc1450d021183e7f375c9eb73d0fbc686469697e0a415167d830e2bd6d03",
+    "fresh_reward": "8ea532ad20e034efd59b8b236ae8888507a21e46b4d58fdc4d7dfbfc3c11ddf9",
+    "ppo_core": "17ce769eebb509a8519fcc041190fd8248338061ce9c13c8a7ccbbb21ccd182c",
+    "nominal_fr3_kinematics": "882b2ce2fd1a7f54348b7b6776955839e708a84e877dbb92b9c07bd988ebcb0a"
+  },
+  "training_state_hashes": {
+    "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/output/state.json": "bd7cc36c778e9cf1f115d95617e48f76bb7d2681e333c2326336891a5856c404",
+    "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/output/stage2_balanced_20261202/state.json": "c5e0723761306fd997d98b936329c794d60b299b9031536faa8d795104320ef5",
+    "/home/dgx/projects/FR3_V2_Phase1A_ActivePerception_20261122/runs/FR3_V2_FreshStage1_20261201/longtrain/output/stage2_approach_20261203/state.json": "7170e52a55016a1732f21f50ee7ef8b22772b87ac4f23640885d66f7d40524f5"
+  },
+  "package_sha256": "eb99521a4a2f2444ec40e47762a82fdfd4289ab7fb56316622363ba561834dfd",
+  "archive_sha256": "2bfef3f9b1516926722b4a3afb712f8a70825f26f7c8af1162267cf9d7f4a728",
+  "frozen_plan_sha256": "809ca76bc34fea7871668ef82b77579939a610c9dfc10acf0bab73ff7064dd81",
+  "summary": {
+    "protocol": "E_INDEPENDENT_100_V1_20261206",
+    "decision": "EI100_TARGET_MET_REVIEW",
+    "planned": 100,
+    "completed": 100,
+    "remaining": 0,
+    "successes": 93,
+    "unsafe": 7,
+    "failures": 7,
+    "completed_case_fraction": 0.93,
+    "independent_success_rate": 0.93,
+    "sample_target_met": true,
+    "wilson95_completed": [
+      0.8625048526092651,
+      0.9656807389327273
+    ],
+    "physical_success_certified": false,
+    "training_updates": 0,
+    "certification_pending": true,
+    "error": null
+  },
+  "local_audit": {
+    "case_count": 100,
+    "pinned_evidence_hashes_verified": 300,
+    "trajectory_line_count": 106759,
+    "zip_checks": 10,
+    "archive_overlay_count": 4,
+    "historical_report_count": 892
+  },
+  "failures": [
+    {
+      "case": "e_independent_019",
+      "seed": 1886409709,
+      "reason": "ENCODER_OR_CONTACT_SAFETY_STOP"
+    },
+    {
+      "case": "e_independent_024",
+      "seed": 1826378332,
+      "reason": "ENCODER_OR_CONTACT_SAFETY_STOP"
+    },
+    {
+      "case": "e_independent_042",
+      "seed": 1878093988,
+      "reason": "ENCODER_OR_CONTACT_SAFETY_STOP"
+    },
+    {
+      "case": "e_independent_043",
+      "seed": 1826418995,
+      "reason": "ENCODER_OR_CONTACT_SAFETY_STOP"
+    },
+    {
+      "case": "e_independent_092",
+      "seed": 1856626189,
+      "reason": "ENCODER_OR_CONTACT_SAFETY_STOP"
+    },
+    {
+      "case": "e_independent_095",
+      "seed": 1858327313,
+      "reason": "ENCODER_OR_CONTACT_SAFETY_STOP"
+    },
+    {
+      "case": "e_independent_097",
+      "seed": 1890127181,
+      "reason": "ENCODER_OR_CONTACT_SAFETY_STOP"
+    }
+  ]
+}

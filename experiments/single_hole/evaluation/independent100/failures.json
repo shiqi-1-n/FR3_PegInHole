@@ -1,0 +1,37 @@
+[
+  {
+    "case": "e_independent_019",
+    "seed": 1886409709,
+    "reason": "ENCODER_OR_CONTACT_SAFETY_STOP"
+  },
+  {
+    "case": "e_independent_024",
+    "seed": 1826378332,
+    "reason": "ENCODER_OR_CONTACT_SAFETY_STOP"
+  },
+  {
+    "case": "e_independent_042",
+    "seed": 1878093988,
+    "reason": "ENCODER_OR_CONTACT_SAFETY_STOP"
+  },
+  {
+    "case": "e_independent_043",
+    "seed": 1826418995,
+    "reason": "ENCODER_OR_CONTACT_SAFETY_STOP"
+  },
+  {
+    "case": "e_independent_092",
+    "seed": 1856626189,
+    "reason": "ENCODER_OR_CONTACT_SAFETY_STOP"
+  },
+  {
+    "case": "e_independent_095",
+    "seed": 1858327313,
+    "reason": "ENCODER_OR_CONTACT_SAFETY_STOP"
+  },
+  {
+    "case": "e_independent_097",
+    "seed": 1890127181,
+    "reason": "ENCODER_OR_CONTACT_SAFETY_STOP"
+  }
+]

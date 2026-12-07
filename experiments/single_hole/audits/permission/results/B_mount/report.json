@@ -1,0 +1,1210 @@
+{
+  "task": "FR3_V2_FRESH_STAGE1_20261201",
+  "mode": "eval",
+  "seed": 2026120701,
+  "status": "PERMISSION_PROBE_COMPLETE",
+  "global_start": 100734,
+  "completed_steps": 0,
+  "updates": [],
+  "physical_success_certified": false,
+  "diagnostic_only": true,
+  "private_reset_and_scalar_reward_only": true,
+  "observation_schema": "FR3_FRESH_NEARHOLE30_V1",
+  "static_geometry_per_process": true,
+  "nearhole_only_not_full_task": false,
+  "stage2_mixed_course": true,
+  "truth_used_by_reset": false,
+  "ablation_variant": "E",
+  "stage2_overlay_sha256": {
+    "phase1a_entrypoint.py": "7671ef5a766809ec44b84efb946b7e391ce2115387e29a9273177b7c90d3134a",
+    "legal_training_reward.py": "37b8e9d1d8bf40e652d37605e9fe68ec6fc0950a21b4d4956a587e202919b93c",
+    "phase1a_runtime.py": "68e0d763a6fed6578fb227b3f4b5630b74ccf23560a2feb2276787a1e2402be6",
+    "robust_geometry.py": "740084de92016badeb0b1eb15a8cfb7c83968027df9b5933b6f9dda6cac66a16"
+  },
+  "loaded_ppo_core_sha256": "17ce769eebb509a8519fcc041190fd8248338061ce9c13c8a7ccbbb21ccd182c",
+  "horizon": 4096,
+  "flange_7dof_startup_proof": {
+    "status": "FLANGE_PPO_7DOF_TOPOLOGY_MASS_CAM_CONTACT_PASS",
+    "joint_names": [
+      "fr3_joint1",
+      "fr3_joint2",
+      "fr3_joint3",
+      "fr3_joint4",
+      "fr3_joint5",
+      "fr3_joint6",
+      "fr3_joint7"
+    ],
+    "body_names": [
+      "fr3_link0",
+      "fr3_link1",
+      "fr3_link2",
+      "fr3_link3",
+      "fr3_link4",
+      "fr3_link5",
+      "fr3_link6",
+      "fr3_link7",
+      "fr3_link8"
+    ],
+    "physx_mass_kg": 18.435476106591523,
+    "verified_hold_mass_reference_kg": 18.435476106591523,
+    "physics_mass_not_exposed_to_policy": true,
+    "collision_success_certification": false
+  },
+  "settled_reset_diagnostics": [
+    {
+      "episode": 0,
+      "geometry_private_reset_only": {
+        "depth_m": -0.024925439134541594,
+        "radial_m": 0.005709502639631548,
+        "tilt_deg": 1.1400110789035205
+      },
+      "new_visual_valid": true,
+      "legal_obs30": [
+        -1.815390930914873e-07,
+        -0.16682939231395721,
+        3.389684621879496e-08,
+        -2.1709814071655273,
+        -5.257908242128906e-07,
+        2.003939628601074,
+        -2.2135202559780964e-09,
+        -2.0688391941803275e-06,
+        -0.00019483346841298044,
+        5.739988409914076e-06,
+        -0.0004112501919735223,
+        -3.822552025667392e-05,
+        -0.00016278422845061868,
+        4.4712862745655e-07,
+        -0.008116370998322964,
+        -0.0024616653099656105,
+        -0.6229702234268188,
+        1.0,
+        -1.4384821653366089,
+        -2.0,
+        -0.40025246143341064,
+        -0.3527281880378723,
+        0.6258428692817688,
+        1.0,
+        -1.4355665445327759,
+        -2.0,
+        -0.40025243163108826,
+        -0.3527257740497589,
+        1.0,
+        0.0
+      ],
+      "private_rotation_scoring_only_B": [
+        -0.013961966983674995,
+        -0.014173910241575056,
+        -0.0
+      ]
+    }
+  ],
+  "loaded_checkpoint_sha256": "951328f9ec7076d2ac7fa2044063ced8734c43133d363a96dc3817d78dca1b19",
+  "parent_import": false,
+  "course": "fixed_home",
+  "permission_probe": {
+    "case": "B_mount",
+    "diagnostic_only": true,
+    "policy_rollout_steps": 0,
+    "training_updates": 0,
+    "private_scene": {
+      "seed": 2026120701,
+      "hole_center_world_m": [
+        0.5,
+        0.0,
+        0.4
+      ],
+      "hole_xy_offset_m": [
+        0.0,
+        0.0
+      ],
+      "mount_xy_in_link8_m": [
+        0.004,
+        -0.004
+      ],
+      "mount_roll_pitch_deg": [
+        0.8,
+        -0.8
+      ]
+    },
+    "scene_usd_checks": {
+      "wall_segment_count": 1,
+      "wall_triangle_count": 1024,
+      "wall_collision_approximation": "none",
+      "all_wall_colliders_enabled": true,
+      "peg_collider_enabled": true,
+      "peg_rigidbody_absent": true,
+      "hole_origin_world_m": [
+        0.5,
+        0.0,
+        0.4
+      ],
+      "gripper_colliders_disabled_count": 9,
+      "hole_entrance_z_m": 0.4,
+      "peg_diameter_mm": 20.0,
+      "hole_diameter_mm": 23.0,
+      "hole_depth_mm": 30.0,
+      "peg_length_mm": 40.0
+    },
+    "q7": [
+      -1.815390930914873e-07,
+      -0.16682939231395721,
+      3.389684621879496e-08,
+      -2.1709814071655273,
+      -5.257908242128906e-07,
+      2.003939628601074,
+      -2.2135202559780964e-09
+    ],
+    "dq7": [
+      -2.0688391941803275e-06,
+      -0.00019483346841298044,
+      5.739988409914076e-06,
+      -0.0004112501919735223,
+      -3.822552025667392e-05,
+      -0.00016278422845061868,
+      4.4712862745655e-07
+    ],
+    "home_target": [
+      0.0,
+      -0.16696196794509888,
+      0.0,
+      -2.170909881591797,
+      0.0,
+      2.003939628601074,
+      0.0
+    ],
+    "link8": {
+      "p": [
+        0.5000048279762268,
+        -2.9336661100387573e-08,
+        0.4649183750152588
+      ],
+      "R": [
+        [
+          0.9999999772871192,
+          -3.343417458122303e-08,
+          -0.0002131331978877281
+        ],
+        [
+          -3.347981545159889e-08,
+          -0.9999999999999767,
+          -2.1413890658942306e-07
+        ],
+        [
+          -0.00021313319788056353,
+          2.1414603738584348e-07,
+          -0.9999999772870971
+        ]
+      ],
+      "q_wxyz": [
+        1.0707123720976597e-07,
+        1.0,
+        -1.6728497698181855e-08,
+        -0.00010656660015229136
+      ]
+    },
+    "cameras": {
+      "top": {
+        "fabric": {
+          "p": [
+            0.5,
+            -0.07999999821186066,
+            0.8999999761581421
+          ],
+          "R": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.9874405753405024,
+              -0.1579908547075355
+            ],
+            [
+              0.0,
+              0.1579908547075355,
+              0.9874405753405024
+            ]
+          ],
+          "q_wxyz": [
+            0.9968551993370056,
+            0.07924463599920273,
+            0.0,
+            0.0
+          ]
+        },
+        "ros": {
+          "p": [
+            0.5,
+            -0.07999999821186066,
+            0.8999999761581421
+          ],
+          "R": [
+            [
+              1.0,
+              0.0,
+              -0.0
+            ],
+            [
+              0.0,
+              -0.9874405753405024,
+              0.1579908547075355
+            ],
+            [
+              0.0,
+              -0.1579908547075355,
+              -0.9874405753405024
+            ]
+          ],
+          "q_wxyz": [
+            -0.07924463599920273,
+            0.9968551993370056,
+            0.0,
+            -0.0
+          ]
+        },
+        "ros_source": "derived_from_live_fabric_opengl_not_independent",
+        "sensor_pose_metadata_only": {
+          "update_latest_camera_pose": false,
+          "status": "OK",
+          "pose": {
+            "p": [
+              0.5,
+              -0.07999999821186066,
+              0.8999999761581421
+            ],
+            "R": [
+              [
+                0.9999999999999981,
+                3.597678229304433e-08,
+                -4.974047861332105e-08
+              ],
+              [
+                4.338347340057876e-08,
+                -0.9874405823810315,
+                0.15799081070431853
+              ],
+              [
+                -4.3431766168838124e-08,
+                -0.15799081070432042,
+                -0.9874405823810313
+              ]
+            ],
+            "q_wxyz": [
+              -0.07924461364746094,
+              0.9968551993370056,
+              1.9902653747294607e-08,
+              -2.3366544255054578e-08
+            ]
+          }
+        },
+        "frame": 8,
+        "K": [
+          [
+            366.4996337890625,
+            0.0,
+            160.0
+          ],
+          [
+            0.0,
+            366.4996337890625,
+            120.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "rgb_shape": [
+          240,
+          320,
+          3
+        ],
+        "depth_shape": [
+          240,
+          320,
+          1
+        ]
+      },
+      "oblique": {
+        "fabric": {
+          "p": [
+            0.8199999928474426,
+            -0.30000001192092896,
+            0.7300000190734863
+          ],
+          "R": [
+            [
+              0.6839411602625747,
+              -0.43859318111797785,
+              0.5829755661908101
+            ],
+            [
+              0.7295371747201659,
+              0.4111811800184553,
+              -0.5465396123795134
+            ],
+            [
+              -3.402774706451339e-08,
+              0.799103284110035,
+              0.6011937635442965
+            ]
+          ],
+          "q_wxyz": [
+            0.821023166179657,
+            0.4097457230091095,
+            0.1775149703025818,
+            0.3556934893131256
+          ]
+        },
+        "ros": {
+          "p": [
+            0.8199999928474426,
+            -0.30000001192092896,
+            0.7300000190734863
+          ],
+          "R": [
+            [
+              0.6839411602625747,
+              0.43859318111797785,
+              -0.5829755661908101
+            ],
+            [
+              0.7295371747201659,
+              -0.4111811800184553,
+              0.5465396123795134
+            ],
+            [
+              -3.402774706451339e-08,
+              -0.799103284110035,
+              -0.6011937635442965
+            ]
+          ],
+          "q_wxyz": [
+            -0.4097457230091095,
+            0.821023166179657,
+            0.3556934893131256,
+            -0.1775149703025818
+          ]
+        },
+        "ros_source": "derived_from_live_fabric_opengl_not_independent",
+        "sensor_pose_metadata_only": {
+          "update_latest_camera_pose": false,
+          "status": "OK",
+          "pose": {
+            "p": [
+              0.8199999928474426,
+              -0.30000001192092896,
+              0.7300000190734863
+            ],
+            "R": [
+              [
+                0.6839412572013177,
+                0.43859310961261333,
+                -0.5829755062592417
+              ],
+              [
+                0.7295370838400751,
+                -0.4111811991602612,
+                0.5465397192878563
+              ],
+              [
+                -1.2735469678837319e-08,
+                -0.7991033135067502,
+                -0.6011937244703509
+              ]
+            ],
+            "q_wxyz": [
+              -0.4097457528114319,
+              0.821023166179657,
+              0.35569342970848083,
+              -0.1775149405002594
+            ]
+          }
+        },
+        "frame": 8,
+        "K": [
+          [
+            366.4996337890625,
+            0.0,
+            160.0
+          ],
+          [
+            0.0,
+            366.4996337890625,
+            120.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "rgb_shape": [
+          240,
+          320,
+          3
+        ],
+        "depth_shape": [
+          240,
+          320,
+          1
+        ]
+      },
+      "wrist": {
+        "fabric": {
+          "p": [
+            0.5900037884712219,
+            -3.342053744859186e-08,
+            0.4598991870880127
+          ],
+          "R": [
+            [
+              3.4949685367990924e-08,
+              -0.4627136224319831,
+              0.8865078136236992
+            ],
+            [
+              0.9999999999999639,
+              2.5340017217878597e-07,
+              9.283846658103556e-08
+            ],
+            [
+              -2.6759885601856936e-07,
+              0.8865078136236638,
+              0.4627136224319748
+            ]
+          ],
+          "q_wxyz": [
+            0.6047135591506958,
+            0.36649903655052185,
+            0.3664991855621338,
+            0.6047134399414062
+          ]
+        },
+        "ros": {
+          "p": [
+            0.5900037884712219,
+            -3.342053744859186e-08,
+            0.4598991870880127
+          ],
+          "R": [
+            [
+              3.4949685367990924e-08,
+              0.4627136224319831,
+              -0.8865078136236992
+            ],
+            [
+              0.9999999999999639,
+              -2.534001726228752e-07,
+              -9.283846658103556e-08
+            ],
+            [
+              -2.6759885601856936e-07,
+              -0.8865078136236638,
+              -0.4627136224319752
+            ]
+          ],
+          "q_wxyz": [
+            -0.36649903655052185,
+            0.6047135591506958,
+            0.6047134399414062,
+            -0.3664991855621338
+          ]
+        },
+        "ros_source": "derived_from_live_fabric_opengl_not_independent",
+        "sensor_pose_metadata_only": {
+          "update_latest_camera_pose": false,
+          "status": "OK",
+          "pose": {
+            "p": [
+              0.17799997329711914,
+              -4.9829480985863484e-08,
+              0.9210000038146973
+            ],
+            "R": [
+              [
+                -2.1841208397432865e-08,
+                0.4629025153290338,
+                -0.8864091951813525
+              ],
+              [
+                0.9999999999999991,
+                -2.1841208397432865e-08,
+                -3.604605969265151e-08
+              ],
+              [
+                -3.604605969265151e-08,
+                -0.8864091951813525,
+                -0.4629025153290329
+              ]
+            ],
+            "q_wxyz": [
+              -0.36643466353416443,
+              0.6047525405883789,
+              0.6047525405883789,
+              -0.3664346933364868
+            ]
+          }
+        },
+        "frame": 8,
+        "K": [
+          [
+            366.4996337890625,
+            0.0,
+            160.0
+          ],
+          [
+            0.0,
+            366.4996337890625,
+            120.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "rgb_shape": [
+          240,
+          320,
+          3
+        ],
+        "depth_shape": [
+          240,
+          320,
+          1
+        ],
+        "relative_to_link8": {
+          "p": [
+            0.09000002820643328,
+            -3.8146286881218386e-15,
+            0.005000006046989771
+          ],
+          "R": [
+            [
+              1.5269033225176246e-09,
+              -0.462902556167696,
+              0.886409173854498
+            ],
+            [
+              -0.9999999999999991,
+              -4.8087588746183525e-08,
+              -2.3389834901089746e-08
+            ],
+            [
+              5.345249441299956e-08,
+              -0.886409173854497,
+              -0.46290255616769516
+            ]
+          ]
+        }
+      }
+    },
+    "wrist_config": {
+      "preset": "compact_up20",
+      "radial_offset_m": 0.09,
+      "local_pos_m": [
+        0.09,
+        -6.123233995736766e-19,
+        0.005
+      ],
+      "local_rot_wxyz": [
+        0.3664346579162378,
+        -0.6047525456563286,
+        0.6047525456563286,
+        -0.3664346579162377
+      ],
+      "nominal_aim_point_local_m": [
+        0.0,
+        -6.3681633555662364e-18,
+        0.052
+      ],
+      "nominal_tool_down_link8": [
+        0.0,
+        -1.2246467991473532e-16,
+        1.0
+      ],
+      "source": "static_robot_usd_nominal_geometry_no_episode_truth"
+    },
+    "observation_checks": [
+      {
+        "step": 1,
+        "shape": [
+          1,
+          30
+        ],
+        "raw_keys": [
+          "descent_authorized_by_this_module",
+          "format",
+          "information_boundary",
+          "not_actor_training_ready",
+          "oblique",
+          "precision_geometry_fresh",
+          "qdq14",
+          "step",
+          "wrist",
+          "wrist_scheduled"
+        ],
+        "frame_ids": {
+          "top": 1,
+          "oblique": 1,
+          "wrist": 1
+        }
+      },
+      {
+        "step": 2,
+        "shape": [
+          1,
+          30
+        ],
+        "raw_keys": [
+          "descent_authorized_by_this_module",
+          "format",
+          "information_boundary",
+          "not_actor_training_ready",
+          "oblique",
+          "precision_geometry_fresh",
+          "qdq14",
+          "step",
+          "wrist",
+          "wrist_scheduled"
+        ],
+        "frame_ids": {
+          "top": 2,
+          "oblique": 2,
+          "wrist": 2
+        }
+      },
+      {
+        "step": 3,
+        "shape": [
+          1,
+          30
+        ],
+        "raw_keys": [
+          "descent_authorized_by_this_module",
+          "format",
+          "information_boundary",
+          "not_actor_training_ready",
+          "oblique",
+          "precision_geometry_fresh",
+          "qdq14",
+          "step",
+          "wrist",
+          "wrist_scheduled"
+        ],
+        "frame_ids": {
+          "top": 3,
+          "oblique": 3,
+          "wrist": 3
+        }
+      },
+      {
+        "step": 4,
+        "shape": [
+          1,
+          30
+        ],
+        "raw_keys": [
+          "descent_authorized_by_this_module",
+          "format",
+          "information_boundary",
+          "not_actor_training_ready",
+          "oblique",
+          "precision_geometry_fresh",
+          "qdq14",
+          "step",
+          "wrist",
+          "wrist_scheduled"
+        ],
+        "frame_ids": {
+          "top": 4,
+          "oblique": 4,
+          "wrist": 4
+        }
+      },
+      {
+        "step": 5,
+        "shape": [
+          1,
+          30
+        ],
+        "raw_keys": [
+          "descent_authorized_by_this_module",
+          "format",
+          "information_boundary",
+          "not_actor_training_ready",
+          "oblique",
+          "precision_geometry_fresh",
+          "qdq14",
+          "step",
+          "wrist",
+          "wrist_scheduled"
+        ],
+        "frame_ids": {
+          "top": 5,
+          "oblique": 5,
+          "wrist": 5
+        }
+      },
+      {
+        "step": 6,
+        "shape": [
+          1,
+          30
+        ],
+        "raw_keys": [
+          "descent_authorized_by_this_module",
+          "format",
+          "information_boundary",
+          "not_actor_training_ready",
+          "oblique",
+          "precision_geometry_fresh",
+          "qdq14",
+          "step",
+          "wrist",
+          "wrist_scheduled"
+        ],
+        "frame_ids": {
+          "top": 6,
+          "oblique": 6,
+          "wrist": 6
+        }
+      },
+      {
+        "step": 7,
+        "shape": [
+          1,
+          30
+        ],
+        "raw_keys": [
+          "descent_authorized_by_this_module",
+          "format",
+          "information_boundary",
+          "not_actor_training_ready",
+          "oblique",
+          "precision_geometry_fresh",
+          "qdq14",
+          "step",
+          "wrist",
+          "wrist_scheduled"
+        ],
+        "frame_ids": {
+          "top": 7,
+          "oblique": 7,
+          "wrist": 7
+        }
+      },
+      {
+        "step": 8,
+        "shape": [
+          1,
+          30
+        ],
+        "raw_keys": [
+          "descent_authorized_by_this_module",
+          "format",
+          "information_boundary",
+          "not_actor_training_ready",
+          "oblique",
+          "precision_geometry_fresh",
+          "qdq14",
+          "step",
+          "wrist",
+          "wrist_scheduled"
+        ],
+        "frame_ids": {
+          "top": 8,
+          "oblique": 8,
+          "wrist": 8
+        }
+      }
+    ],
+    "observation_whitelist": [
+      "descent_authorized_by_this_module",
+      "format",
+      "information_boundary",
+      "not_actor_training_ready",
+      "oblique",
+      "precision_geometry_fresh",
+      "qdq14",
+      "step",
+      "wrist",
+      "wrist_scheduled"
+    ],
+    "observation30_layout": {
+      "q_dq": [
+        0,
+        14
+      ],
+      "oblique": [
+        14,
+        18
+      ],
+      "wrist": [
+        18,
+        24
+      ],
+      "geometry_memory": [
+        24,
+        30
+      ]
+    },
+    "counterfactual": {
+      "original": {
+        "actor_obs30": [
+          -1.815390930914873e-07,
+          -0.16682939231395721,
+          3.389684621879496e-08,
+          -2.1709814071655273,
+          -5.257908242128906e-07,
+          2.003939628601074,
+          -2.2135202559780964e-09,
+          -2.0688391941803275e-06,
+          -0.00019483346841298044,
+          5.739988409914076e-06,
+          -0.0004112501919735223,
+          -3.822552025667392e-05,
+          -0.00016278422845061868,
+          4.4712862745655e-07,
+          -0.008116370998322964,
+          -0.0024616653099656105,
+          -0.6229702234268188,
+          1.0,
+          -1.4384821653366089,
+          -2.0,
+          -0.40025246143341064,
+          -0.3527281880378723,
+          0.6258428692817688,
+          1.0,
+          -1.4355665445327759,
+          -2.0,
+          -0.40025243163108826,
+          -0.3527257740497589,
+          1.0,
+          0.0
+        ],
+        "action5": [
+          -0.8460508584976196,
+          -0.9053288102149963,
+          -0.49817436933517456,
+          0.0020126630552113056,
+          0.03425374627113342
+        ],
+        "spec": {
+          "variant": "E",
+          "coarse_fresh": true,
+          "eligible": false,
+          "coarse_radius_mm": 0.8481466211378574,
+          "weight": 0.0,
+          "input_gain": 1.0,
+          "xy_scale_mm": 0.09,
+          "scale_eligible": true,
+          "scale_weight": 0.0
+        },
+        "decision": {
+          "status": "JOINT_TARGET_READY",
+          "motion_reason": "ACCEPTED",
+          "tracking_lag_rad": 0.0001325756311416626,
+          "contact_gate_reason": "Radial",
+          "contact_descent_allowed": true,
+          "max_abs_joint_step_rad": 0.00035131604502045325,
+          "ablation_xy_scale_mm": 0.09
+        },
+        "q_target7": [
+          -7.858509710881622e-05,
+          -0.16714636877446398,
+          -8.006023181160041e-05,
+          -2.1712611976368175,
+          -1.4267070203499634e-05,
+          2.004100281214939,
+          4.388907206452721e-11
+        ],
+        "pd_target7": [
+          -8.24848611955531e-05,
+          -0.1672016680240631,
+          -8.408234862145036e-05,
+          -2.171252489089966,
+          -1.4866601304674987e-05,
+          2.004108428955078,
+          1.0970840902402301e-09
+        ],
+        "effort7": [
+          0.0,
+          -21.191740036010742,
+          -0.15085668861865997,
+          19.5296573638916,
+          0.7224470376968384,
+          1.6334848403930664,
+          1.128483927459456e-05
+        ]
+      },
+      "changed_private": {
+        "actor_obs30": [
+          -1.815390930914873e-07,
+          -0.16682939231395721,
+          3.389684621879496e-08,
+          -2.1709814071655273,
+          -5.257908242128906e-07,
+          2.003939628601074,
+          -2.2135202559780964e-09,
+          -2.0688391941803275e-06,
+          -0.00019483346841298044,
+          5.739988409914076e-06,
+          -0.0004112501919735223,
+          -3.822552025667392e-05,
+          -0.00016278422845061868,
+          4.4712862745655e-07,
+          -0.008116370998322964,
+          -0.0024616653099656105,
+          -0.6229702234268188,
+          1.0,
+          -1.4384821653366089,
+          -2.0,
+          -0.40025246143341064,
+          -0.3527281880378723,
+          0.6258428692817688,
+          1.0,
+          -1.4355665445327759,
+          -2.0,
+          -0.40025243163108826,
+          -0.3527257740497589,
+          1.0,
+          0.0
+        ],
+        "action5": [
+          -0.8460508584976196,
+          -0.9053288102149963,
+          -0.49817436933517456,
+          0.0020126630552113056,
+          0.03425374627113342
+        ],
+        "spec": {
+          "variant": "E",
+          "coarse_fresh": true,
+          "eligible": false,
+          "coarse_radius_mm": 0.8481466211378574,
+          "weight": 0.0,
+          "input_gain": 1.0,
+          "xy_scale_mm": 0.09,
+          "scale_eligible": true,
+          "scale_weight": 0.0
+        },
+        "decision": {
+          "status": "JOINT_TARGET_READY",
+          "motion_reason": "ACCEPTED",
+          "tracking_lag_rad": 0.0001325756311416626,
+          "contact_gate_reason": "Radial",
+          "contact_descent_allowed": true,
+          "max_abs_joint_step_rad": 0.00035131604502045325,
+          "ablation_xy_scale_mm": 0.09
+        },
+        "q_target7": [
+          -7.858509710881622e-05,
+          -0.16714636877446398,
+          -8.006023181160041e-05,
+          -2.1712611976368175,
+          -1.4267070203499634e-05,
+          2.004100281214939,
+          4.388907206452721e-11
+        ],
+        "pd_target7": [
+          -8.24848611955531e-05,
+          -0.1672016680240631,
+          -8.408234862145036e-05,
+          -2.171252489089966,
+          -1.4866601304674987e-05,
+          2.004108428955078,
+          1.0970840902402301e-09
+        ],
+        "effort7": [
+          0.0,
+          -21.191740036010742,
+          -0.15085668861865997,
+          19.5296573638916,
+          0.7224470376968384,
+          1.6334848403930664,
+          1.128483927459456e-05
+        ]
+      },
+      "blocked_private": {
+        "actor_obs30": [
+          -1.815390930914873e-07,
+          -0.16682939231395721,
+          3.389684621879496e-08,
+          -2.1709814071655273,
+          -5.257908242128906e-07,
+          2.003939628601074,
+          -2.2135202559780964e-09,
+          -2.0688391941803275e-06,
+          -0.00019483346841298044,
+          5.739988409914076e-06,
+          -0.0004112501919735223,
+          -3.822552025667392e-05,
+          -0.00016278422845061868,
+          4.4712862745655e-07,
+          -0.008116370998322964,
+          -0.0024616653099656105,
+          -0.6229702234268188,
+          1.0,
+          -1.4384821653366089,
+          -2.0,
+          -0.40025246143341064,
+          -0.3527281880378723,
+          0.6258428692817688,
+          1.0,
+          -1.4355665445327759,
+          -2.0,
+          -0.40025243163108826,
+          -0.3527257740497589,
+          1.0,
+          0.0
+        ],
+        "action5": [
+          -0.8460508584976196,
+          -0.9053288102149963,
+          -0.49817436933517456,
+          0.0020126630552113056,
+          0.03425374627113342
+        ],
+        "spec": {
+          "variant": "E",
+          "coarse_fresh": true,
+          "eligible": false,
+          "coarse_radius_mm": 0.8481466211378574,
+          "weight": 0.0,
+          "input_gain": 1.0,
+          "xy_scale_mm": 0.09,
+          "scale_eligible": true,
+          "scale_weight": 0.0
+        },
+        "decision": {
+          "status": "JOINT_TARGET_READY",
+          "motion_reason": "ACCEPTED",
+          "tracking_lag_rad": 0.0001325756311416626,
+          "contact_gate_reason": "Radial",
+          "contact_descent_allowed": true,
+          "max_abs_joint_step_rad": 0.00035131604502045325,
+          "ablation_xy_scale_mm": 0.09
+        },
+        "q_target7": [
+          -7.858509710881622e-05,
+          -0.16714636877446398,
+          -8.006023181160041e-05,
+          -2.1712611976368175,
+          -1.4267070203499634e-05,
+          2.004100281214939,
+          4.388907206452721e-11
+        ],
+        "pd_target7": [
+          -8.24848611955531e-05,
+          -0.1672016680240631,
+          -8.408234862145036e-05,
+          -2.171252489089966,
+          -1.4866601304674987e-05,
+          2.004108428955078,
+          1.0970840902402301e-09
+        ],
+        "effort7": [
+          0.0,
+          -21.191740036010742,
+          -0.15085668861865997,
+          19.5296573638916,
+          0.7224470376968384,
+          1.6334848403930664,
+          1.128483927459456e-05
+        ]
+      },
+      "changed_private_metadata": {
+        "seed": 2026120701,
+        "hole_center_world_m": [
+          0.547,
+          -0.045,
+          0.4
+        ],
+        "hole_xy_offset_m": [
+          0.047,
+          -0.045
+        ],
+        "mount_xy_in_link8_m": [
+          -0.0049,
+          0.0049
+        ],
+        "mount_roll_pitch_deg": [
+          -0.95,
+          0.95
+        ]
+      },
+      "exact_match": true,
+      "no_physics_step": true
+    },
+    "scope": "C tests actual observation path and one settled-home control state per scene, not arbitrary hidden simulator query elimination or all reachable states"
+  },
+  "reset_records": [
+    {
+      "episode": 0,
+      "seed": 2026120701,
+      "reset_status": "FIXED_HOME_ENCODER_HOLD_PASS",
+      "policy_rollout_started": true,
+      "course_reset": {
+        "level": 0,
+        "episode_index": 0,
+        "reset_q7": [
+          0.0,
+          -0.16696197186014136,
+          0.0,
+          -2.17090978948831,
+          0.0,
+          2.003939680915107,
+          0.0
+        ],
+        "source": "STATIC_FIXED_HOME_Q7",
+        "truth_used_by_reset": false,
+        "start_not_policy_success": true
+      },
+      "same_collision_geometry_as_first_episode": false,
+      "legal_reset_audit": {
+        "status": "FIXED_HOME_ENCODER_HOLD_PASS",
+        "course_q7": [
+          0.0,
+          -0.16696196794509888,
+          0.0,
+          -2.170909881591797,
+          0.0,
+          2.003939628601074,
+          0.0
+        ],
+        "tracking_rad": 0.0001325756311416626,
+        "max_dq_rad_s": 0.0004112501919735223,
+        "oblique_valid": true,
+        "global_sensor_source": "oblique",
+        "global_sensor_reason": "None",
+        "oblique_original_reason": null,
+        "wrist_relative_valid": true,
+        "private_geometry_not_used": true,
+        "acquisition_credit_baseline": {
+          "coarse_visible_before_policy": true,
+          "wrist_visible_before_policy": true
+        }
+      },
+      "private_reset_params_for_audit_only": {
+        "hole_w": [
+          0.5,
+          0.0,
+          0.4
+        ],
+        "mount_xy_link8": [
+          0.004,
+          -0.004
+        ],
+        "mount_tilt_deg": [
+          0.8,
+          -0.8
+        ]
+      }
+    }
+  ]
+}

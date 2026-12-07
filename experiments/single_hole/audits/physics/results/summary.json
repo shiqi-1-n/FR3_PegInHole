@@ -1,0 +1,52 @@
+{
+  "status": "CONTACT_DIAGNOSTIC_PASS_REVIEW",
+  "diagnostic_only": true,
+  "physical_success_certified": false,
+  "collision_response_audited": false,
+  "training_updates": 0,
+  "policy_rollout_steps": 0,
+  "seed": 2026120702,
+  "completed": [
+    "bottom",
+    "rim"
+  ],
+  "cases": {
+    "bottom": {
+      "case": "bottom",
+      "samples": 11125,
+      "stop_reason": "BOUNDED_CONTACT_PROBE_COMPLETE",
+      "contact_response_candidate": true,
+      "expected_contact_near_surface": true,
+      "geometric_bounds_within_limit": true,
+      "reference_reached_surface": true,
+      "force_within_limit": true,
+      "max_wall_N": 0.0,
+      "max_bottom_N": 1.1162569522858439,
+      "max_net_N": 1.1162569522858439,
+      "max_bottom_overlap_bound_mm": 0.0017006269708089161,
+      "max_bore_radial_excess_bound_mm": 0.0,
+      "max_rim_vertical_overlap_bound_mm": 0.0,
+      "max_deepest_cap_depth_mm": 30.00170062697081,
+      "max_reference_depth_mm": 30.30612205789679
+    },
+    "rim": {
+      "case": "rim",
+      "samples": 5089,
+      "stop_reason": "BOUNDED_CONTACT_PROBE_COMPLETE",
+      "contact_response_candidate": true,
+      "expected_contact_near_surface": true,
+      "geometric_bounds_within_limit": true,
+      "reference_reached_surface": true,
+      "force_within_limit": true,
+      "max_wall_N": 1.5009818192663724,
+      "max_bottom_N": 0.0,
+      "max_net_N": 1.5009818192663724,
+      "max_bottom_overlap_bound_mm": 0.0,
+      "max_bore_radial_excess_bound_mm": 0.0,
+      "max_rim_vertical_overlap_bound_mm": 0.0,
+      "max_deepest_cap_depth_mm": -0.0006921220698055511,
+      "max_reference_depth_mm": 0.31674644202089874
+    }
+  },
+  "error": null
+}

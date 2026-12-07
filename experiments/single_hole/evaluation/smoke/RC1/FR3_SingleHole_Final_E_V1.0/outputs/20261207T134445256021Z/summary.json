@@ -1,0 +1,18 @@
+{
+  "status": "INCOMPLETE_RUNTIME_REVIEW",
+  "planned": 1,
+  "completed": 0,
+  "successes": 0,
+  "unsafe": 0,
+  "failures": 0,
+  "success_rate": null,
+  "wilson95": null,
+  "training_updates": 0,
+  "physical_success_certified": false,
+  "collision_response_audited": false,
+  "error": {
+    "case": "e_independent_000",
+    "error": "RuntimeError('EPISODE_COUNT_DRIFT')"
+  },
+  "episodes": []
+}

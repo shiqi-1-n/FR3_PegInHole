@@ -1,0 +1,612 @@
+{
+  "task": "FR3_V2_FRESH_STAGE1_20261201",
+  "mode": "eval",
+  "seed": 1878093988,
+  "status": "FROZEN_EVAL_COMPLETE",
+  "global_start": 100734,
+  "completed_steps": 0,
+  "updates": [],
+  "physical_success_certified": false,
+  "diagnostic_only": false,
+  "private_reset_and_scalar_reward_only": true,
+  "observation_schema": "FR3_FRESH_NEARHOLE30_V1",
+  "static_geometry_per_process": true,
+  "nearhole_only_not_full_task": false,
+  "stage2_mixed_course": true,
+  "truth_used_by_reset": false,
+  "ablation_variant": "E",
+  "stage2_overlay_sha256": {
+    "phase1a_entrypoint.py": "776a626e473568641855da179a7896a7ab1d1d0175f0d44e78c2c83c6efdd27d",
+    "legal_training_reward.py": "37b8e9d1d8bf40e652d37605e9fe68ec6fc0950a21b4d4956a587e202919b93c",
+    "phase1a_runtime.py": "68e0d763a6fed6578fb227b3f4b5630b74ccf23560a2feb2276787a1e2402be6",
+    "robust_geometry.py": "740084de92016badeb0b1eb15a8cfb7c83968027df9b5933b6f9dda6cac66a16"
+  },
+  "loaded_ppo_core_sha256": "17ce769eebb509a8519fcc041190fd8248338061ce9c13c8a7ccbbb21ccd182c",
+  "horizon": 4096,
+  "flange_7dof_startup_proof": {
+    "status": "FLANGE_PPO_7DOF_TOPOLOGY_MASS_CAM_CONTACT_PASS",
+    "joint_names": [
+      "fr3_joint1",
+      "fr3_joint2",
+      "fr3_joint3",
+      "fr3_joint4",
+      "fr3_joint5",
+      "fr3_joint6",
+      "fr3_joint7"
+    ],
+    "body_names": [
+      "fr3_link0",
+      "fr3_link1",
+      "fr3_link2",
+      "fr3_link3",
+      "fr3_link4",
+      "fr3_link5",
+      "fr3_link6",
+      "fr3_link7",
+      "fr3_link8"
+    ],
+    "physx_mass_kg": 18.435476106591523,
+    "verified_hold_mass_reference_kg": 18.435476106591523,
+    "physics_mass_not_exposed_to_policy": true,
+    "collision_success_certification": false
+  },
+  "settled_reset_diagnostics": [
+    {
+      "episode": 0,
+      "geometry_private_reset_only": {
+        "depth_m": -0.024930736067239723,
+        "radial_m": 0.049418800648865564,
+        "tilt_deg": 1.2904235422801054
+      },
+      "new_visual_valid": true,
+      "legal_obs30": [
+        -2.232252427347703e-07,
+        -0.16683059930801392,
+        -3.5821491906062874e-07,
+        -2.1709794998168945,
+        1.2802288438251708e-06,
+        2.003939628601074,
+        -2.3659809667009313e-09,
+        -4.256991815054789e-06,
+        -0.00019316897669341415,
+        8.261139555543195e-06,
+        -0.00041657875408418477,
+        -6.135621515568346e-05,
+        -0.0001610453036846593,
+        4.805586399925232e-07,
+        -0.5069509744644165,
+        -0.14396637678146362,
+        -0.6230077743530273,
+        1.0,
+        -2.0,
+        -2.0,
+        0.5275813341140747,
+        0.2679979205131531,
+        0.6259432435035706,
+        1.0,
+        -2.0,
+        -2.0,
+        0.5275814533233643,
+        0.26799482107162476,
+        1.0,
+        0.0
+      ],
+      "private_rotation_scoring_only_B": [
+        0.0148841793983798,
+        0.016900361335772118,
+        0.0
+      ]
+    }
+  ],
+  "loaded_checkpoint_sha256": "951328f9ec7076d2ac7fa2044063ced8734c43133d363a96dc3817d78dca1b19",
+  "parent_import": false,
+  "course": "fixed_home",
+  "episodes": [
+    {
+      "episode": 0,
+      "steps": 367,
+      "candidate_success": false,
+      "reason": "ENCODER_OR_CONTACT_SAFETY_STOP",
+      "last_private_geometry": {
+        "depth_m": 8.540683298252638e-06,
+        "entry_radial_m": 0.0014493602999940253,
+        "tip_radial_m": 0.001449477750552294,
+        "tilt_rad": 0.0175506925985876,
+        "sweep_radius_m": 0.01145101808229825,
+        "clearance_m": 4.8981917701749686e-05
+      },
+      "max_depth_m": 1.6680830183080086e-05,
+      "min_entry_radial_m": 0.0014493602999940253,
+      "max_wall_force_N": 18.182109440728016,
+      "unsafe": true,
+      "initial_private_geometry": {
+        "depth_m": -0.024930736067239723,
+        "entry_radial_m": 0.04976170339861256,
+        "tilt_rad": 0.022522139558021303
+      },
+      "first_entry_private_geometry": {
+        "depth_m": 1.6680830183080086e-05,
+        "entry_radial_m": 0.0015826084068997256,
+        "tip_radial_m": 0.0015828256111243592,
+        "tilt_rad": 0.017547722391280857,
+        "sweep_radius_m": 0.011584365421488671,
+        "clearance_m": -8.436542148867153e-05
+      },
+      "nonnegative_z_steps": 0,
+      "z_action_count": 367
+    }
+  ],
+  "fixed_level": 0,
+  "reset_records": [
+    {
+      "episode": 0,
+      "seed": 1878093988,
+      "reset_status": "FIXED_HOME_ENCODER_HOLD_PASS",
+      "policy_rollout_started": true,
+      "course_reset": {
+        "level": 0,
+        "episode_index": 0,
+        "reset_q7": [
+          0.0,
+          -0.16696197186014136,
+          0.0,
+          -2.17090978948831,
+          0.0,
+          2.003939680915107,
+          0.0
+        ],
+        "source": "STATIC_FIXED_HOME_Q7",
+        "truth_used_by_reset": false,
+        "start_not_policy_success": true
+      },
+      "same_collision_geometry_as_first_episode": false,
+      "legal_reset_audit": {
+        "status": "FIXED_HOME_ENCODER_HOLD_PASS",
+        "course_q7": [
+          0.0,
+          -0.16696196794509888,
+          0.0,
+          -2.170909881591797,
+          0.0,
+          2.003939628601074,
+          0.0
+        ],
+        "tracking_rad": 0.00013136863708496094,
+        "max_dq_rad_s": 0.00041657875408418477,
+        "oblique_valid": true,
+        "global_sensor_source": "oblique",
+        "global_sensor_reason": "None",
+        "oblique_original_reason": null,
+        "wrist_relative_valid": false,
+        "private_geometry_not_used": true,
+        "acquisition_credit_baseline": {
+          "coarse_visible_before_policy": true,
+          "wrist_visible_before_policy": false
+        }
+      },
+      "private_reset_params_for_audit_only": {
+        "hole_w": [
+          0.4501453781466304,
+          -0.014136404821337836,
+          0.4
+        ],
+        "mount_xy_link8": [
+          -0.002067217060734785,
+          0.0038961902675633984
+        ],
+        "mount_tilt_deg": [
+          -0.852900481105183,
+          0.980477132872486
+        ]
+      },
+      "final_private_step": {
+        "episode": 0,
+        "step": 375,
+        "policy_step": 367,
+        "q7": [
+          -0.010680481791496277,
+          -0.2877469062805176,
+          -0.010961509309709072,
+          -2.359330892562866,
+          -0.0010042119538411498,
+          2.066648006439209,
+          -0.00017807974654715508
+        ],
+        "dq7": [
+          -0.00046842650044709444,
+          -0.0028746260795742273,
+          -0.0006573052378371358,
+          -0.0020278452429920435,
+          0.0003047532227355987,
+          0.004581110551953316,
+          3.615115929278545e-05
+        ],
+        "q_target7": [
+          -0.010584427479998989,
+          -0.2871776410174794,
+          -0.010874713582643072,
+          -2.358797416798648,
+          -0.0009868102002977856,
+          2.0666568253699507,
+          -0.00017326979691546521
+        ],
+        "tracking_lag_rad": 0.0005692652630381878,
+        "joint_speed_max_rad_s": 0.004581110551953316,
+        "safety": [
+          "CONTACT_FORCE_ABORT"
+        ],
+        "actor_action5": [
+          -0.6413118243217468,
+          0.00494025694206357,
+          -0.5465654134750366,
+          0.051488157361745834,
+          0.021441275253891945
+        ],
+        "ik_decision": {
+          "status": "JOINT_TARGET_READY",
+          "motion_reason": "ACCEPTED",
+          "tracking_lag_rad": 0.000393314249917065,
+          "contact_gate_reason": "WristInvalidOrStale",
+          "contact_descent_allowed": true,
+          "max_abs_joint_step_rad": 0.00028398513792054456,
+          "ablation_xy_scale_mm": 0.09
+        },
+        "contact_sensor_training_terminal_only": {
+          "wall_force_N": 18.182109440728016,
+          "bottom_force_N": 0.0,
+          "net_force_N": 18.182109440728016,
+          "wall_current_N": 0.0,
+          "bottom_current_N": 0.0,
+          "sensor_history_steps": 16,
+          "sample_is_valid": true
+        },
+        "nominal_tip_down_speed_mm_s": 0.0,
+        "legal_wrist_relative_valid": false,
+        "legal_wrist_fresh": false,
+        "legal_global_sensor": {
+          "source": "oblique",
+          "top_frame": 375,
+          "top_valid": false,
+          "reason": null,
+          "top_fallback_disabled_for_depth_validation": true
+        },
+        "legal_reward_sensor_proof": {
+          "step": 375,
+          "mode": "coarse:oblique",
+          "camera": "oblique",
+          "fresh": true,
+          "frame": 375,
+          "frames": {
+            "top": 375,
+            "oblique": 375,
+            "wrist": 375
+          },
+          "frame_increased": {
+            "top": true,
+            "oblique": true,
+            "wrist": true
+          },
+          "raw_oblique_fresh": true,
+          "raw_wrist_fresh": true,
+          "coarse_source": "oblique",
+          "actor_coarse_fresh": true,
+          "actor_wrist_fresh": false,
+          "provenance": "CURRENT_RGBD_FRAME_COUNTER_AND_ACTOR_FRESH_MASK"
+        },
+        "reward_progress_reason": "scored",
+        "policy_obs30": [
+          -0.010680481791496277,
+          -0.2877469062805176,
+          -0.010961509309709072,
+          -2.359330892562866,
+          -0.0010042119538411498,
+          2.066648006439209,
+          -0.00017807974654715508,
+          -0.00046842650044709444,
+          -0.0028746260795742273,
+          -0.0006573052378371358,
+          -0.0020278452429920435,
+          0.0003047532227355987,
+          0.004581110551953316,
+          3.615115929278545e-05,
+          -0.037505775690078735,
+          -0.04498345032334328,
+          0.0003788197645917535,
+          1.0,
+          -0.6255436539649963,
+          0.18176190555095673,
+          0.4890022575855255,
+          0.17496761679649353,
+          0.0020664629992097616,
+          1.0,
+          -0.5008619427680969,
+          0.16196805238723755,
+          0.4860210418701172,
+          0.1632600873708725,
+          1.0,
+          0.3058333396911621
+        ],
+        "new_geometry_tail6": [
+          -0.6255436539649963,
+          0.18176190555095673,
+          0.4890022575855255,
+          0.17496761679649353,
+          0.0020664629992097616,
+          1.0
+        ],
+        "memory_policy_tail6": [
+          -0.5008619427680969,
+          0.16196805238723755,
+          0.4860210418701172,
+          0.1632600873708725,
+          1.0,
+          0.3058333396911621
+        ],
+        "a54d_partial": {
+          "status": "PARTIAL_GEOMETRY_AVAILABLE",
+          "new_partial_peg": false,
+          "new_partial_hole": false,
+          "precision_promoted": false,
+          "peg_feature": true,
+          "hole_feature": false,
+          "relative_valid": false,
+          "latency_ms": 22.224,
+          "wrist_frame": 375
+        },
+        "contact_pilot_guarded_free_floor_above_plane_m": -0.022,
+        "new_geometry": {
+          "valid": true,
+          "certified_for_control": false,
+          "frame": "wrist_cv_optical",
+          "peg": {
+            "schema": "FR3_PEG_DEPTH_ONLY_SURFACE_V01",
+            "surface_valid": true,
+            "reason": null,
+            "coordinate_frame": "wrist_cv_optical",
+            "source": "depth_intrinsics_and_fixed_nominal_mount_only",
+            "certified_for_control": false,
+            "nominal_prior_source": "fixed_compact_up20_static_mount_not_random_mount",
+            "axis_toward_hole_nominal_signed_cv": [
+              -0.02649428887515792,
+              0.8920968483944351,
+              0.4510668085125706
+            ],
+            "centerline_xyz_m": [
+              -0.004434279908491885,
+              -0.021528072852108296,
+              0.09185212752543831
+            ],
+            "visible_surface_near_end_proxy_xyz_m": [
+              -0.004734962634172069,
+              -0.011403698002498705,
+              0.0969712684122349
+            ],
+            "visible_surface_far_end_proxy_xyz_m": [
+              -0.004179391142212567,
+              -0.03011050607612778,
+              0.08751263145996284
+            ],
+            "fitted_radius_m": 0.009455220207853313,
+            "cylinder_p90_m": 0.00023578022684690348,
+            "observed_axis_span_m": 0.021233154006919108,
+            "point_support": 6855,
+            "core_point_support": 6163,
+            "recovered_edge_px": 692,
+            "bbox_xywh_px": [
+              101,
+              0,
+              82,
+              93
+            ],
+            "top_cropped": true,
+            "bottom_cropped": false,
+            "tip_is_certified": false
+          },
+          "hole": {
+            "center": [
+              -0.004399388409115497,
+              -0.011907399899553958,
+              0.09812651829923716
+            ],
+            "axis": [
+              -0.0022297058159213004,
+              0.888195123941432,
+              0.4594610432002247
+            ],
+            "support": 103,
+            "raw_support": 105,
+            "coverage_deg": 150.18880394747487,
+            "p90_mm": 0.26760152643207186,
+            "plane_support": 17104
+          },
+          "reason": null,
+          "entry_error_cv_m": [
+            0.00033776494247054947,
+            -0.0005774661754603828,
+            0.0011179527956580587
+          ],
+          "rotation_error_cv": [
+            0.009248408706251043,
+            0.011167347319118627,
+            -0.021542984659980856
+          ],
+          "gap_proxy_m": 8.265851755319306e-05,
+          "tip_certified": false,
+          "entry_error_B_m": [
+            -0.0012510872931281976,
+            0.00036352380062460457,
+            1.350864630379022e-06
+          ],
+          "rotation_error_B": [
+            0.024450113614308926,
+            0.00874838066438583,
+            -2.6034635454590784e-05
+          ]
+        },
+        "geometry_memory_shadow": {
+          "valid": true,
+          "status": "VISUAL_CONSISTENT",
+          "frame": 375,
+          "sample_count": 8,
+          "anchor_frame": 8,
+          "spread": [
+            3.521995774293397e-08,
+            7.016827412282482e-07,
+            4.904502880887066e-05,
+            3.7326629905342213e-07
+          ],
+          "conflict": false,
+          "source": "wrist_visual_anchor_encoder_fk",
+          "tip_certified": false,
+          "age_frames": 367,
+          "entry_error_B_m": [
+            -0.0010017238716144017,
+            0.00032393611344561264,
+            1.073077961155633e-06
+          ],
+          "rotation_error_B": [
+            0.02430105146796315,
+            0.008163004699297224,
+            -2.6031398541821302e-05
+          ],
+          "peg_axis_B": [
+            0.007092134466339189,
+            -0.0243010249582844,
+            -0.9996795295566917
+          ],
+          "hole_axis_B": [
+            -0.0010712175956744318,
+            4.046545054030692e-08,
+            -0.999999426246266
+          ],
+          "hole_center_B_m": [
+            0.45071140266226895,
+            -0.014282676675798913,
+            0.40018290962513414
+          ],
+          "perception_gate": {
+            "schema": "CROSS_CAMERA_FROZEN_ANCHOR_V1",
+            "wrist_status": "ACCEPTED",
+            "raw_wrist_valid": true,
+            "wrist_accepted": true,
+            "coarse_available": true,
+            "cross_xy_m": 0.0011789244110001504,
+            "anchor_cross_xy_m": 0.0014142955872321011,
+            "anchor_delta": [
+              1.5283691861218878e-05,
+              0.0005970546405096442,
+              0.00025141297625476156,
+              2.3084537354325937e-05
+            ],
+            "coarse_conflict": false,
+            "cross_threshold_m": 0.005
+          }
+        },
+        "private_joint_geometry": {
+          "depth_m": 8.540683298252638e-06,
+          "entry_radial_m": 0.0014493602999940253,
+          "tip_radial_m": 0.001449477750552294,
+          "tilt_rad": 0.0175506925985876,
+          "sweep_radius_m": 0.01145101808229825,
+          "clearance_m": 4.8981917701749686e-05
+        },
+        "private_hold_steps": 0,
+        "private_rotation_scoring_only_B": [
+          0.012901772498980009,
+          0.01189703540950621,
+          0.0
+        ],
+        "train_reward_privileged_scalar_only": true,
+        "train_shallow_milestone_reached": false,
+        "train_no_extra_milestone_terminal": true,
+        "contact_pilot_hard_max_nominal_insert_m": 0.022,
+        "legal_radial_m": null,
+        "legal_tilt_rad": null,
+        "reward_terms": {
+          "step_cost": -0.0005,
+          "action_cost": -1.4262995439873988e-05,
+          "action_change": -7.205193659298795e-09,
+          "safety_hold": 0.0,
+          "sensor_loss": 0.0,
+          "train_private_depth_delta": -0.0009768176261792938,
+          "train_private_misaligned_descent_cost": -0.0,
+          "train_private_radial_delta": 0.13318868446083523,
+          "train_private_alignment_occupancy": 0.0,
+          "train_private_tilt_delta": 0.0,
+          "terminal": -5.0
+        },
+        "reward": -4.868302403365978,
+        "terminated": true,
+        "truncated": false,
+        "reason": "ENCODER_OR_CONTACT_SAFETY_STOP",
+        "success_claim": false,
+        "train_proxy": {
+          "depth_m": 8.540683298252638e-06,
+          "depth_reward": -0.0009768176261792938,
+          "hold_steps": 0,
+          "success_candidate": false,
+          "unsafe": true,
+          "source": "PRIVATE_GEOMETRY_FORCE_HOLD_NOT_CERTIFIED"
+        },
+        "train_shallow_reward": {
+          "depth_delta": -0.0009768176261792938,
+          "radial_delta": 0.13318868446083523,
+          "milestone_bonus": 0.0,
+          "radial_occupancy_reward": 0.0,
+          "clearance_weight": 0.07126917900141727,
+          "misaligned_descent_cost": -0.0,
+          "milestone_reached": false,
+          "private_reward_scalar_only": true
+        },
+        "geometry_private": {
+          "depth_m": 8.540683298252638e-06,
+          "radial_m": 0.001449477750552294,
+          "tilt_deg": 1.0055806134316483
+        },
+        "tip_world_private_m": [
+          0.4515773979591323,
+          -0.014360692596190022,
+          0.39999145931670177
+        ],
+        "hole_world_private_m": [
+          0.4501453781466304,
+          -0.014136404821337836,
+          0.4
+        ],
+        "contact_physx_sensor": {
+          "wall_force_N": 18.182109440728016,
+          "bottom_force_N": 0.0,
+          "net_force_N": 18.182109440728016,
+          "wall_current_N": 0.0,
+          "bottom_current_N": 0.0,
+          "sensor_history_steps": 16,
+          "sample_is_valid": true
+        }
+      },
+      "episode_reason": "ENCODER_OR_CONTACT_SAFETY_STOP"
+    },
+    {
+      "episode": 1,
+      "seed": 1878093988,
+      "reset_status": "COURSE_SETTLE_PENDING",
+      "policy_rollout_started": false,
+      "course_reset": {
+        "level": 0,
+        "episode_index": 1,
+        "reset_q7": [
+          0.0,
+          -0.16696197186014136,
+          0.0,
+          -2.17090978948831,
+          0.0,
+          2.003939680915107,
+          0.0
+        ],
+        "source": "STATIC_FIXED_HOME_Q7",
+        "truth_used_by_reset": false,
+        "start_not_policy_success": true
+      },
+      "same_collision_geometry_as_first_episode": true
+    }
+  ]
+}

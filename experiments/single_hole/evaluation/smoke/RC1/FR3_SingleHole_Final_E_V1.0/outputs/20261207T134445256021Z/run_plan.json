@@ -1,0 +1,28 @@
+{
+  "mode": "smoke",
+  "protocol": null,
+  "cases": [
+    {
+      "case": "e_independent_000",
+      "seed": 1811435631,
+      "expected_private_reset": {
+        "hole_w": [
+          0.538150109501518,
+          0.048553216722561895,
+          0.4
+        ],
+        "mount_xy_link8": [
+          -0.0029620102629340952,
+          -0.0004904670222757763
+        ],
+        "mount_tilt_deg": [
+          -0.10456601400553,
+          0.2934008098703389
+        ]
+      }
+    }
+  ],
+  "image_id": "sha256:10289cc959d34495d48c951711dcd7022a8b1eea91725ff5f83c1f44ecceffeb",
+  "training_updates": 0,
+  "physical_success_certified": false
+}

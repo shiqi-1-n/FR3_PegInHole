@@ -1,0 +1,6 @@
+{
+  "base_sha256": "776a626e473568641855da179a7896a7ab1d1d0175f0d44e78c2c83c6efdd27d",
+  "capture_sha256": "e25ea25ec3c5e008f216e971354c817f7617dfdd983c19277b20a3d6e62791d8",
+  "instrumentation": "Four additive blocks from D demo; no D policy or variant code; read existing RGB before action; no added cameras.",
+  "scope": "demo only; not formal independent evaluation"
+}
