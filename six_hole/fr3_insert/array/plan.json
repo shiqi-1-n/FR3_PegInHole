@@ -1,0 +1,25 @@
+{
+  "E_loaded_modules": {
+    "nominal_wrist_axis_prior": "678cc4dffd360197519273b2df414d84555fdce1d3e1065049ef3241249ea06f",
+    "phase1a_runtime": "80b8e614640efc363d63c41d4bcbfbf897e1c04b7b96a9db55676011d54381a2",
+    "formal_core": "7377b4a3cc5209a826310d5db6ecd468f0981c0476d79a8b32dc51eb29b87756",
+    "nominal_ik_bridge": "0a3d9f1ceaa33781eb4c79ae4c56847a80051decabad3e0fd659d05a61acabdf",
+    "action_contract": "0456011429c915b7e71c4cab8037be7cf8d4667b572cae58d37f2a37683d0425",
+    "fresh_observation": "e551bc1450d021183e7f375c9eb73d0fbc686469697e0a415167d830e2bd6d03",
+    "fresh_reward": "8ea532ad20e034efd59b8b236ae8888507a21e46b4d58fdc4d7dfbfc3c11ddf9",
+    "ppo_core": "e1cb17930fcbbe6df26041543b27e0c8806fe6ffd2d149881e050faa57230b11",
+    "nominal_fr3_kinematics": "882b2ce2fd1a7f54348b7b6776955839e708a84e877dbb92b9c07bd988ebcb0a",
+    "source_selection": "5b93fb2897d2615f99e96d662d74c24759e278753846cbeda7c2a325b9b7797d"
+  },
+  "E_overlays": {
+    "legal_training_reward.py": "37b8e9d1d8bf40e652d37605e9fe68ec6fc0950a21b4d4956a587e202919b93c",
+    "robust_geometry.py": "740084de92016badeb0b1eb15a8cfb7c83968027df9b5933b6f9dda6cac66a16",
+    "phase1a_runtime.py": "80b8e614640efc363d63c41d4bcbfbf897e1c04b7b96a9db55676011d54381a2"
+  },
+  "horizon": 4096,
+  "parent": {
+    "sha256": "951328f9ec7076d2ac7fa2044063ced8734c43133d363a96dc3817d78dca1b19",
+    "steps": 100734
+  },
+  "release_kind": "HR_SOURCE_PRUNED_CANDIDATE"
+}

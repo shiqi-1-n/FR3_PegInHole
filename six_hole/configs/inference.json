@@ -1,0 +1,13 @@
+{
+  "smoke_seed": 1860770143,
+  "smoke_target_id": 5,
+  "hole_count": 6,
+  "spacing_mm": 30,
+  "seed_range": [
+    1,
+    2147483647
+  ],
+  "checkpoint_sha256": "951328f9ec7076d2ac7fa2044063ced8734c43133d363a96dc3817d78dca1b19",
+  "image": "nvcr.io/nvidia/isaac-lab:2.3.1",
+  "history_replay": true
+}
