@@ -1,0 +1,20 @@
+{
+  "status": "OFFLINE_RELOCATION_CHECK_PASS",
+  "runtime_manifest_entries": 78,
+  "original_hr_control_pins_verified": 16,
+  "original_hr_control_files_preserved_in_runtime": 15,
+  "original_scene_sha256": "a0bf7fe4697c63b825b90caffb37740784e5bc4bac697790b0e6d65b5b34d509",
+  "original_reports_checked": 100,
+  "original_audit_replay_cases": [
+    "independent_000",
+    "independent_027",
+    "independent_003"
+  ],
+  "smoke_dry_run": true,
+  "specified_target_dry_run": true,
+  "training_updates": 0,
+  "simulation_started": false,
+  "relocated_runtime_verified": false,
+  "source_level_refactor_completed": false,
+  "physical_success_certified": false
+}

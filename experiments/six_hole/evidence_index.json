@@ -1,0 +1,14 @@
+{
+  "archive": "sixhole_HR_independent_100_20261207.tar.gz",
+  "sha256": "e605ff949439ec5bfff14d2c33ed6639cac2cdc31af9ab34dc511c29ab20c5f0",
+  "raw_archive_included": false,
+  "all_100_reports_included": true,
+  "trace_and_sensor_samples": "original tar.gz retained separately",
+  "original_source": "archive/HR_historical_sources.zip",
+  "runtime_source_relocated_not_refactored": false,
+  "physical_success_certified": false,
+  "new_runtime_tested": false,
+  "original_runtime_archive": "archive/HR_validated_runtime.zip",
+  "original_relocated_runtime_tested_by_user": true,
+  "source_pruned_candidate_tested_in_physx": false
+}
