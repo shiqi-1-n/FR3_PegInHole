@@ -6,9 +6,6 @@
 |---|---|
 | 单孔 E | 93/100 候选成功，7 次危险终止 |
 | 六孔 HR | 85/100；独立工程待补充 |
-
-单孔原 E 组已在 DGX Spark 实际运行并录像。当前 `single_hole/` 为源码重构候选：权重不变、已通过离线一致性检查，**实际 PhysX 复验待完成**。93% 属于原冻结 E 组，不是重构候选重新测得的成功率。
-
 [演示视频](videos/single_hole.mp4) · [实验结果](results/single_hole/summary.json) · [技术报告](docs/REPORT.md)
 
 ## Quick start
