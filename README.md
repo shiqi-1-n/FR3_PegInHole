@@ -4,8 +4,8 @@
 
 | 任务 | 原冻结独立随机测试 |
 |---|---|
-| 单孔 E | 93/100 候选成功，7 次危险终止 |
-| 六孔 HR | 85/100；独立工程待补充 |
+| 单孔 E | 93/100 候选成功 |
+| 六孔 HR | 85/100 |
 [演示视频](videos/single_hole.mp4) · [实验结果](results/single_hole/summary.json) · [技术报告](docs/REPORT.md)
 
 ## Quick start
