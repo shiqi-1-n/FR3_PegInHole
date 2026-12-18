@@ -1,59 +1,145 @@
 # FR3 Peg-in-Hole
 
-基于多视角 RGB-D、几何记忆与 PPO 的 Franka FR3 自主精密插孔仿真。
+基于多视角 RGB-D 感知、几何记忆与 PPO
+强化学习的 Franka FR3 自主精密插孔系统。
 
-| 任务 | 原冻结独立随机测试 |
+本项目基于 NVIDIA Isaac Lab 构建，
+实现随机单孔插入与六孔阵列指定目标插入任务。
+
+## Experimental Results
+
+| Task | Success | Success Rate |
+|---|---:|---:|
+| Single-hole insertion | 93/100 | 93% |
+| Six-hole insertion | 85/100 | 85% |
+
+实验采用独立随机场景，从固定 HOME 位姿启动，
+目标位置及棒安装位姿随机化。
+
+单孔达到 90% 的样本成功率目标。
+六孔直接迁移单孔冻结策略权重，
+无需额外 PPO 训练。
+
+上述结果为原冻结方案的仿真候选成功率，
+不代表真实机器人部署认证。
+
+## Method
+
+系统采用视觉感知与强化学习相结合的闭环控制架构：
+
+- Multi-view RGB-D Perception：
+  全局斜视相机粗定位与腕部相机精细定位。
+- Geometric Memory：
+  基于视觉、关节编码器和正向运动学的几何记忆。
+- PPO Policy：
+  30 维观测，128×128 MLP，
+  输出 XYZ/Rx/Ry 五维自主动作。
+- Adaptive Action Scaling：
+  根据感知状态自适应调整平移动作尺度。
+- Multi-hole Target Association：
+  六孔阵列识别及跨相机目标孔身份关联。
+
+在线策略不直接读取随机棒、孔的真实位姿，
+不使用 Oracle 方向纠偏。
+
+## Task Configuration
+
+| Parameter | Value |
 |---|---|
-| 单孔 E | 93/100 候选成功 |
-| 六孔 HR | 85/100 |
-[演示视频](videos/single_hole.mp4) · [实验结果](results/single_hole/summary.json) · [技术报告](docs/REPORT.md)
+| Robot | Franka FR3 |
+| Simulator | Isaac Lab 2.3.1 |
+| Peg diameter | 20 mm |
+| Peg length | 40 mm |
+| Hole diameter | 23 mm |
+| Hole depth | 30 mm |
+| Required insertion depth | 20 mm |
+| Position randomization | 100 × 100 mm |
+| Peg mounting XY perturbation | ±5 mm |
+| Peg mounting Rx/Ry perturbation | ±1° |
+| Six-hole layout | 2 × 3 |
+| Hole spacing | 30 mm |
 
-## Quick start
+## Demo
 
-在具备原冻结 Isaac Lab 2.3.1 镜像、Docker/NVIDIA GPU 环境和官方 FR3 资产的 Linux/DGX Spark 上，Python 3.11+：
+单孔与六孔自主插孔演示：
+
+- [Demonstration Videos](./videos/)
+- [Experimental Results](./results/)
+- [Technical Report](./docs/REPORT.md)
+
+## Quick Start
+
+### Requirements
+
+- Linux / NVIDIA DGX Spark
+- NVIDIA GPU and Docker
+- Python 3.11+
+- Original pinned Isaac Lab 2.3.1 Docker image
+- Official Franka FR3 assets
+
+### Single-hole
 
 ```bash
 cd single_hole
-bash run.sh verify              # 文件完整性
-bash run.sh check               # 宿主环境检查，不启动仿真
-bash run.sh smoke --dry-run     # 仅显示启动命令
-bash run.sh                     # 原成功种子的一次自主插孔（重构候选）
-bash run.sh infer               # 一个新随机场景
-bash run.sh infer --seed 123    # 指定一个场景
+
+bash run.sh verify
+bash run.sh check
+bash run.sh smoke
 ```
 
-运行只加载冻结权重，不训练。运行输出在 `single_hole/outputs/`。源码、权重和必要标定以只读方式挂载，不挂载历史测试资料或私有种子计划。宿主共享锁、镜像 ID 校验和安全终止保留。需先接受 NVIDIA EULA/隐私条款；不自动拉取镜像、不提供实时 GUI。
-
-## Repository
-
-```text
-single_hole/
-  assets/          # 固定运动学标定
-  checkpoints/     # E_100734.pt
-  configs/         # 单次推理及原预检摘要
-  environment/     # 冻结容器环境
-  fr3_insert/      # 按功能组织的最终推理源码
-  scripts/         # 启动、环境、运行结果检查
-  run.sh           # 一键入口
-  pyproject.toml
-experiments/
-  single_hole/     # 训练、测试、审计、冻结原版、溯源
-results/
-  single_hole/     # 93/100原始汇总及失败索引
-videos/            # 真实录像
-docs/REPORT.md    # 技术报告
-```
-
-核心源码入口：`fr3_insert/env.py`（场景）、`inference.py`（任务循环）、`runtime.py`（闭环）、`perception.py`（视觉）、`memory.py`（几何记忆）、`observation.py`（30D编码）、`policy.py`（PPO）、`control.py`（动作）、`kinematics.py`（运动学）、`metrics.py`（评分）。详细索引见报告。
-
-## Original frozen evaluation
-
-需要复现已实测的原 E 组，使用外部实验入口（自动解压原冻结源码，不使用重构候选）：
+运行随机场景：
 
 ```bash
-bash experiments/single_hole/run.sh eval --num-scenes 10
-bash experiments/single_hole/run.sh eval --protocol independent100
-bash experiments/single_hole/run.sh demo
+bash run.sh infer
 ```
 
-单孔完整原始轨迹及录像帧另存；[证据索引](experiments/single_hole/release_evidence.json)。不需要重跑100场作为安装步骤。历史训练代码仅供追溯，不宣称全训练可一键复现。公开发布前确认教师及第三方资产/代码分发权限。
+### Six-hole
+
+```bash
+cd six_hole
+
+bash run.sh verify
+bash run.sh check
+bash run.sh smoke
+```
+
+指定目标孔：
+
+```bash
+bash run.sh infer --target 3
+```
+
+复现指定场景：
+
+```bash
+bash run.sh infer --seed 1867658099 --target 3
+```
+
+两个工程分别独立运行，均加载冻结策略权重，
+不进行额外训练。
+
+当前入口支持无界面仿真运行，
+尚未提供实时 GUI。运行前需准备对应的
+冻结容器镜像和机器人资产，并接受 NVIDIA 相关条款。
+
+## Repository Structure
+
+```text
+FR3_PegInHole/
+├── single_hole/    # 单孔完整推理工程
+├── six_hole/       # 六孔完整推理工程
+├── experiments/    # 历史训练、评估及验证实验
+├── results/        # 实验结果与失败案例
+├── videos/         # 仿真演示视频
+├── docs/           # 技术报告
+└── README.md
+```
+
+## Reproducibility
+
+仓库保留冻结策略权重、实验配置、
+独立随机测试结果及历史验证材料。
+
+单孔与六孔工程均采用原冻结 PPO 权重。
+历史独立测试结果与重构后的单场景运行验证
+分别记录，不将单次演示视为新的成功率实验。
